@@ -78,7 +78,28 @@ def reconcile(snapshot: dict, book: list[dict]) -> dict:
         minted = sum(e["amount"] for e in r["events"] if e["kind"] == "mint")
         burned = sum(e["amount"] for e in r["events"] if e["kind"] == "burn")
         row = {"chain": r["chain"], "supply": r["supply"], "minted": minted, "burned": burned, "history": r.get("history")}
-        if r.get("history") != "full":
+        if r.get("history") == "window":
+            # Mints and burns are known from history_from on; supply before that is an opening balance.
+            row["status"] = "opening balance"
+            row["opening_balance"] = r["supply"] - (minted - burned)
+            row["history_from"] = r.get("history_from")
+            findings.append(
+                {
+                    "check": "supply_roll",
+                    "chain": r["chain"],
+                    "severity": "review",
+                    "title": (
+                        f"{r['chain']}: public history starts {str(r.get('history_from'))[:10]}; "
+                        f"{row['opening_balance']:,.2f} shares were issued before then"
+                    ),
+                    "detail": (
+                        "The public node keeps a rolling window, so the roll ties only from that date. "
+                        "Confirm the opening balance against the transfer agent or a full-history source."
+                    ),
+                    "amount": row["opening_balance"],
+                }
+            )
+        elif r.get("history") != "full":
             row["status"] = "no history"
             findings.append(
                 {
@@ -108,7 +129,7 @@ def reconcile(snapshot: dict, book: list[dict]) -> dict:
         rolls.append(row)
 
     # 3. Chain moves
-    events = [e for r in ok if r.get("history") == "full" for e in r["events"]]
+    events = [e for r in ok if r.get("history") in ("full", "window") for e in r["events"]]
     pairs = pair_chain_moves(events)
     moved = {id(e) for p in pairs for e in p}
     daily = defaultdict(lambda: {"mint": 0.0, "burn": 0.0, "move": 0.0, "n": 0})
@@ -141,7 +162,8 @@ def reconcile(snapshot: dict, book: list[dict]) -> dict:
         for r in ok:
             after = sum((e["amount"] if e["kind"] == "mint" else -e["amount"]) for e in r["events"] if e["time"][:10] > at)
             onchain += r["supply"] - after
-            if r.get("history") != "full" and r["supply"] > 0:
+            window_ok = r.get("history") == "window" and at >= str(r.get("history_from", ""))[:10]
+            if r.get("history") != "full" and not window_ok and r["supply"] > 0:
                 partial.append(r["chain"])
         out = float(row["shares_outstanding"])
         tie = {

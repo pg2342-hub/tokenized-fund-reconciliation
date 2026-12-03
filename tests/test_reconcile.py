@@ -127,3 +127,23 @@ def test_inputs_not_mutated():
     before = copy.deepcopy(s)
     reconcile(s, BOOK)
     assert s == before
+
+
+def test_history_window_is_a_review_not_a_break():
+    snap = base()
+    snap["readings"].append(
+        {
+            "chain": "stellar",
+            "status": "ok",
+            "supply": 900_000,
+            "history": "window",
+            "history_from": "2025-10-22T00:00:00Z",
+            "events": [ev("stellar", "2026-09-02T10:00:00Z", "mint", 100_000, "s1", "G1")],
+        }
+    )
+    rep = reconcile(snap, BOOK)
+    assert rep["status"] == "ties"
+    roll = [r for r in rep["rolls"] if r["chain"] == "stellar"][0]
+    assert roll["status"] == "opening balance" and roll["opening_balance"] == 800_000
+    assert any("issued before then" in f["title"] for f in checks(rep, "review"))
+    assert rep["ties"][0]["approx_chains"] == []

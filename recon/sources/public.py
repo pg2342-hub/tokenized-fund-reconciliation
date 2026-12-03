@@ -15,7 +15,11 @@ from datetime import datetime, timezone
 
 TRANSFER = "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
 ZERO_TOPIC = "0x" + "0" * 64
-UA = {"User-Agent": "tokenized-fund-reconciliation/0.1", "Content-Type": "application/json"}
+UA = {
+    "User-Agent": "tokenized-fund-reconciliation/0.2 (+https://github.com/pg2342-hub/tokenized-fund-reconciliation)",
+    "Content-Type": "application/json",
+    "Accept": "application/json",
+}
 
 
 class SourceError(RuntimeError):
@@ -29,7 +33,7 @@ def _post(url: str, payload: dict, timeout: int = 30) -> dict:
 
 
 def _get(url: str, timeout: int = 30) -> dict:
-    req = urllib.request.Request(url, headers={"User-Agent": UA["User-Agent"]})
+    req = urllib.request.Request(url, headers={"User-Agent": UA["User-Agent"], "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read())
 
@@ -43,6 +47,7 @@ class Rpc:
     def call(self, method: str, params: list):
         last = None
         for attempt in range(self.tries):
+            too_wide = 0
             # Start from the endpoint that last worked; public nodes differ a lot in what they serve.
             for url in self.urls[self.good :] + self.urls[: self.good]:
                 self.calls += 1
@@ -55,9 +60,12 @@ class Rpc:
                     continue
                 if "error" in out:
                     last = f"{url}: {out['error']}"
-                    # Only a log query can be "too wide"; the caller narrows the block range and retries.
+                    # Only a log query can be "too wide". Nodes set very different limits (50 blocks on one,
+                    # unlimited on the next), so try the other nodes before asking the caller to narrow.
                     if method == "eth_getLogs" and _is_range_error(out["error"]):
-                        raise RangeTooWide(str(out["error"]))
+                        too_wide += 1
+                        if too_wide == len(self.urls):
+                            raise RangeTooWide(str(out["error"]))
                     continue
                 if out.get("result") is None and method == "eth_getBlockByNumber":
                     last = f"{url}: block not served (history expired on this node)"
@@ -98,9 +106,10 @@ def evm_reading(dep: dict, start_ts: int, max_chunk: int = 2_000_000) -> dict:
     supply_raw = int(rpc.call("eth_call", [{"to": token, "data": "0x18160ddd"}, head and hex(head)]), 16)
     events, how = [], "rpc"
     start = None
-    if dep.get("explorer"):
+    explorer_errors = []
+    for base in dep.get("explorers", []):
         try:
-            events, last = explorer_mint_burn(dep, decimals)
+            events, last = explorer_mint_burn(dep, base, decimals)
             events = [e for e in events if e["block"] <= head]  # supply is read at head
             how = "explorer"
             # The explorer can trail the chain head by a few blocks; read that tail from the node.
@@ -109,9 +118,11 @@ def evm_reading(dep: dict, start_ts: int, max_chunk: int = 2_000_000) -> dict:
                 seen = {(e["tx"], e["log_index"]) for e in events}
                 events += [e for e in tail if (e["tx"], e["log_index"]) not in seen]
                 how = "explorer+rpc tail"
-        except Exception as e:  # noqa: BLE001 - fall back to the node
-            how = f"rpc (explorer failed: {str(e)[:120]})"
-            events = []
+            how += f" ({base.split('/')[2]})"
+            break
+        except Exception as e:  # noqa: BLE001 - try the next explorer, then the node
+            explorer_errors.append(f"{base.split('/')[2]}: {str(e)[:120]}")
+            events, how = [], "rpc"
     if not how.startswith("explorer"):
         start = dep.get("start_block") or block_at(rpc, start_ts, head)
         events, _ = rpc_mint_burn(rpc, dep, decimals, start, head)
@@ -126,6 +137,7 @@ def evm_reading(dep: dict, start_ts: int, max_chunk: int = 2_000_000) -> dict:
         "events_from": how,
         "history": "full",
         "rpc_calls": rpc.calls,
+        "explorer_errors": explorer_errors,
     }
 
 
@@ -136,7 +148,9 @@ def rpc_mint_burn(rpc: Rpc, dep: dict, decimals: int, start: int, head: int, max
     while lo <= head:
         hi = min(head, lo + chunk - 1)
         try:
-            logs = rpc.call("eth_getLogs", [{"address": token, "fromBlock": hex(lo), "toBlock": hex(hi), "topics": [TRANSFER]}])
+            rng = {"address": token, "fromBlock": hex(lo), "toBlock": hex(hi)}
+            logs = rpc.call("eth_getLogs", [{**rng, "topics": [TRANSFER, ZERO_TOPIC]}])
+            logs += rpc.call("eth_getLogs", [{**rng, "topics": [TRANSFER, None, ZERO_TOPIC]}])
         except RangeTooWide:
             if chunk <= 500:
                 raise
@@ -158,7 +172,8 @@ def rpc_mint_burn(rpc: Rpc, dep: dict, decimals: int, start: int, head: int, max
             events.append(_event(dep, lg, bn, block_ts[bn], decimals))
         lo = hi + 1
         chunk = min(max_chunk, chunk * 2)
-    return events, head
+    uniq = {(e["tx"], e["log_index"]): e for e in events}
+    return sorted(uniq.values(), key=lambda e: (e["block"], e["log_index"])), head
 
 
 def _event(dep: dict, lg: dict, bn: int, ts: int, decimals: int) -> dict:
@@ -185,10 +200,10 @@ def _hexint(v) -> int:
     return int(v, 16) if v.startswith("0x") else int(v)
 
 
-def explorer_mint_burn(dep: dict, decimals: int):
+def explorer_mint_burn(dep: dict, base: str, decimals: int):
     """Mints and burns from an Etherscan-compatible explorer API (Blockscout, Routescan): Transfer logs
     with the zero address as sender or receiver, paged by block. Far fewer calls than a node."""
-    base, token, events, last = dep["explorer"], dep["token"], [], 0
+    token, events, last = dep["token"], [], 0
     for side in ("topic1", "topic2"):
         frm = 0
         while True:
@@ -276,7 +291,7 @@ def stellar_reading(dep: dict, start_ts: int) -> dict:
     supply += float(a.get("contracts_amount", 0) or 0)
     # Operations, not just payments: a regulated asset can also be issued into a claimable balance and
     # taken back by clawback, and neither shows up as a payment.
-    events, calls, seen = [], 1, {}
+    events, calls, seen, first = [], 1, {}, None
     asset = f"{a['asset_code']}:{issuer}"
     url = f"{base}/accounts/{issuer}/operations?limit=200&order=asc&include_failed=false"
     while url and calls < 600:
@@ -285,6 +300,7 @@ def stellar_reading(dep: dict, start_ts: int) -> dict:
         recs = page["_embedded"]["records"]
         for op in recs:
             t = op.get("type")
+            first = first or op
             seen[t] = seen.get(t, 0) + 1
             kind, amount, holder = None, None, None
             if t in ("payment", "path_payment_strict_send", "path_payment_strict_receive"):
@@ -314,7 +330,7 @@ def stellar_reading(dep: dict, start_ts: int) -> dict:
                 }
             )
         url = page["_links"]["next"]["href"] if len(recs) == 200 else None
-    return {
+    out = {
         "chain": dep["chain"],
         "status": "ok",
         "asset_code": a["asset_code"],
@@ -325,6 +341,18 @@ def stellar_reading(dep: dict, start_ts: int) -> dict:
         "operation_types": seen,
         "rpc_calls": calls,
     }
+    # Public Horizon keeps a rolling window of history, not the full ledger. If the issuer's own
+    # creation is no longer served, the window starts mid-life and supply carries an opening balance
+    # this source cannot see. Say so instead of reporting it as a break.
+    if first is not None and first.get("type") != "create_account":
+        root = _get(f"{base}/")
+        out.update(
+            history="window",
+            history_from=first["created_at"],
+            history_elder_ledger=root.get("history_elder_ledger"),
+            opening_balance=supply - sum(e["amount"] if e["kind"] == "mint" else -e["amount"] for e in events),
+        )
+    return out
 
 
 READERS = {"evm": evm_reading, "solana": solana_reading, "stellar": stellar_reading}
