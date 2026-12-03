@@ -59,6 +59,8 @@ def main() -> int:
         (ROOT / "data/raw/fund_page.html").write_text(html)
         row = fund_book.parse_page(html)
         print("fund page:", row or "layout not recognised; no row added")
+        snap["fund_page"] = {"parsed": row, "bytes": len(html)}
+        (ROOT / "data/snapshot.json").write_text(json.dumps(snap, indent=1))
         if row:
             rows = fund_book.load(book_path)
             if row["date"] not in {r["date"] for r in rows}:
@@ -66,6 +68,8 @@ def main() -> int:
                 fund_book.save(book_path, rows + [row])
     except Exception as e:  # noqa: BLE001
         print("fund page fetch failed:", e)
+        snap["fund_page"] = {"error": str(e)[:300]}
+        (ROOT / "data/snapshot.json").write_text(json.dumps(snap, indent=1))
     return 0
 
 

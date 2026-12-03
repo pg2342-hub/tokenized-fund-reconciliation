@@ -11,7 +11,7 @@ deployments:
   - chain: ethereum
     kind: evm
     token: "0x1feCF3d9d4Fee7f2c02917A66028a48C6706c179"
-    rpc: [https://ethereum-rpc.publicnode.com, https://eth.llamarpc.com, https://cloudflare-eth.com]
+    rpc: [https://ethereum-rpc.publicnode.com, https://eth.drpc.org, https://1rpc.io/eth, https://eth.llamarpc.com]
   - chain: arbitrum
     kind: evm
     token: "0xfeb26f0943c3885b2cb85a9f933975356c81c33d"
@@ -19,15 +19,15 @@ deployments:
   - chain: avalanche
     kind: evm
     token: "0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d"
-    rpc: [https://avalanche-c-chain-rpc.publicnode.com, https://api.avax.network/ext/bc/C/rpc]
+    rpc: [https://api.avax.network/ext/bc/C/rpc, https://avalanche.drpc.org, https://avalanche-c-chain-rpc.publicnode.com]
   - chain: base
     kind: evm
     token: "0x5096b85Ed11798fDdCB8b5CB27C399c04689c435"
-    rpc: [https://base-rpc.publicnode.com, https://mainnet.base.org]
+    rpc: [https://base-rpc.publicnode.com, https://base.drpc.org, https://base.llamarpc.com, https://mainnet.base.org]
   - chain: optimism
     kind: evm
     token: "0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d"
-    rpc: [https://optimism-rpc.publicnode.com, https://mainnet.optimism.io]
+    rpc: [https://mainnet.optimism.io, https://optimism.drpc.org, https://optimism-rpc.publicnode.com]
   - chain: plume
     kind: evm
     token: "0xCF7a8813bD3bdAF70A9f46d310Ce1EE8D80a4F5a"

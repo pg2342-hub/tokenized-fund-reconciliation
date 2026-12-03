@@ -38,24 +38,31 @@ class Rpc:
     """JSON-RPC with failover across the endpoints listed for a chain."""
 
     def __init__(self, urls: list[str], tries: int = 3):
-        self.urls, self.tries, self.calls = list(urls), tries, 0
+        self.urls, self.tries, self.calls, self.good = list(urls), tries, 0, 0
 
     def call(self, method: str, params: list):
         last = None
         for attempt in range(self.tries):
-            for url in self.urls:
+            # Start from the endpoint that last worked; public nodes differ a lot in what they serve.
+            for url in self.urls[self.good :] + self.urls[: self.good]:
                 self.calls += 1
                 try:
                     out = _post(url, {"jsonrpc": "2.0", "id": 1, "method": method, "params": params})
                 except (urllib.error.URLError, TimeoutError, OSError, ValueError) as e:
                     last = f"{url}: {e}"
+                    if "429" in str(e):
+                        time.sleep(2)
                     continue
                 if "error" in out:
                     last = f"{url}: {out['error']}"
-                    # A range or size error is the caller's to handle; do not retry it elsewhere forever.
-                    if _is_range_error(out["error"]):
+                    # Only a log query can be "too wide"; the caller narrows the block range and retries.
+                    if method == "eth_getLogs" and _is_range_error(out["error"]):
                         raise RangeTooWide(str(out["error"]))
                     continue
+                if out.get("result") is None and method == "eth_getBlockByNumber":
+                    last = f"{url}: block not served (history expired on this node)"
+                    continue
+                self.good = self.urls.index(url)
                 return out["result"]
             time.sleep(1.5 * (attempt + 1))
         raise SourceError(f"{method} failed: {last}")
@@ -67,6 +74,8 @@ class RangeTooWide(Exception):
 
 def _is_range_error(err) -> bool:
     text = json.dumps(err).lower()
+    if "rate" in text or "429" in text:
+        return False
     return any(k in text for k in ("range", "too many", "limit", "exceed", "10000", "response size", "block"))
 
 
@@ -98,10 +107,16 @@ def evm_reading(dep: dict, start_ts: int, max_chunk: int = 2_000_000) -> dict:
                 "eth_getLogs",
                 [{"address": token, "fromBlock": hex(lo), "toBlock": hex(hi), "topics": [TRANSFER]}],
             )
-        except (RangeTooWide, SourceError):
+        except RangeTooWide:
             if chunk <= 500:
                 raise
             chunk //= 4
+            continue
+        except SourceError:
+            if chunk <= 500:
+                raise
+            chunk //= 4
+            time.sleep(3)
             continue
         for lg in logs:
             frm, to = lg["topics"][1], lg["topics"][2]
@@ -144,7 +159,10 @@ def block_at(rpc: Rpc, ts: int, head: int) -> int:
     lo, hi = 0, head
     while lo < hi:
         mid = (lo + hi) // 2
-        t = int(rpc.call("eth_getBlockByNumber", [hex(mid), False])["timestamp"], 16)
+        try:
+            t = int(rpc.call("eth_getBlockByNumber", [hex(mid), False])["timestamp"], 16)
+        except SourceError:
+            t = -1  # no node serves this old a block; the token is younger than it anyway
         if t < ts:
             lo = mid + 1
         else:
@@ -181,7 +199,7 @@ def solana_reading(dep: dict, start_ts: int) -> dict:
 
 
 def stellar_reading(dep: dict, start_ts: int) -> dict:
-    """Issued amount from Horizon, plus every payment out of the issuer (a mint) and back to it (a burn)."""
+    """Issued amount from Horizon, plus every operation that issues the asset (a mint) or takes it back (a burn)."""
     base = dep["rpc"][0].rstrip("/")
     issuer = dep["issuer"]
     assets = _get(f"{base}/assets?asset_issuer={issuer}&limit=50")["_embedded"]["records"]
@@ -192,31 +210,43 @@ def stellar_reading(dep: dict, start_ts: int) -> dict:
     supply = sum(float(bal.get(k, 0) or 0) for k in ("authorized", "authorized_to_maintain_liabilities", "unauthorized"))
     supply += float(a.get("claimable_balances_amount", 0) or 0) + float(a.get("liquidity_pools_amount", 0) or 0)
     supply += float(a.get("contracts_amount", 0) or 0)
-    events, calls = [], 1
-    url = f"{base}/accounts/{issuer}/payments?limit=200&order=asc&include_failed=false"
-    while url and calls < 400:
+    # Operations, not just payments: a regulated asset can also be issued into a claimable balance and
+    # taken back by clawback, and neither shows up as a payment.
+    events, calls, seen = [], 1, {}
+    asset = f"{a['asset_code']}:{issuer}"
+    url = f"{base}/accounts/{issuer}/operations?limit=200&order=asc&include_failed=false"
+    while url and calls < 600:
         page = _get(url)
         calls += 1
         recs = page["_embedded"]["records"]
-        for p in recs:
-            if p.get("asset_code") != a["asset_code"] or p.get("type") not in (
-                "payment",
-                "path_payment_strict_send",
-                "path_payment_strict_receive",
-            ):
-                continue
-            kind = "mint" if p.get("from") == issuer else "burn" if p.get("to") == issuer else None
-            if not kind:
+        for op in recs:
+            t = op.get("type")
+            seen[t] = seen.get(t, 0) + 1
+            kind, amount, holder = None, None, None
+            if t in ("payment", "path_payment_strict_send", "path_payment_strict_receive"):
+                if op.get("asset_code") != a["asset_code"]:
+                    continue
+                if op.get("from") == issuer and op.get("to") != issuer:
+                    kind, holder = "mint", op.get("to")
+                elif op.get("to") == issuer and op.get("from") != issuer:
+                    kind, holder = "burn", op.get("from")
+                amount = op.get("amount")
+            elif t == "create_claimable_balance" and op.get("source_account") == issuer and op.get("asset") == asset:
+                kind, amount, holder = "mint", op.get("amount"), "claimable_balance"
+            elif t == "clawback" and op.get("asset_code") == a["asset_code"]:
+                kind, amount, holder = "burn", op.get("amount"), op.get("from")
+            if not kind or amount is None:
                 continue
             events.append(
                 {
                     "chain": dep["chain"],
-                    "time": p["created_at"],
+                    "time": op["created_at"],
                     "block": None,
-                    "tx": p["transaction_hash"],
+                    "tx": op["transaction_hash"],
                     "kind": kind,
-                    "amount": float(p["amount"]),
-                    "holder": p["to"] if kind == "mint" else p["from"],
+                    "amount": float(amount),
+                    "holder": holder,
+                    "op": t,
                 }
             )
         url = page["_links"]["next"]["href"] if len(recs) == 200 else None
@@ -227,7 +257,8 @@ def stellar_reading(dep: dict, start_ts: int) -> dict:
         "decimals": 7,
         "supply": supply,
         "events": events,
-        "history": "full" if calls < 400 else "partial",
+        "history": "full" if calls < 600 else "partial",
+        "operation_types": seen,
         "rpc_calls": calls,
     }
 
@@ -240,7 +271,10 @@ def read_deployment(dep: dict, start_ts: int) -> dict:
     try:
         out = READERS[dep["kind"]](dep, start_ts)
     except Exception as e:  # noqa: BLE001 - one chain failing must not stop the others
-        out = {"chain": dep["chain"], "status": "error", "error": f"{type(e).__name__}: {str(e)[:300]}"}
+        import traceback
+
+        where = traceback.extract_tb(e.__traceback__)[-1]
+        out = {"chain": dep["chain"], "status": "error", "error": f"{type(e).__name__}: {str(e)[:300]} (line {where.lineno})"}
     out["seconds"] = round(time.time() - t0, 1)
     out["source"] = "public"
     return out
