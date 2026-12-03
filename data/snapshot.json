@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T07:04:33Z",
+ "fetched_at": "2026-12-03T07:08:49Z",
  "source": "public",
  "fund": {
   "name": "Tokenized US Treasury money market fund",
@@ -13,8 +13,8 @@
    "status": "ok",
    "decimals": 18,
    "supply": 685268585.1712793,
-   "head_block": 26547987,
-   "supply_block": 26547987,
+   "head_block": 26548003,
+   "supply_block": 26548003,
    "start_block": null,
    "events": [
     {
@@ -13432,17 +13432,17 @@
    "history": "full",
    "rpc_calls": 4,
    "explorer_errors": [],
-   "seconds": 9.0,
+   "seconds": 10.7,
    "source": "public",
-   "read_at": "2026-12-03T07:02:23Z"
+   "read_at": "2026-12-03T07:05:33Z"
   },
   {
    "chain": "arbitrum",
    "status": "ok",
    "decimals": 18,
    "supply": 15756171.25709087,
-   "head_block": 529690185,
-   "supply_block": 529690185,
+   "head_block": 529690949,
+   "supply_block": 529690949,
    "start_block": null,
    "events": [
     {
@@ -15422,17 +15422,17 @@
    "explorer_errors": [
     "arbitrum.blockscout.com: HTTP Error 403: Forbidden"
    ],
-   "seconds": 38.3,
+   "seconds": 82.3,
    "source": "public",
-   "read_at": "2026-12-03T07:02:22Z"
+   "read_at": "2026-12-03T07:05:39Z"
   },
   {
    "chain": "avalanche",
    "status": "ok",
    "decimals": 18,
    "supply": 893082.7760597559,
-   "head_block": 102062390,
-   "supply_block": 102062390,
+   "head_block": 102062623,
+   "supply_block": 102062623,
    "start_block": null,
    "events": [
     {
@@ -16030,25 +16030,31 @@
    "history": "full",
    "rpc_calls": 10,
    "explorer_errors": [],
-   "seconds": 5.8,
+   "seconds": 1.9,
    "source": "public",
-   "read_at": "2026-12-03T07:02:25Z"
+   "read_at": "2026-12-03T07:05:25Z"
   },
   {
    "chain": "base",
-   "status": "error",
-   "error": "SourceError: eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests (line 80)",
-   "seconds": 98.4,
+   "status": "ok",
+   "decimals": 18,
+   "supply": 153102.47141549728,
+   "head_block": 65455741,
+   "events": [],
+   "history": "none",
+   "note": "history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 65455741 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)",
+   "rpc_calls": 151,
+   "seconds": 188.6,
    "source": "public",
-   "read_at": "2026-12-03T07:02:39Z"
+   "read_at": "2026-12-03T07:05:24Z"
   },
   {
    "chain": "optimism",
    "status": "ok",
    "decimals": 18,
    "supply": 1.001452238,
-   "head_block": 160341283,
-   "supply_block": 160341276,
+   "head_block": 160341381,
+   "supply_block": 160341381,
    "start_block": null,
    "events": [
     {
@@ -16114,19 +16120,19 @@
    ],
    "events_from": "explorer (optimism.blockscout.com)",
    "history": "full",
-   "rpc_calls": 5,
+   "rpc_calls": 4,
    "explorer_errors": [],
-   "seconds": 3.4,
+   "seconds": 3.3,
    "source": "public",
-   "read_at": "2026-12-03T07:02:23Z"
+   "read_at": "2026-12-03T07:05:39Z"
   },
   {
    "chain": "plume",
    "status": "ok",
    "decimals": 18,
    "supply": 1.0823458853519992,
-   "head_block": 109796228,
-   "supply_block": 109796228,
+   "head_block": 109796703,
+   "supply_block": 109796703,
    "start_block": null,
    "events": [
     {
@@ -16464,9 +16470,9 @@
    "history": "full",
    "rpc_calls": 4,
    "explorer_errors": [],
-   "seconds": 2.0,
+   "seconds": 2.9,
    "source": "public",
-   "read_at": "2026-12-03T07:02:24Z"
+   "read_at": "2026-12-03T07:05:30Z"
   },
   {
    "chain": "solana",
@@ -16476,9 +16482,9 @@
    "events": [],
    "history": "none",
    "rpc_calls": 1,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "source": "public",
-   "read_at": "2026-12-03T07:02:23Z"
+   "read_at": "2026-12-03T07:05:27Z"
   },
   {
    "chain": "stellar",
@@ -120329,9 +120335,9 @@
    "history_from": "2025-10-22T03:39:59Z",
    "history_elder_ledger": 59491441,
    "opening_balance": 958805.9474615,
-   "seconds": 32.6,
+   "seconds": 17.9,
    "source": "public",
-   "read_at": "2026-12-03T07:02:25Z"
+   "read_at": "2026-12-03T07:05:28Z"
   }
  ],
  "fund_page": {

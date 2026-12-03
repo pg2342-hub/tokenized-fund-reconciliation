@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-03T07:04:33Z",
- "status": "1 break",
+ "fetched_at": "2026-12-03T07:08:49Z",
+ "status": "ties",
  "chains_listed": 8,
- "chains_read": 7,
- "supply_total": 707113405.5243526,
+ "chains_read": 8,
+ "supply_total": 707266507.9957681,
  "rolls": [
   {
    "chain": "ethereum",
@@ -31,6 +31,14 @@
    "history": "full",
    "gap": -1.1641532182693481e-10,
    "status": "ties"
+  },
+  {
+   "chain": "base",
+   "supply": 153102.47141549728,
+   "minted": 0,
+   "burned": 0,
+   "history": "none",
+   "status": "no history"
   },
   {
    "chain": "optimism",
@@ -5275,20 +5283,22 @@
   {
    "date": "2026-12-01",
    "shares_outstanding": 679823490.0,
-   "onchain": 679670387.3461754,
-   "offchain": 153102.6538245678,
-   "share_onchain": 0.9997747905800893,
+   "onchain": 679823489.817591,
+   "offchain": 0.18240904808044434,
+   "share_onchain": 0.9999999997316817,
    "approx_chains": [
+    "base",
     "solana"
    ]
   },
   {
    "date": "2026-12-02",
    "shares_outstanding": 707266508.0,
-   "onchain": 707113405.5243526,
-   "offchain": 153102.4756474495,
-   "share_onchain": 0.9997835293006021,
+   "onchain": 707266507.9957681,
+   "offchain": 0.004231929779052734,
+   "share_onchain": 0.9999999999940165,
    "approx_chains": [
+    "base",
     "solana"
    ]
   }
@@ -7281,18 +7291,19 @@
  ],
  "findings": [
   {
-   "check": "coverage",
+   "check": "supply_roll",
    "chain": "base",
-   "severity": "break",
-   "title": "base: no reading (error)",
-   "detail": "SourceError: eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests (line 80)"
+   "severity": "review",
+   "title": "base: supply read, but no mint and burn history from this source",
+   "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 65455741 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)",
+   "amount": 153102.47141549728
   },
   {
    "check": "supply_roll",
    "chain": "solana",
    "severity": "review",
    "title": "solana: supply read, but no mint and burn history from this source",
-   "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view.",
+   "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view. ",
    "amount": 3360988.256825717
   },
   {

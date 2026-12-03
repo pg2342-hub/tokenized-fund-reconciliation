@@ -1,7 +1,7 @@
 # Onchain reconciliation
 
-Data pulled 2026-12-03T07:04:33Z. Status: **1 break**. Chains read: 7 of 8.
-Onchain supply, all chains: 707,113,405.52 shares.
+Data pulled 2026-12-03T07:08:49Z. Status: **ties**. Chains read: 8 of 8.
+Onchain supply, all chains: 707,266,508.00 shares.
 
 ## Supply roll by chain
 
@@ -10,6 +10,7 @@ Onchain supply, all chains: 707,113,405.52 shares.
 | ethereum | 685,268,585.17 | 2,163,266,743.01 | 1,477,998,157.84 | 0.00 | ties |
 | arbitrum | 15,756,171.26 | 82,859,274.06 | 67,103,102.80 | -0.00 | ties |
 | avalanche | 893,082.78 | 2,333,648.53 | 1,440,565.76 | -0.00 | ties |
+| base | 153,102.47 | 0.00 | 0.00 | n/a | no history |
 | optimism | 1.00 | 76.00 | 75.00 | 0.00 | ties |
 | plume | 1.08 | 10,085,263.11 | 10,085,262.03 | 0.00 | ties |
 | solana | 3,360,988.26 | 0.00 | 0.00 | n/a | no history |
@@ -19,13 +20,13 @@ Onchain supply, all chains: 707,113,405.52 shares.
 
 | Date | Shares outstanding | Onchain | Offchain | Onchain share |
 |---|---:|---:|---:|---:|
-| 2026-12-01 | 679,823,490 | 679,670,387 | 153,103 | 100.0% |
-| 2026-12-02 | 707,266,508 | 707,113,406 | 153,102 | 100.0% |
+| 2026-12-01 | 679,823,490 | 679,823,490 | 0 | 100.0% |
+| 2026-12-02 | 707,266,508 | 707,266,508 | 0 | 100.0% |
 
 ## Findings
 
-- **break** base: no reading (error). SourceError: eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests (line 80)
-- **review** solana: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view.
+- **review** base: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 65455741 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)
+- **review** solana: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view. 
 - **review** stellar: public history starts 2025-10-22; 958,805.95 shares were issued before then. The public node keeps a rolling window, so the roll ties only from that date. Confirm the opening balance against the transfer agent or a full-history source.
 - **info** 101 chain moves (6,653,301 shares) reclassified out of subscriptions and redemptions. Counted as mints and burns, these would overstate both sides of the fund's onchain flows.
 - **info** 209 of 276 published days since 2025-10-22 tie to the dollar; 50 more within $1,000; 10 are timing that reverses within a week. Onchain net new shares (chain moves left out) against the fund's daily net shareholder cash flow. No event history from base, solana, so flows there show as differences.
