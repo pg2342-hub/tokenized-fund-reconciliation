@@ -73,7 +73,7 @@ def day_grid(rows: list[dict]) -> str:
     for w in range(weeks):
         monday = start + timedelta(days=7 * w)
         key = (monday + timedelta(days=4)).strftime("%Y-%m")
-        if key not in seen and (monday + timedelta(days=4)).day <= 7 or w == 0:
+        if key not in seen and (monday + timedelta(days=4)).day <= 7:
             seen.add(key)
             months.append(f'<span style="grid-column:{w + 1}">{(monday + timedelta(days=4)).strftime("%b")}</span>')
         for d in range(5):
@@ -102,10 +102,10 @@ def day_grid(rows: list[dict]) -> str:
                 f'<button type="button" class="day {cls}" style="{pos}" aria-label="{esc(label)}" data-day=\'{esc(data)}\'></button>'
             )
     return (
-        f'<div class="gridwrap"><div class="months" style="grid-template-columns:repeat({weeks},minmax(0,1fr))">{"".join(months)}</div>'
-        f'<div class="days" style="grid-template-columns:repeat({weeks},minmax(0,1fr))" role="group" '
+        f'<div class="gridscroll"><div class="gridwrap"><div class="months" style="grid-template-columns:repeat({weeks},minmax(10px,1fr))">{"".join(months)}</div>'
+        f'<div class="days" style="grid-template-columns:repeat({weeks},minmax(10px,1fr))" role="group" '
         f'aria-label="Each published business day, by week">{"".join(cells)}</div>'
-        '<div class="wd" aria-hidden="true"><span>Mon</span><span></span><span>Wed</span><span></span><span>Fri</span></div></div>'
+        '<div class="wd" aria-hidden="true"><span>Mon</span><span></span><span>Wed</span><span></span><span>Fri</span></div></div></div>'
     )
 
 
@@ -189,9 +189,15 @@ def main() -> None:
         gap_cell = (
             sh(roll.get("gap", 0), 2)
             if st in ("ties", "break")
-            else (f"{sh(roll['opening_balance'], 2)} before {nice_date(roll['history_from'][:10])}" if st == "opening balance" else "n/a")
+            else (f"{sh(roll['opening_balance'], 0)} opening" if st == "opening balance" else "n/a")
         )
-        src = r.get("events_from") or ("Horizon operations" if r["chain"] == "stellar" else "node, supply only")
+        src = r.get("events_from") or (
+            f"Horizon, history from {nice_date(r['history_from'][:10])}"
+            if r.get("history_from")
+            else "Horizon"
+            if r["chain"] == "stellar"
+            else "node, supply only"
+        )
         chain_rows.append(
             f'<tr><td>{CHAIN_NAMES[r["chain"]]}<div class="ch">{esc(src)}</div></td><td class="num">{sh(roll["supply"], 2)}</td>'
             f'<td class="num">{sh(roll["minted"], 0)}</td><td class="num">{sh(roll["burned"], 0)}</td>'
@@ -334,7 +340,7 @@ h2+.note{margin-top:0}
 .vtop{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:16px 24px;border-bottom:1px solid var(--rule)}
 .vtop p{margin:0;color:var(--ink-2);font-size:15px;flex:1 1 18em}
 .vbody{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr);gap:28px 40px;padding:28px 24px;align-items:start}
-.vnum b{display:block;font:300 64px/1 var(--serif);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.vnum b{display:block;white-space:nowrap;font:300 58px/1 var(--serif);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
 .vnum span{display:block;margin-top:10px;color:var(--ink-2);font-size:14px;line-height:1.45;max-width:17em}
 .vline{font:300 25px/1.3 var(--serif);margin:0 0 12px;text-wrap:pretty}
 .vsay p:last-child{color:var(--ink-2);margin:0;max-width:40em}
@@ -350,12 +356,13 @@ h2+.note{margin-top:0}
 h2[id]{scroll-margin-top:24px}
 /* the day grid */
 .chart{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:18px 24px 16px}
-.gridwrap{display:grid;grid-template-columns:minmax(0,1fr) 2.6em;grid-template-rows:auto auto;column-gap:8px}
+.gridscroll{overflow-x:auto;padding-bottom:4px}
+.gridwrap{min-width:0;display:grid;grid-template-columns:minmax(0,1fr) 2.6em;grid-template-rows:auto auto;column-gap:8px}
 .months{display:grid;grid-column:1;font:400 11px/1 var(--mono);color:var(--ink-2);margin-bottom:6px}
 .months span{white-space:nowrap;overflow:visible}
 .days{display:grid;grid-column:1;grid-row:2;grid-template-rows:repeat(5,auto);gap:3px}
 .wd{grid-column:2;grid-row:2;display:grid;grid-template-rows:repeat(5,minmax(0,1fr));gap:3px;font:400 11px/1 var(--mono);color:var(--ink-2);align-items:center}
-.day{display:block;aspect-ratio:1;width:100%;padding:0;border-radius:3px;border:1.5px solid transparent;background:transparent;cursor:pointer}
+.day{display:block;aspect-ratio:1;width:100%;height:auto;min-height:0;min-width:0;padding:0;border-radius:3px;border:1.5px solid transparent;background:transparent;cursor:pointer}
 .day.none{cursor:default}
 .day.tie{background:var(--green)}
 .day.near{background:var(--green-wash);border-color:var(--green)}
@@ -423,7 +430,8 @@ h3{margin:28px 0 6px}
  .chart{padding:14px 12px}
  .days,.wd{gap:2px}
  .day{border-radius:2px;border-width:1px}
- .months span:nth-child(even){visibility:hidden}
+ .gridwrap{width:max-content}
+ .days,.months{grid-auto-columns:11px}
  .ledger .ch{display:none}
  .ledger td+td,.ledger th+th{padding-left:10px}
  .ledger{font-size:13px}
@@ -444,6 +452,7 @@ function show(b){
  info.innerHTML='<p><b>'+d.d+'</b>, '+d.s.toLowerCase()+'</p><p class="dn">'+parts.join('')+'</p>';
 }
 days.forEach(b=>{b.addEventListener('click',()=>show(b));b.addEventListener('focus',()=>show(b));});
+const gs=document.querySelector('.gridscroll');if(gs)gs.scrollLeft=gs.scrollWidth;
 const firstDiff=document.querySelector('.day.diff')||days[days.length-1];
 if(firstDiff)show(firstDiff);
 """

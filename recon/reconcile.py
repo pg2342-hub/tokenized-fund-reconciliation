@@ -205,7 +205,7 @@ def reconcile(snapshot: dict, book: list[dict], flows: list[dict] | None = None)
                     "chain": r["chain"],
                     "severity": "review",
                     "title": f"{r['chain']}: supply read, but no mint and burn history from this source",
-                    "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view.",
+                    "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view. " + r.get("note", ""),
                     "amount": r["supply"],
                 }
             )

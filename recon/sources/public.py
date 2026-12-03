@@ -125,8 +125,15 @@ def evm_reading(dep: dict, start_ts: int, max_chunk: int = 2_000_000) -> dict:
                     raise SourceError(f"explorer is {head - last} blocks behind the node")
                 supply_raw = int(rpc.call("eth_call", [{"to": token, "data": "0x18160ddd"}, hex(last)]), 16)
                 supply_block = last
-            except (SourceError, ValueError):
-                tail, _ = rpc_mint_burn(rpc, dep, decimals, last + 1, head)
+            except (SourceError, ValueError) as e:
+                try:
+                    tail, _ = rpc_mint_burn(rpc, dep, decimals, last + 1, head)
+                except SourceError as e2:
+                    explorer_errors.append(
+                        f"{base.split('/')[2]}: supply at its last block failed ({str(e)[:80]}); tail failed ({str(e2)[:80]})"
+                    )
+                    events, how = [], "rpc"
+                    break
                 events += tail
                 how += " + node tail"
         events = [e for e in events if e["block"] <= supply_block]
@@ -136,7 +143,18 @@ def evm_reading(dep: dict, start_ts: int, max_chunk: int = 2_000_000) -> dict:
             start = dep.get("start_block") or block_at(rpc, start_ts, head)
             events, _ = rpc_mint_burn(rpc, dep, decimals, start, head)
         except SourceError as e:
-            raise SourceError(f"{e}; explorers: {'; '.join(explorer_errors) or 'none listed'}") from e
+            # Supply still counts in the fund tie; only this chain's daily flows are lost.
+            return {
+                "chain": dep["chain"],
+                "status": "ok",
+                "decimals": decimals,
+                "supply": supply_raw / 10**decimals,
+                "head_block": head,
+                "events": [],
+                "history": "none",
+                "note": f"history not read: {str(e)[:160]}; explorers: {'; '.join(explorer_errors) or 'none listed'}"[:400],
+                "rpc_calls": rpc.calls,
+            }
     uniq = {(e["tx"], e["log_index"]): e for e in events}
     events = sorted(uniq.values(), key=lambda e: (e["block"], e["log_index"]))
     return {
