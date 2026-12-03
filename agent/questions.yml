@@ -17,13 +17,13 @@
   q: How many shares were minted on Ethereum in total, chain moves included?
   gold: SELECT ROUND(SUM(amount), 2) FROM token_events WHERE chain='ethereum' AND kind='mint'
 - id: Q06
-  q: What were total onchain subscriptions (mints, excluding chain moves) in October 2026, across all chains?
+  q: What were onchain subscriptions (mints, excluding chain moves) in October 2026, summed over the chains that have a mint and burn history?
   gold: SELECT ROUND(COALESCE(SUM(amount),0), 2) FROM token_events WHERE kind='mint' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31'
 - id: Q07
-  q: What were total onchain redemptions (burns, excluding chain moves) in October 2026, across all chains?
+  q: What were onchain redemptions (burns, excluding chain moves) in October 2026, summed over the chains that have a mint and burn history?
   gold: SELECT ROUND(COALESCE(SUM(amount),0), 2) FROM token_events WHERE kind='burn' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31'
 - id: Q08
-  q: What was net new onchain shares (subscriptions minus redemptions, chain moves excluded) in November 2026?
+  q: What were net new onchain shares (subscriptions minus redemptions, chain moves excluded) in November 2026, over the chains that have a mint and burn history?
   gold: SELECT ROUND(COALESCE(SUM(CASE WHEN kind='mint' THEN amount ELSE -amount END),0), 2) FROM token_events WHERE is_chain_move=0 AND block_date BETWEEN '2026-11-01' AND '2026-11-30'
 - id: Q09
   q: How many shares moved between chains in total? Count each move once.

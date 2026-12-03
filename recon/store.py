@@ -41,7 +41,7 @@ DESCRIBE = """Tables (SQLite):
 def build(snapshot: dict, report: dict, book: list[dict], flows: list[dict] | None = None) -> sqlite3.Connection:
     db = sqlite3.connect(":memory:")
     db.executescript(SCHEMA)
-    moved = {(p[k]["chain"], p[k]["tx"], p[k]["kind"]) for p in report["chain_moves"] for k in ("burn", "mint")}
+    moved = {(p[k]["chain"], p[k]["tx"], p[k]["kind"], p[k]["amount"]) for p in report["chain_moves"] for k in ("burn", "mint")}
     for r in snapshot["readings"]:
         db.execute(
             "INSERT INTO deployments VALUES (?,?,?,?,?,?)",
@@ -59,7 +59,7 @@ def build(snapshot: dict, report: dict, book: list[dict], flows: list[dict] | No
                     e["kind"],
                     e["amount"],
                     e.get("holder"),
-                    int((e["chain"], e["tx"], e["kind"]) in moved),
+                    int((e["chain"], e["tx"], e["kind"], e["amount"]) in moved),
                 ),
             )
     for b in book:
