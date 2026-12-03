@@ -121,9 +121,11 @@ def evm_reading(dep: dict, start_ts: int, max_chunk: int = 2_000_000) -> dict:
         # query (the thing public nodes refuse most), read supply at the explorer's own last block.
         if last < head:
             try:
+                if head - last > 5_000:
+                    raise SourceError(f"explorer is {head - last} blocks behind the node")
                 supply_raw = int(rpc.call("eth_call", [{"to": token, "data": "0x18160ddd"}, hex(last)]), 16)
                 supply_block = last
-            except SourceError:
+            except (SourceError, ValueError):
                 tail, _ = rpc_mint_burn(rpc, dep, decimals, last + 1, head)
                 events += tail
                 how += " + node tail"
@@ -198,7 +200,7 @@ def _event(dep: dict, lg: dict, bn: int, ts: int, decimals: int) -> dict:
         "time": _iso(ts),
         "block": bn,
         "tx": lg["transactionHash"],
-        "log_index": int(li, 16) if isinstance(li, str) and li.startswith("0x") else int(li or 0),
+        "log_index": _hexint(li),
         "kind": kind,
         "amount": int(lg["data"], 16) / 10**decimals,
         "holder": holder.lower(),
@@ -208,7 +210,9 @@ def _event(dep: dict, lg: dict, bn: int, ts: int, decimals: int) -> dict:
 def _hexint(v) -> int:
     if isinstance(v, int):
         return v
-    v = str(v)
+    v = str(v).strip()
+    if v in ("", "0x"):
+        return 0  # some explorers write index 0 as a bare "0x"
     return int(v, 16) if v.startswith("0x") else int(v)
 
 

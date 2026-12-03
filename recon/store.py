@@ -15,6 +15,8 @@ CREATE TABLE token_events (chain TEXT, block_time TEXT, block_date TEXT, block_n
                            kind TEXT, amount REAL, holder TEXT, is_chain_move INTEGER);
 CREATE TABLE fund_book (date TEXT PRIMARY KEY, shares_outstanding REAL, total_net_assets REAL, source TEXT);
 CREATE TABLE findings (check_name TEXT, chain TEXT, severity TEXT, title TEXT, amount REAL);
+CREATE TABLE fund_flows (date TEXT PRIMARY KEY, net_shareholder_cash_flow REAL, is_duplicate_row INTEGER);
+CREATE TABLE flow_tie (date TEXT PRIMARY KEY, published REAL, onchain REAL, diff REAL, status TEXT);
 """
 
 DESCRIBE = """Tables (SQLite):
@@ -27,10 +29,16 @@ DESCRIBE = """Tables (SQLite):
 - fund_book(date, shares_outstanding, total_net_assets, source): the fund's own published figures, from the official
   offchain register. Onchain supply is a subset of shares outstanding.
 - findings(check_name, chain, severity, title, amount): the reconciler's output. severity is break, review or info.
+- fund_flows(date, net_shareholder_cash_flow, is_duplicate_row): the fund's published daily net shareholder cash flow
+  in dollars (subscriptions minus redemptions, onchain and offchain together), one row per published day since launch.
+  is_duplicate_row = 1 for weekend rows that repeat the Friday before them; leave those out of any sum.
+- flow_tie(date, published, onchain, diff, status): check 5, each published day's net cash flow against onchain net
+  new shares that day (chain moves left out); diff = onchain - published. status is ties (within $1), near (within
+  $1,000), timing (reversed by another day within a week), differs, duplicate row, or not yet published.
 """
 
 
-def build(snapshot: dict, report: dict, book: list[dict]) -> sqlite3.Connection:
+def build(snapshot: dict, report: dict, book: list[dict], flows: list[dict] | None = None) -> sqlite3.Connection:
     db = sqlite3.connect(":memory:")
     db.executescript(SCHEMA)
     moved = {(p[k]["chain"], p[k]["tx"], p[k]["kind"]) for p in report["chain_moves"] for k in ("burn", "mint")}
@@ -59,6 +67,13 @@ def build(snapshot: dict, report: dict, book: list[dict]) -> sqlite3.Connection:
             "INSERT INTO fund_book VALUES (?,?,?,?)",
             (b["date"], float(b["shares_outstanding"]), float(b["total_net_assets"] or 0) or None, b["source"]),
         )
+    from recon.reconcile import duplicate_rows
+
+    dup = duplicate_rows(flows or [])
+    for f in flows or []:
+        db.execute("INSERT INTO fund_flows VALUES (?,?,?)", (f["date"], float(f["net_shareholder_cash_flow"]), int(f["date"] in dup)))
+    for r in report.get("flow_tie", []):
+        db.execute("INSERT INTO flow_tie VALUES (?,?,?,?,?)", (r["date"], r["published"], r["onchain"], r["diff"], r["status"]))
     for f in report["findings"]:
         db.execute("INSERT INTO findings VALUES (?,?,?,?,?)", (f["check"], f["chain"], f["severity"], f["title"], f.get("amount")))
     db.commit()

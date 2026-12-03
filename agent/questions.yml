@@ -8,8 +8,8 @@
   q: Which chain holds the most shares right now?
   gold: SELECT chain FROM deployments WHERE status = 'ok' ORDER BY supply DESC LIMIT 1
 - id: Q03
-  q: How many chains does the issuer list in total, including any we could not read?
-  gold: SELECT COUNT(*) FROM deployments
+  q: What net shareholder cash flow did the fund publish for 2026-10-15, in dollars?
+  gold: SELECT ROUND(net_shareholder_cash_flow, 2) FROM fund_flows WHERE date = '2026-10-15'
 - id: Q04
   q: What share of the fund's latest published shares outstanding is held onchain today, as a percent with one decimal?
   gold: SELECT ROUND(100.0 * (SELECT SUM(supply) FROM deployments WHERE status='ok') / (SELECT shares_outstanding FROM fund_book ORDER BY date DESC LIMIT 1), 1)
@@ -44,14 +44,14 @@
   q: How many findings are marked for review?
   gold: SELECT COUNT(*) FROM findings WHERE severity='review'
 - id: Q15
-  q: How many mint and burn events are recorded on Arbitrum, both kinds together?
-  gold: SELECT COUNT(*) FROM token_events WHERE chain='arbitrum'
+  q: On how many published days did onchain net new shares tie to the fund's published net cash flow within one dollar?
+  gold: SELECT COUNT(*) FROM flow_tie WHERE status = 'ties'
 - id: Q16
   q: What was the fund's shares outstanding on its latest published date?
   gold: SELECT ROUND(shares_outstanding, 0) FROM fund_book ORDER BY date DESC LIMIT 1
 - id: Q17
-  q: In which month (YYYY-MM) was the first mint of the token on any chain?
-  gold: SELECT substr(MIN(block_date), 1, 7) FROM token_events WHERE kind='mint'
+  q: In which month (YYYY-MM) was the token first minted on Ethereum?
+  gold: SELECT substr(MIN(block_date), 1, 7) FROM token_events WHERE chain='ethereum' AND kind='mint'
 - id: Q18
   q: What were total subscriptions on Solana in October 2026?
   expect: n/a
