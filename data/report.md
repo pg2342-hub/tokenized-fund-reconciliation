@@ -1,6 +1,6 @@
 # Onchain reconciliation
 
-Data pulled 2026-12-03T06:54:11Z. Status: **2 breaks**. Chains read: 6 of 8.
+Data pulled 2026-12-03T07:01:01Z. Status: **2 breaks**. Chains read: 6 of 8.
 Onchain supply, all chains: 706,220,322.75 shares.
 
 ## Supply roll by chain
@@ -23,8 +23,8 @@ Onchain supply, all chains: 706,220,322.75 shares.
 
 ## Findings
 
-- **break** avalanche: no reading (error). SourceError: eth_getLogs failed: https://avalanche.drpc.org: HTTP Error 400: Bad Request (line 76)
-- **break** base: no reading (error). SourceError: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden (line 76)
+- **break** avalanche: no reading (error). SourceError: eth_getLogs failed: https://avalanche.drpc.org: HTTP Error 400: Bad Request; explorers: api.routescan.io: invalid literal for int() with base 16: '0x' (line 137)
+- **break** base: no reading (error). ValueError: invalid literal for int() with base 16: '0x' (line 124)
 - **review** solana: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view.
 - **review** stellar: public history starts 2025-10-22; 958,805.95 shares were issued before then. The public node keeps a rolling window, so the roll ties only from that date. Confirm the opening balance against the transfer agent or a full-history source.
 - **info** 99 chain moves (6,652,300 shares) reclassified out of subscriptions and redemptions. Counted as mints and burns, these would overstate both sides of the fund's onchain flows.

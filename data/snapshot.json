@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T06:54:11Z",
+ "fetched_at": "2026-12-03T07:01:01Z",
  "source": "public",
  "fund": {
   "name": "Tokenized US Treasury money market fund",
@@ -13,7 +13,8 @@
    "status": "ok",
    "decimals": 18,
    "supply": 685268585.1712793,
-   "head_block": 26547929,
+   "head_block": 26547972,
+   "supply_block": 26547971,
    "start_block": null,
    "events": [
     {
@@ -13429,18 +13430,19 @@
    ],
    "events_from": "explorer (eth.blockscout.com)",
    "history": "full",
-   "rpc_calls": 4,
+   "rpc_calls": 5,
    "explorer_errors": [],
-   "seconds": 15.3,
+   "seconds": 15.8,
    "source": "public",
-   "read_at": "2026-12-03T06:50:45Z"
+   "read_at": "2026-12-03T06:59:21Z"
   },
   {
    "chain": "arbitrum",
    "status": "ok",
    "decimals": 18,
    "supply": 15756171.25709087,
-   "head_block": 529687504,
+   "head_block": 529689494,
+   "supply_block": 529689494,
    "start_block": null,
    "events": [
     {
@@ -15414,38 +15416,39 @@
      "holder": "0xf109f437aa9d819ed28d3b87e0d309dd4c858638"
     }
    ],
-   "events_from": "explorer+rpc tail (api.routescan.io)",
+   "events_from": "explorer (api.routescan.io) + node tail",
    "history": "full",
-   "rpc_calls": 742,
+   "rpc_calls": 748,
    "explorer_errors": [
     "arbitrum.blockscout.com: HTTP Error 403: Forbidden"
    ],
-   "seconds": 72.8,
+   "seconds": 57.7,
    "source": "public",
-   "read_at": "2026-12-03T06:50:36Z"
+   "read_at": "2026-12-03T06:59:22Z"
   },
   {
    "chain": "avalanche",
    "status": "error",
-   "error": "SourceError: eth_getLogs failed: https://avalanche.drpc.org: HTTP Error 400: Bad Request (line 76)",
-   "seconds": 86.9,
+   "error": "SourceError: eth_getLogs failed: https://avalanche.drpc.org: HTTP Error 400: Bad Request; explorers: api.routescan.io: invalid literal for int() with base 16: '0x' (line 137)",
+   "seconds": 78.6,
    "source": "public",
-   "read_at": "2026-12-03T06:50:34Z"
+   "read_at": "2026-12-03T06:59:26Z"
   },
   {
    "chain": "base",
    "status": "error",
-   "error": "SourceError: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden (line 76)",
-   "seconds": 191.3,
+   "error": "ValueError: invalid literal for int() with base 16: '0x' (line 124)",
+   "seconds": 1.2,
    "source": "public",
-   "read_at": "2026-12-03T06:50:34Z"
+   "read_at": "2026-12-03T06:59:29Z"
   },
   {
    "chain": "optimism",
    "status": "ok",
    "decimals": 18,
    "supply": 1.001452238,
-   "head_block": 160340929,
+   "head_block": 160341196,
+   "supply_block": 160341192,
    "start_block": null,
    "events": [
     {
@@ -15509,20 +15512,21 @@
      "holder": "0x34ada44769bd057a5121cbd111e9d3e4e55ca10e"
     }
    ],
-   "events_from": "explorer+rpc tail (optimism.blockscout.com)",
+   "events_from": "explorer (optimism.blockscout.com)",
    "history": "full",
-   "rpc_calls": 6,
+   "rpc_calls": 5,
    "explorer_errors": [],
-   "seconds": 4.0,
+   "seconds": 2.1,
    "source": "public",
-   "read_at": "2026-12-03T06:50:35Z"
+   "read_at": "2026-12-03T06:59:30Z"
   },
   {
    "chain": "plume",
    "status": "ok",
    "decimals": 18,
    "supply": 1.0823458853519992,
-   "head_block": 109794428,
+   "head_block": 109795767,
+   "supply_block": 109795767,
    "start_block": null,
    "events": [
     {
@@ -15860,9 +15864,9 @@
    "history": "full",
    "rpc_calls": 4,
    "explorer_errors": [],
-   "seconds": 2.5,
+   "seconds": 2.3,
    "source": "public",
-   "read_at": "2026-12-03T06:50:36Z"
+   "read_at": "2026-12-03T06:59:22Z"
   },
   {
    "chain": "solana",
@@ -15874,7 +15878,7 @@
    "rpc_calls": 1,
    "seconds": 0.1,
    "source": "public",
-   "read_at": "2026-12-03T06:50:35Z"
+   "read_at": "2026-12-03T06:59:28Z"
   },
   {
    "chain": "stellar",
@@ -119725,9 +119729,9 @@
    "history_from": "2025-10-22T03:39:59Z",
    "history_elder_ledger": 59491441,
    "opening_balance": 958805.9474615,
-   "seconds": 11.9,
+   "seconds": 33.0,
    "source": "public",
-   "read_at": "2026-12-03T06:50:42Z"
+   "read_at": "2026-12-03T06:59:33Z"
   }
  ],
  "fund_page": {
