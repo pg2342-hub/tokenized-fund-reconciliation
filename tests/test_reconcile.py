@@ -184,3 +184,11 @@ def test_flow_tie_starts_at_history_window():
     ]
     rep = reconcile(snap, BOOK, flows)
     assert [r["status"] for r in rep["flow_tie"]][:2] == ["ties", "ties"]
+
+
+def test_moves_need_the_same_amount():
+    burns = [ev("ethereum", "2026-09-01T10:00:00Z", "burn", 10.0, "b1")]
+    mints = [ev("arbitrum", "2026-09-01T11:00:00Z", "mint", 9.99, "m1")]
+    assert pair_chain_moves(burns + mints) == []
+    mints = [ev("arbitrum", "2026-09-01T11:00:00Z", "mint", 10.0000001, "m2")]
+    assert len(pair_chain_moves(burns + mints)) == 1

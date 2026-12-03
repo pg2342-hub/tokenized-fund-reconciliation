@@ -1,6 +1,6 @@
 """Reconcile a tokenized fund's onchain record against itself and against the fund's published figures.
 
-Four checks, each one a question a fund's transfer agent or auditor would ask:
+Five checks, each one a question a fund's transfer agent or auditor would ask:
 
 1. Coverage: did every chain the issuer lists return a reading?
 2. Supply roll: on each chain, does the token's supply today equal every mint minus every burn since
@@ -20,8 +20,9 @@ from collections import defaultdict
 from datetime import date, datetime, timedelta
 
 MOVE_WINDOW = timedelta(hours=24)
+MOVE_TOL = 1e-6  # shares; a move burns and mints the same amount (Stellar keeps 7 decimals, EVM tokens more)
 REL_TOL = 1e-9  # token amounts are exact integers onchain; this only absorbs float rounding
-REVIEW_MIN = 1_000_000  # shares; smaller daily mismatches are noise against a $1B fund
+REVIEW_MIN = 1_000_000  # shares; smaller daily mismatches are noise against a fund this size
 FLOW_TIE = 1.00  # dollars; published flows are to the cent, token amounts to 6 or more decimals
 FLOW_NEAR = 1_000.00  # dollars; under this a gap is rounding or a fee-sized item, over it a missing flow
 
@@ -44,7 +45,7 @@ def pair_chain_moves(events: list[dict]) -> list[tuple[dict, dict]]:
         bt = _t(b["time"])
         best, best_key = None, None
         for i, m in enumerate(mints):
-            if i in used or m["chain"] == b["chain"] or not _close(m["amount"], b["amount"]):
+            if i in used or m["chain"] == b["chain"] or abs(m["amount"] - b["amount"]) > MOVE_TOL:
                 continue
             gap = abs(_t(m["time"]) - bt)
             if gap > MOVE_WINDOW:

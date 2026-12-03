@@ -53,7 +53,7 @@ def signed(x: float, dp: int = 2) -> str:
 
 
 def within(gap: float) -> str:
-    return "to within a hundredth of a share" if abs(gap) < 0.01 else f"to within {abs(gap):,.2f} shares"
+    return "to the share" if abs(gap) < 0.5 else f"to within {abs(gap):,.0f} shares"
 
 
 def nice_date(d: str) -> str:
@@ -191,6 +191,7 @@ def main() -> None:
     start = checked[0]["date"] if checked else ""
     end = checked[-1]["date"] if checked else ""
     gap = tie["onchain"] - tie["shares_outstanding"]
+    worst = max((t["onchain"] - t["shares_outstanding"] for t in rep["ties"]), key=abs)
     moves = rep["chain_moves"]
     move_total = sum(m["burn"]["amount"] for m in moves)
     pending = [r for r in flows if r["status"] == "not yet published"]
@@ -254,7 +255,7 @@ def main() -> None:
 
     status_chip = '<span class="chip ok big">Ties</span>' if ok_status else f'<span class="chip brk big">{esc(rep["status"])}</span>'
     status_line = (
-        f"All 8 chains read; every chain with a history matches its own mints and burns, and onchain supply matches the fund's register {within(gap)}"
+        f"All 8 chains read; every chain with a history matches its own mints and burns, and onchain supply matches the fund's published shares outstanding {within(worst)}"
         if ok_status
         else "; ".join(f["title"] for f in breaks)
     )
@@ -275,10 +276,10 @@ def main() -> None:
     <div class="vnum"><b>{n_tie} of {n}</b><span>business days from {nice_date(start)} to {nice_date(end)} where onchain net new shares match the fund's published net cash flow to the dollar</span></div>
     <div class="vsay">
       <p class="vline">{pct:.0f}% of days tie exactly, {n_near} more are within $1,000, and {n_timing} are timing that the next few days reverse. {len(differs)} days are left for the transfer agent to explain.</p>
-      <p>Onchain supply on {nice_date(tie["date"])} was {sh(tie["onchain"], 2)} shares against {sh(tie["shares_outstanding"])} outstanding in the fund's register, {within(gap)}. The fund trades at $1.00, so a dollar of cash flow is a share.</p>
+      <p>Onchain supply on {nice_date(tie["date"])} was {sh(tie["onchain"])} shares against {sh(tie["shares_outstanding"])} outstanding, a match {within(gap)}. The fund trades at $1.00, so a dollar of cash flow is a share.</p>
     </div>
   </div>
-  <div class="vfoot"><b>Two things a summed report would get wrong:</b> {len(moves)} chain moves ({sh(move_total)} shares) are a holder moving between chains, not a subscription and a redemption, and {len(dups)} month-end weekend rows on the fund page repeat the Friday before them.</div>
+  <div class="vfoot"><b>Two things a summed report would get wrong:</b> {len(moves)} chain moves ({sh(move_total)} shares) are shares moving from one chain to another, not a subscription and a redemption, and {len(dups)} month-end weekend rows on the fund page repeat the Friday before them.</div>
 </section>
 
 <div class="layout">
@@ -297,7 +298,7 @@ def main() -> None:
 <div class="scroll"><table class="ledger"><thead><tr><th>Chain</th><th class="num">Supply now</th><th class="num">Minted</th><th class="num">Burned</th><th class="num">Gap</th><th class="st">Status</th></tr></thead><tbody>
 {"".join(chain_rows)}
 </tbody></table></div>
-<p class="note">Stellar's public node keeps a rolling window of history, so its roll starts mid-life with an opening balance. Solana's public node gives supply only. Both are what a paid data source would close.</p>
+<p class="note">Stellar's public node keeps a rolling window of history, so its roll starts mid-life with an opening balance. Base and Solana gave supply only: Base's public explorers and nodes refused log queries on this pull, and Solana's public node keeps no decoded history. These gaps are what a paid data source closes.</p>
 
 <h2 id="fund">Onchain against the register</h2>
 <p class="note">Onchain supply rolled back to each date the fund published shares outstanding. More shares onchain than in the register would be a break.</p>

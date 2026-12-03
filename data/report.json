@@ -190,28 +190,6 @@
   },
   {
    "burn": {
-    "chain": "stellar",
-    "time": "2025-11-03T20:36:57Z",
-    "block": null,
-    "tx": "abe82a19c43146575161f6ecff635660ebba0527a9c2aaf6cd2deedd52d98181",
-    "kind": "burn",
-    "amount": 0.27,
-    "holder": "GARAMTX7BK6KRXUAQSZHK5U4UW2OVUAEQAXMDR2RXSDJ4QGMQRFWDPS3",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2025-11-03T16:51:35Z",
-    "block": 23720108,
-    "tx": "0x085a2f0dae8b2e1236afa976f7fc875c741b329780536ffc5ee2fad7c5322080",
-    "log_index": 928,
-    "kind": "mint",
-    "amount": 0.2779342216837838,
-    "holder": "0xbe4c7aef0389058363e1ba8fc3e189037d5ae07f"
-   }
-  },
-  {
-   "burn": {
     "chain": "ethereum",
     "time": "2025-11-03T20:54:59Z",
     "block": 23721316,
@@ -410,28 +388,6 @@
   },
   {
    "burn": {
-    "chain": "stellar",
-    "time": "2026-03-05T20:35:23Z",
-    "block": null,
-    "tx": "b2efdb54bc3570d87f76ff234b9f192fe63ca5b00fcfdaf1f3c753cf90fe2f51",
-    "kind": "burn",
-    "amount": 10.0,
-    "holder": "GC2AEBKRFUOFFSMJAF4JN7SYGKN5X5RES74LKURI6GE7BSDIIROXZ5R4",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-03-04T21:05:23Z",
-    "block": 24586667,
-    "tx": "0xb0316fab059e8e8b678b937c1dbaafd847531ed48357b1933b722d3bb51f5f9a",
-    "log_index": 458,
-    "kind": "mint",
-    "amount": 9.99,
-    "holder": "0x894bb63432e8c5865a50d6bc495fa70a765cbc84"
-   }
-  },
-  {
-   "burn": {
     "chain": "ethereum",
     "time": "2026-03-09T19:35:23Z",
     "block": 24622039,
@@ -609,188 +565,12 @@
   {
    "burn": {
     "chain": "stellar",
-    "time": "2026-05-01T16:16:11Z",
-    "block": null,
-    "tx": "c71b3a74b445b91a013bdb4bcc88dbfde6b00ed42fcb16cf1894900c3f81ed17",
-    "kind": "burn",
-    "amount": 7.39e-05,
-    "holder": "GDOAASLDBUJK4AOL4WJXWJKNKLO4SKEFTTAW4CQ6MIYDBMMATMTFQ364",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:00:47Z",
-    "block": 25001452,
-    "tx": "0x7d12cfec311468bcedd5833f0ec3ff22e078c8b295715bf6b7283140d0c7052e",
-    "log_index": 519,
-    "kind": "mint",
-    "amount": 1.7371735075212e-05,
-    "holder": "0x373924ac179e6a246717efa00210b112bf04691c"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:17:02Z",
-    "block": null,
-    "tx": "419da89ed674057476ed278b945bbb426c0eb64030872a6cf20e61737df30d28",
-    "kind": "burn",
-    "amount": 0.0239704,
-    "holder": "GA4NBHTPJ4CYLM3O64I63AICF2C6QZ5F7V3BP3ZKCSWAMZOSLEJNKKRM",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:02:11Z",
-    "block": 25001459,
-    "tx": "0x608d4dd5828212a0581ab299030b4dce5c4d6d1e5e6bcefeaad907adebe29c00",
-    "log_index": 835,
-    "kind": "mint",
-    "amount": 0.014349729805679437,
-    "holder": "0xcf868d8bfe5e0815b0ca2b0fa0cd5cadb4fcd09d"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:17:59Z",
-    "block": null,
-    "tx": "cba1fb6a0fd7ff53adba7aa211f897273c2c7a390d215e1fc9aca2f1933390b0",
-    "kind": "burn",
-    "amount": 2.87e-05,
-    "holder": "GAXIYDILBX6ZKEEJBC2F3Q5CKXQX62SKMC7O6GP7VAG54SUXUKNEQG4M",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:02:35Z",
-    "block": 25001461,
-    "tx": "0x0db8ee706bb4433fe13d5b9d25a141e2e79a9c4818aae86d2daa01916ede6f3f",
-    "log_index": 556,
-    "kind": "mint",
-    "amount": 0.002830816021407626,
-    "holder": "0x52054789c20f01b672eaaa7726d0be8580354a2e"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:19:03Z",
-    "block": null,
-    "tx": "24707390b1dc8302bc723eaa64f5c7d9a76339e6f5123a7d11b7d54016070b86",
-    "kind": "burn",
-    "amount": 3.1e-05,
-    "holder": "GDEES5WUV3TXPTIB6J7SPGI5KUD7JBLE4RHSWOQVOQN7RZROIB26N67W",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:03:11Z",
-    "block": 25001464,
-    "tx": "0xc6c7ede4d1f6e2d2731dc10cf0d98e8d7c8706e4723d7108dde05f6babe0e160",
-    "log_index": 623,
-    "kind": "mint",
-    "amount": 0.001133388895712695,
-    "holder": "0x1d3d931d411a6db423ceff3d311498d87fd1ff86"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:20:51Z",
-    "block": null,
-    "tx": "ad317ac39e467539818e32a6cf662895cb2365fee063f9edd627edc8e6ad22d8",
-    "kind": "burn",
-    "amount": 0.0130836,
-    "holder": "GA6TL3KZ6U3URSSLPFVWZVRYEU477NKDMCWEGJGH63SVYQ6UTMSUXHY2",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:02:47Z",
-    "block": 25001462,
-    "tx": "0xd970711074233d1fde258e7fb6c41ea63e866254a65dcffc335755df5deaccec",
-    "log_index": 465,
-    "kind": "mint",
-    "amount": 0.017504859844543547,
-    "holder": "0x075aff8071fb03c3cfda10837ad8c2e1bda7d5da"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
     "time": "2026-05-01T16:21:50Z",
     "block": null,
     "tx": "ec97f82818f29a59d6f2ce8077d445dfbd084f6dc949b7d4ad939d0511b0d112",
     "kind": "burn",
     "amount": 1.01e-05,
     "holder": "GAJAOYVEJ3V5QO7NSA6DK7NMAPGIYLJDJEZLLPHYQDDSPNTD2RFOLPKW",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "plume",
-    "time": "2026-05-01T17:04:38Z",
-    "block": 65537506,
-    "tx": "0xe40911b6cdbc0f6381eb2729246e781857fc6232de762b69abee146993e2d5be",
-    "log_index": 0,
-    "kind": "mint",
-    "amount": 0.000222650237948236,
-    "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:22:02Z",
-    "block": null,
-    "tx": "88b6dc674470c7497ab9b3e44fe5b7c2be53bef3190dcd595d7bdd943f0ae8fe",
-    "kind": "burn",
-    "amount": 0.0090197,
-    "holder": "GBCUQVNPU2Q546OG5VITRYE5XL5MTQD3QSUNODQ5SBN73KOL3S5NWQP5",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:04:23Z",
-    "block": 25001470,
-    "tx": "0xf7d28b75f10f58128cb9a0766ee713fdd6f12c11e57013c05ee42df61a132a73",
-    "log_index": 652,
-    "kind": "mint",
-    "amount": 0.0140031125523121,
-    "holder": "0x9acd8edc88d697613838f67a4a80508e99eb0f40"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:22:53Z",
-    "block": null,
-    "tx": "4aae2b9f705429b71b6f4f75ff1974fb1ee7855cf69a221d7029deb4e2161ed6",
-    "kind": "burn",
-    "amount": 0.0004604,
-    "holder": "GA5FX2CRNTE7TQUQAMTIAFO55ORENLRK3KX233BGCZMRMSHCH7RDRFXY",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:07:59Z",
-    "block": 25001488,
-    "tx": "0x7879a7e636bce00220c36324ea6a6c58de71157f05ae8b647dd6bb058ad6b1cf",
-    "log_index": 861,
-    "kind": "mint",
-    "amount": 0.002822004010096702,
-    "holder": "0xbf768de68068377b33de6be6eda3e18ea590e954"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:23:33Z",
-    "block": null,
-    "tx": "650a1cb1ac486dc853272bf38c63ce2b845dfcd79bfdf138fac0c782436d3722",
-    "kind": "burn",
-    "amount": 8.99e-05,
-    "holder": "GATNV5HQI4ZPDY6DXFOV5XFTE2FK7DG3TY5N6PW572W55BOJL7MQWNG7",
     "op": "payment"
    },
    "mint": {
@@ -802,270 +582,6 @@
     "kind": "mint",
     "amount": 9.792859189216e-06,
     "holder": "0x9fb222a06e609a67332a050061840493708cc96b"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:24:03Z",
-    "block": null,
-    "tx": "945cb143b7b7930c7e5343564a43b5e2215accb7d0a7f8736c212e2b8b595aa4",
-    "kind": "burn",
-    "amount": 5.99e-05,
-    "holder": "GCZJUBSEV2O3R5EKT5ESLEWINQNGITHJLLIIIFCCSK6BTMLG7ZT3YNHE",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:09:23Z",
-    "block": 25001495,
-    "tx": "0x0ab14ea7587505377c68376a308254edecc3fc6f168d04ca700c6d43dd2dcea4",
-    "log_index": 436,
-    "kind": "mint",
-    "amount": 0.003954276,
-    "holder": "0xaa935562071cefb2ab1538437190764ee0c17eab"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:25:30Z",
-    "block": null,
-    "tx": "0fc0461c68c5289cb9289234a3d44c538b6830d2d9d9bc7d4cfc211ab0bfaca5",
-    "kind": "burn",
-    "amount": 0.003048,
-    "holder": "GB7ZXU3K3375WXLFXNN5HU7VEW6MTMLWVZ67VRQ3R2377Q7XUINSBKQR",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:05:11Z",
-    "block": 25001474,
-    "tx": "0x6a073ebf4124d12a9f64d47deb26295446f0a7d59b0da5f25617e0cc088d7fd3",
-    "log_index": 759,
-    "kind": "mint",
-    "amount": 0.011586413076356715,
-    "holder": "0x4f95c5ba0c7c69fb2f9340e190ccee890b3bd87c"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:26:23Z",
-    "block": null,
-    "tx": "98d23686d389941ddcda0b4b4c16729d202a99a800664409115f46db4dcdfaa5",
-    "kind": "burn",
-    "amount": 0.0030179,
-    "holder": "GBE2H66XBALCBQRFDTUAWJSCXAE2LDVLFXF7WBF7YDNSQWWZ2EGE5SZX",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:07:35Z",
-    "block": 25001486,
-    "tx": "0x46cca18521b8773fe294d8e510cc884b99772a599e10474e42acf64a436f55ea",
-    "log_index": 666,
-    "kind": "mint",
-    "amount": 0.011292417025487249,
-    "holder": "0xad761425638db089e2a00bab31d7de80b4446415"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:27:17Z",
-    "block": null,
-    "tx": "22e65819b0769178d7b31c1e17579aa6fe168bb1761e15635811ecf6822c22ff",
-    "kind": "burn",
-    "amount": 0.0307415,
-    "holder": "GCEWIMQSLC4JPBZEUCTAF2BNA3ZIYUESPBC2R6MJTM3C4BBGARZDQAEU",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:02:59Z",
-    "block": 25001463,
-    "tx": "0xc34664ed1b2b964cb9a6badc5b0b75863449246f6bfb715168029451f3e0c4fa",
-    "log_index": 562,
-    "kind": "mint",
-    "amount": 0.034001666871380815,
-    "holder": "0x05327328807f48dbc72d767885c41e445b55c4ff"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:28:15Z",
-    "block": null,
-    "tx": "1dc202b22131473dfb13b150c4fdef7ae1eacea6140b98d59800a34231837f50",
-    "kind": "burn",
-    "amount": 0.0030243,
-    "holder": "GCQAPB4TXANKTRDYGXU3L5VSEMD4YFQEPUZJGJ66QJ2GMTZJMN754JWY",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:07:35Z",
-    "block": 25001486,
-    "tx": "0x28f1b16ab08ae9b6ad6a11111cc20c5e0ec11d868cbe2c7d16f326b011f3fac2",
-    "log_index": 668,
-    "kind": "mint",
-    "amount": 0.011294840175269417,
-    "holder": "0xe07ebe24b497824f0c1e9c3ffa4218e2bf916922"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:29:03Z",
-    "block": null,
-    "tx": "405d1f6806a714b712f3c78dd63c8704f59edb49ecfca3db25382f9fad2be7c2",
-    "kind": "burn",
-    "amount": 0.0152553,
-    "holder": "GA5BGFYH6MNJYPQ6TEWXDCYZXX2D6YQ26ZFFWH4ZPPCGVARJWRTOALUO",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:03:11Z",
-    "block": 25001464,
-    "tx": "0x59646bd6e633a80b2cbec3700476a1e903adab97b7478144b5084aa9aa2c2299",
-    "log_index": 624,
-    "kind": "mint",
-    "amount": 0.02265714381298842,
-    "holder": "0xd9f7e1c8e1c6c3dbe9964e727b2d96b67fd12a85"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:30:11Z",
-    "block": null,
-    "tx": "d4e89f4558c536ac0bc8387fcebbf8966b90fbaf8cbda9df7b05c6feef84fd76",
-    "kind": "burn",
-    "amount": 4.2e-06,
-    "holder": "GB6M6ZZQU4XU6SYSUAFYKSP4RTBQYCA4664SQXP7KRDIM4UFPQFADB7L",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:09:35Z",
-    "block": 25001496,
-    "tx": "0x8c2eb652a9061841d81ee2a24f358bd3ffb3be0d414fe7dedfc7df3a356d4553",
-    "log_index": 416,
-    "kind": "mint",
-    "amount": 0.00187656,
-    "holder": "0xa6082520589fa2b772a024427a4bca9920ebe6b2"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:40:25Z",
-    "block": null,
-    "tx": "8c3966571867e223e6e8709b070c34b35f4b39bd1b6e245133665e662ca258d7",
-    "kind": "burn",
-    "amount": 28.2389692,
-    "holder": "GAD7YSEOYI7JPIXCPRK2OWFFGAOKTH3S5RL3SBGYJB2TX62KZLSH4RGO",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:03:23Z",
-    "block": 25001465,
-    "tx": "0x5f0d3f6206c467d6ce281f1eb3c44ade0104d47c856389b3b0c7f97113bca3d5",
-    "log_index": 569,
-    "kind": "mint",
-    "amount": 28.23995505307229,
-    "holder": "0x71df7b1c33945ecde8e54da5be05f5b4f0fd8eb4"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:45:39Z",
-    "block": null,
-    "tx": "8e4faaa1fed57fc5ea4c1c9dddeb02446b04fae36af04705ef3f80513af081f4",
-    "kind": "burn",
-    "amount": 0.0311885,
-    "holder": "GDTJPNY6V27ZN64K76JBO7ARBBY4W6QGOA5LYBQTN7ROSWR7K5ZVNXPF",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:03:47Z",
-    "block": 25001467,
-    "tx": "0xaa47bf24403b5050d740cf1fe79efcdc0b9843b1f52accc459ccded53c9c19bb",
-    "log_index": 500,
-    "kind": "mint",
-    "amount": 0.028334722392817344,
-    "holder": "0xba4cfe5537eff53f3f2fd666be52ced7c8c602c9"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:46:13Z",
-    "block": null,
-    "tx": "8bec6598cc6df980405446b3abce97e8a80307b28f81851e1df6e9a379c13ee7",
-    "kind": "burn",
-    "amount": 0.0150708,
-    "holder": "GAY6OCFFOMJ7YZFEGDK3D3CJRMFLR3EVBBS7IQHXTMGDYLHM3H6VE4AW",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:04:23Z",
-    "block": 25001470,
-    "tx": "0x80b297e2c8d9128328af86b9777899e571bf97be883470e25c9e6e63f865752b",
-    "log_index": 655,
-    "kind": "mint",
-    "amount": 0.023859145072995927,
-    "holder": "0x5d99b2bf003b48e847c9d2e7a43b2b96121fd71a"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:51:54Z",
-    "block": null,
-    "tx": "6f2fee9d63978833ffce8920bd8c461dd5be2442055302dea6e440200b1cdece",
-    "kind": "burn",
-    "amount": 0.0864169,
-    "holder": "GA7AY5PY4Y5QSYCZOHISQ7CJ2J54VZEWF4VUQ6HCFW2JH36YVXABRJVS",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:09:11Z",
-    "block": 25001494,
-    "tx": "0x5db97a0370fcef14dac13c0c493dbf9c862a1f855b89555ae03b360128d0452a",
-    "log_index": 1066,
-    "kind": "mint",
-    "amount": 0.09408869928,
-    "holder": "0x453870167eedb194012a59a6ab69fabc23439f16"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-05-01T16:52:12Z",
-    "block": null,
-    "tx": "d541027f42fb5faeeb53a7f2293a1a7945ffefe0d2d708f336d120c16296794d",
-    "kind": "burn",
-    "amount": 0.0786792,
-    "holder": "GD7XYW5ACEBHJCVQIYP7MJZ5SOQX2UGZUP5NY6NN2NC5BJPP6ZXWSXPH",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-05-01T17:07:47Z",
-    "block": 25001487,
-    "tx": "0x81b8edbebd3c72c26f5ff7f0925b4e8bb60c5d1c327b371d9971608cdca2e0f0",
-    "log_index": 614,
-    "kind": "mint",
-    "amount": 0.07197202102509115,
-    "holder": "0xa05c84c4daa64bf29b35e1ff06446fb0766e0a69"
    }
   },
   {
@@ -1131,28 +647,6 @@
     "kind": "mint",
     "amount": 1.0,
     "holder": "GAMAOEDD2PHD4MNY4L37B4H4MMABAEXZ42MHCS3VHUFR52DNWTY653ZL",
-    "op": "payment"
-   }
-  },
-  {
-   "burn": {
-    "chain": "ethereum",
-    "time": "2026-06-01T19:35:23Z",
-    "block": 25224652,
-    "tx": "0xb80983a19a5f789a022f2719f5fc074970ce89ba5b7b4387db58df4f92e3fc7f",
-    "log_index": 1400,
-    "kind": "burn",
-    "amount": 0.56,
-    "holder": "0x63a8bb98d70d0ac73460d22b6756528a087ecbf8"
-   },
-   "mint": {
-    "chain": "stellar",
-    "time": "2026-06-01T14:13:27Z",
-    "block": null,
-    "tx": "9801026138a64c32df3001d2f39e497e360cd8a8ba5f084fb1be84943b8e20db",
-    "kind": "mint",
-    "amount": 0.5639926,
-    "holder": "GC5FKQ4K4DN6UJ7TJGVM6OZOVM4JH6ICYSIMRQRNMMG6B5VD4FRNXZI2",
     "op": "payment"
    }
   },
@@ -1242,28 +736,6 @@
     "kind": "mint",
     "amount": 24000.0,
     "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-07-01T19:35:44Z",
-    "block": null,
-    "tx": "f003e0ae363fc6d9fdcd86eee60aa67893373faa80d15e3cb55c94a64e1dface",
-    "kind": "burn",
-    "amount": 0.0016702,
-    "holder": "GCPVTPOSRLQ4ZDK4R64PN6NQKOBDJVZT2MAXIVAAV2D3NQXBJYOPNRLC",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-07-01T21:42:59Z",
-    "block": 25440421,
-    "tx": "0xe769fafce1944a88f232ca01fca5eb6a664a654bdb77c28ba4775e22c56963ca",
-    "log_index": 935,
-    "kind": "mint",
-    "amount": 0.009331355860010937,
-    "holder": "0x9ca5fa9e84b877346f66f38363bdb17b510eb17a"
    }
   },
   {
@@ -1745,28 +1217,6 @@
     "block": 26056769,
     "tx": "0x5cd7069ff38068fe0aced2a8543ec5dbd02bb0ba8a76395a3b8a6625e3f36907",
     "log_index": 608,
-    "kind": "mint",
-    "amount": 1.0,
-    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
-   }
-  },
-  {
-   "burn": {
-    "chain": "stellar",
-    "time": "2026-09-28T19:35:31Z",
-    "block": null,
-    "tx": "bbdc46920760678d40e3e5e012665959ac43bd151ded38793601920f39f32c9a",
-    "kind": "burn",
-    "amount": 1.0007628,
-    "holder": "GADNGNQYDMA4B5Y33QRPICOZXXIYEQAHWYQYC3L5ZHYPERFHEGDEN23K",
-    "op": "payment"
-   },
-   "mint": {
-    "chain": "ethereum",
-    "time": "2026-09-28T20:07:47Z",
-    "block": 26078241,
-    "tx": "0x30b2d483c322a4f4034c146eb07d0b5ee849856d45ccc675dcc018e788c8ff1e",
-    "log_index": 521,
     "kind": "mint",
     "amount": 1.0,
     "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
@@ -3072,11 +2522,11 @@
   },
   {
    "date": "2025-11-03",
-   "mint": 1207906.2739881894,
-   "burn": 6598803.674574399,
-   "move": 20.27396711084189,
+   "mint": 1207906.5519224112,
+   "burn": 6598803.944574399,
+   "move": 20.0,
    "n": 616,
-   "net_new": -5390897.40058621
+   "net_new": -5390897.392651988
   },
   {
    "date": "2025-11-04",
@@ -3720,19 +3170,19 @@
   },
   {
    "date": "2026-03-04",
-   "mint": 2962.13,
+   "mint": 2972.12,
    "burn": 1013.5139025,
-   "move": 14.995000000000001,
+   "move": 10.0,
    "n": 21,
-   "net_new": 1948.6160975000003
+   "net_new": 1958.6060975
   },
   {
    "date": "2026-03-05",
    "mint": 4776.4400000000005,
-   "burn": 1000105.8844487,
-   "move": 15.0,
+   "burn": 1000115.8844487,
+   "move": 10.0,
    "n": 19,
-   "net_new": -995329.4444487001
+   "net_new": -995339.4444487001
   },
   {
    "date": "2026-03-06",
@@ -4064,11 +3514,11 @@
   },
   {
    "date": "2026-05-01",
-   "mint": 101283535.79101445,
-   "burn": 16188.2059857,
-   "move": 28.580005041883325,
+   "mint": 101283564.39877133,
+   "burn": 16216.758219,
+   "move": 9.946429594608e-06,
    "n": 764,
-   "net_new": 101267347.58502875
+   "net_new": 101267347.64055233
   },
   {
    "date": "2026-05-04",
@@ -4232,11 +3682,11 @@
   },
   {
    "date": "2026-06-01",
-   "mint": 1330890.1517295353,
-   "burn": 16517549.513423197,
-   "move": 1.5619963000000001,
+   "mint": 1330890.7157221353,
+   "burn": 16517550.073423197,
+   "move": 1.0,
    "n": 664,
-   "net_new": -15186659.361693662
+   "net_new": -15186659.357701063
   },
   {
    "date": "2026-06-02",
@@ -4408,11 +3858,11 @@
   },
   {
    "date": "2026-07-01",
-   "mint": 877645.8780313954,
-   "burn": 3711754.4916557875,
-   "move": 0.0055007779300054686,
+   "mint": 877645.8873627512,
+   "burn": 3711754.4933259874,
+   "move": 0.0,
    "n": 664,
-   "net_new": -2834108.613624392
+   "net_new": -2834108.605963236
   },
   {
    "date": "2026-07-02",
@@ -4912,11 +4362,11 @@
   },
   {
    "date": "2026-09-28",
-   "mint": 10401.49,
-   "burn": 662.9968488,
-   "move": 1.0003814,
+   "mint": 10402.49,
+   "burn": 663.9976115999999,
+   "move": 0.0,
    "n": 18,
-   "net_new": 9738.4931512
+   "net_new": 9738.4923884
   },
   {
    "date": "2026-09-29",
@@ -5363,8 +4813,8 @@
   {
    "date": "2025-11-03",
    "published": -5390897.37,
-   "onchain": -5390897.40058621,
-   "diff": -0.03058621007949114,
+   "onchain": -5390897.392651988,
+   "diff": -0.022651988081634045,
    "status": "ties"
   },
   {
@@ -5951,16 +5401,16 @@
   {
    "date": "2026-03-04",
    "published": 1978.61,
-   "onchain": 1948.6160975000003,
-   "diff": -29.99390249999965,
+   "onchain": 1958.6060975,
+   "diff": -20.003902499999867,
    "status": "near"
   },
   {
    "date": "2026-03-05",
    "published": -995329.44,
-   "onchain": -995329.4444487001,
-   "diff": -0.0044487001141533256,
-   "status": "ties"
+   "onchain": -995339.4444487001,
+   "diff": -10.004448700114153,
+   "status": "near"
   },
   {
    "date": "2026-03-06",
@@ -6240,8 +5690,8 @@
   {
    "date": "2026-05-01",
    "published": 101267348.05,
-   "onchain": 101267347.58502875,
-   "diff": -0.46497124433517456,
+   "onchain": 101267347.64055233,
+   "diff": -0.40944766998291016,
    "status": "ties"
   },
   {
@@ -6389,8 +5839,8 @@
   {
    "date": "2026-06-01",
    "published": -15186658.92,
-   "onchain": -15186659.361693662,
-   "diff": -0.4416936617344618,
+   "onchain": -15186659.357701063,
+   "diff": -0.43770106323063374,
    "status": "ties"
   },
   {
@@ -6536,8 +5986,8 @@
   {
    "date": "2026-07-01",
    "published": -2834107.96,
-   "onchain": -2834108.613624392,
-   "diff": -0.6536243921145797,
+   "onchain": -2834108.605963236,
+   "diff": -0.6459632362239063,
    "status": "ties"
   },
   {
@@ -6963,8 +6413,8 @@
   {
    "date": "2026-09-28",
    "published": 9738.49,
-   "onchain": 9738.4931512,
-   "diff": 0.0031512000005022855,
+   "onchain": 9738.4923884,
+   "diff": 0.0023884000001999084,
    "status": "ties"
   },
   {
@@ -7318,17 +6768,17 @@
    "check": "chain_moves",
    "chain": "all",
    "severity": "info",
-   "title": "101 chain moves (6,653,301 shares) reclassified out of subscriptions and redemptions",
+   "title": "76 chain moves (6,653,261 shares) reclassified out of subscriptions and redemptions",
    "detail": "Counted as mints and burns, these would overstate both sides of the fund's onchain flows.",
-   "amount": 6653301.086377873
+   "amount": 6653260.701711573
   },
   {
    "check": "flow_tie",
    "chain": "all",
    "severity": "info",
-   "title": "209 of 276 published days since 2025-10-22 tie to the dollar; 50 more within $1,000; 10 are timing that reverses within a week",
+   "title": "208 of 276 published days since 2025-10-22 tie to the dollar; 51 more within $1,000; 10 are timing that reverses within a week",
    "detail": "Onchain net new shares (chain moves left out) against the fund's daily net shareholder cash flow. No event history from base, solana, so flows there show as differences.",
-   "amount": 209.0
+   "amount": 208.0
   },
   {
    "check": "flow_tie",
