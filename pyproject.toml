@@ -1,0 +1,26 @@
+[project]
+name = "tokenized-fund-reconciliation"
+version = "0.1.0"
+description = "Reconcile a tokenized fund's onchain holdings and mints/redemptions across chains against its published figures, and flag breaks."
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0"]
+
+[project.optional-dependencies]
+agent = ["anthropic>=0.40"]
+dev = ["pytest>=7", "ruff>=0.5"]
+
+[tool.setuptools]
+packages = ["recon", "recon.sources", "agent"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/build_demo.py" = ["E501"]

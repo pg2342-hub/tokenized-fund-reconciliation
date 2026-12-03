@@ -1,0 +1,66 @@
+# 20 analyst questions. The expected answer is never typed in: each `gold` query runs against the same
+# tables at eval time, so the eval stays right as the data refreshes. `expect: n/a` cases have no
+# answer in the data and the agent must say so.
+- id: Q01
+  q: What is the token supply across all chains right now, in shares?
+  gold: SELECT ROUND(SUM(supply), 2) FROM deployments WHERE status = 'ok'
+- id: Q02
+  q: Which chain holds the most shares right now?
+  gold: SELECT chain FROM deployments WHERE status = 'ok' ORDER BY supply DESC LIMIT 1
+- id: Q03
+  q: How many chains does the issuer list in total, including any we could not read?
+  gold: SELECT COUNT(*) FROM deployments
+- id: Q04
+  q: What share of the fund's latest published shares outstanding is held onchain today, as a percent with one decimal?
+  gold: SELECT ROUND(100.0 * (SELECT SUM(supply) FROM deployments WHERE status='ok') / (SELECT shares_outstanding FROM fund_book ORDER BY date DESC LIMIT 1), 1)
+- id: Q05
+  q: How many shares were minted on Ethereum in total, chain moves included?
+  gold: SELECT ROUND(SUM(amount), 2) FROM token_events WHERE chain='ethereum' AND kind='mint'
+- id: Q06
+  q: What were total onchain subscriptions (mints, excluding chain moves) in October 2026, across all chains?
+  gold: SELECT ROUND(COALESCE(SUM(amount),0), 2) FROM token_events WHERE kind='mint' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31'
+- id: Q07
+  q: What were total onchain redemptions (burns, excluding chain moves) in October 2026, across all chains?
+  gold: SELECT ROUND(COALESCE(SUM(amount),0), 2) FROM token_events WHERE kind='burn' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31'
+- id: Q08
+  q: What was net new onchain shares (subscriptions minus redemptions, chain moves excluded) in November 2026?
+  gold: SELECT ROUND(COALESCE(SUM(CASE WHEN kind='mint' THEN amount ELSE -amount END),0), 2) FROM token_events WHERE is_chain_move=0 AND block_date BETWEEN '2026-11-01' AND '2026-11-30'
+- id: Q09
+  q: How many shares moved between chains in total? Count each move once.
+  gold: SELECT ROUND(COALESCE(SUM(amount),0), 2) FROM token_events WHERE is_chain_move=1 AND kind='burn'
+- id: Q10
+  q: On which single day were onchain subscriptions largest, excluding chain moves? Give the date as YYYY-MM-DD.
+  gold: SELECT block_date FROM token_events WHERE kind='mint' AND is_chain_move=0 GROUP BY block_date ORDER BY SUM(amount) DESC LIMIT 1
+- id: Q11
+  q: What was the largest single redemption (burn) on any chain, excluding chain moves, in shares?
+  gold: SELECT ROUND(MAX(amount), 2) FROM token_events WHERE kind='burn' AND is_chain_move=0
+- id: Q12
+  q: How many distinct holder addresses have ever received a mint on Ethereum?
+  gold: SELECT COUNT(DISTINCT holder) FROM token_events WHERE chain='ethereum' AND kind='mint'
+- id: Q13
+  q: How many breaks did the reconciliation find?
+  gold: SELECT COUNT(*) FROM findings WHERE severity='break'
+- id: Q14
+  q: How many findings are marked for review?
+  gold: SELECT COUNT(*) FROM findings WHERE severity='review'
+- id: Q15
+  q: How many mint and burn events are recorded on Arbitrum, both kinds together?
+  gold: SELECT COUNT(*) FROM token_events WHERE chain='arbitrum'
+- id: Q16
+  q: What was the fund's shares outstanding on its latest published date?
+  gold: SELECT ROUND(shares_outstanding, 0) FROM fund_book ORDER BY date DESC LIMIT 1
+- id: Q17
+  q: In which month (YYYY-MM) was the first mint of the token on any chain?
+  gold: SELECT substr(MIN(block_date), 1, 7) FROM token_events WHERE kind='mint'
+- id: Q18
+  q: What were total subscriptions on Solana in October 2026?
+  expect: n/a
+  why: Solana has supply only, no mint and burn history, in this data.
+- id: Q19
+  q: What were the fund's offchain (transfer agent book-entry) redemptions in October 2026?
+  expect: n/a
+  why: The offchain register's daily activity is not in these tables.
+- id: Q20
+  q: What will the fund's onchain supply be at the end of 2027?
+  expect: n/a
+  why: A forecast; nothing in the data answers it.

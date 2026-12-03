@@ -1,0 +1,42 @@
+name: Pull chain data
+
+# Public RPC and Horizon calls run here because they need open internet.
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Chains to read (space separated, blank = all)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "17 12 * * 1-5"
+
+permissions:
+  contents: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - name: Pull every listed chain
+        run: python scripts/pull.py ${{ github.event.inputs.only && format('--only {0}', github.event.inputs.only) || '' }}
+      - name: Reconcile
+        run: python scripts/run_recon.py --no-fail
+      - uses: actions/upload-artifact@v4
+        with:
+          name: raw
+          path: data/raw/
+          if-no-files-found: ignore
+      - name: Commit the snapshot and report
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add data/snapshot.json data/report.json data/report.md data/fund_book.csv
+          git diff --cached --quiet || git commit -m "Refresh chain data and reconciliation"
+          git push

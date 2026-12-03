@@ -1,0 +1,42 @@
+# One tokenized money market fund, as its issuer lists it on its public fund page.
+# The issuer's transfer agent keeps the official record of shares offchain; the tokens on these
+# chains are an additional record. Every address below is copied from the fund page.
+fund:
+  name: Tokenized US Treasury money market fund
+  ticker: WTGXX
+  nav_target: 1.00          # $1.00 per share objective; 1 token = 1 share
+  source: https://www.wisdomtree.com/onchain/tokenized-funds/wtgxx
+
+deployments:
+  - chain: ethereum
+    kind: evm
+    token: "0x1feCF3d9d4Fee7f2c02917A66028a48C6706c179"
+    rpc: [https://ethereum-rpc.publicnode.com, https://eth.llamarpc.com, https://cloudflare-eth.com]
+  - chain: arbitrum
+    kind: evm
+    token: "0xfeb26f0943c3885b2cb85a9f933975356c81c33d"
+    rpc: [https://arbitrum-one-rpc.publicnode.com, https://arb1.arbitrum.io/rpc]
+  - chain: avalanche
+    kind: evm
+    token: "0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d"
+    rpc: [https://avalanche-c-chain-rpc.publicnode.com, https://api.avax.network/ext/bc/C/rpc]
+  - chain: base
+    kind: evm
+    token: "0x5096b85Ed11798fDdCB8b5CB27C399c04689c435"
+    rpc: [https://base-rpc.publicnode.com, https://mainnet.base.org]
+  - chain: optimism
+    kind: evm
+    token: "0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d"
+    rpc: [https://optimism-rpc.publicnode.com, https://mainnet.optimism.io]
+  - chain: plume
+    kind: evm
+    token: "0xCF7a8813bD3bdAF70A9f46d310Ce1EE8D80a4F5a"
+    rpc: [https://rpc.plume.org]
+  - chain: solana
+    kind: solana
+    token: Em46fxxwgY2RRoUbBMSbEjJwY62x3ESMNdhnsGpEKewm
+    rpc: [https://api.mainnet-beta.solana.com, https://solana-rpc.publicnode.com]
+  - chain: stellar
+    kind: stellar
+    issuer: GDMBNMFJ3TRFLASJ6UGETFME3PJPNKPU24C7KFDBEBPQFG2CI6UC3JG6
+    rpc: [https://horizon.stellar.org]
