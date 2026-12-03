@@ -1,10 +1,19 @@
 {
- "fetched_at": "2026-12-03T06:47:18Z",
- "status": "4 breaks",
+ "fetched_at": "2026-12-03T06:54:11Z",
+ "status": "3 breaks",
  "chains_listed": 8,
- "chains_read": 5,
- "supply_total": 20951737.57701351,
+ "chains_read": 6,
+ "supply_total": 706220322.7482928,
  "rolls": [
+  {
+   "chain": "ethereum",
+   "supply": 685268585.1712793,
+   "minted": 2163266743.0078244,
+   "burned": 1477998157.8365452,
+   "history": "full",
+   "gap": 1.1920928955078125e-07,
+   "status": "ties"
+  },
   {
    "chain": "arbitrum",
    "supply": 15756171.25709087,
@@ -45,12 +54,57 @@
    "supply": 1834575.9792988,
    "minted": 5736293.9782817,
    "burned": 4860523.9464444,
-   "history": "full",
-   "gap": 958805.9474614996,
-   "status": "break"
+   "history": "window",
+   "status": "opening balance",
+   "opening_balance": 958805.9474614996,
+   "history_from": "2025-10-22T03:39:59Z"
   }
  ],
  "chain_moves": [
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2025-03-14T17:05:23Z",
+    "block": 22046492,
+    "tx": "0xe38c7aaf614081792cbf445658adfec5b33e37a171f37a4f36bee8353c55223d",
+    "log_index": 368,
+    "kind": "burn",
+    "amount": 10.0,
+    "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
+   },
+   "mint": {
+    "chain": "arbitrum",
+    "time": "2025-03-14T20:52:44Z",
+    "block": 315720121,
+    "tx": "0xf4fc18942460f20e036229f999976f80d765a840a7a3f93a1103155dfcc0966e",
+    "log_index": 1,
+    "kind": "mint",
+    "amount": 10.0,
+    "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2025-03-17T17:05:11Z",
+    "block": 22067984,
+    "tx": "0xa49d3a5039c4fa84c0a78df86fb39a0466ba1b446af27feb0ad288647e7f1999",
+    "log_index": 303,
+    "kind": "burn",
+    "amount": 5000000.0,
+    "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
+   },
+   "mint": {
+    "chain": "arbitrum",
+    "time": "2025-03-17T21:41:48Z",
+    "block": 316764692,
+    "tx": "0xa412675dd9557f658851db34f3b20557313b516a20df8e9d4cdde2592a173fef",
+    "log_index": 2,
+    "kind": "mint",
+    "amount": 5000000.0,
+    "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
+   }
+  },
   {
    "burn": {
     "chain": "stellar",
@@ -71,6 +125,116 @@
     "kind": "mint",
     "amount": 30019.0,
     "holder": "0x71df7b1c33945ecde8e54da5be05f5b4f0fd8eb4"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2025-10-30T19:25:22Z",
+    "block": null,
+    "tx": "e13163e45039a22db5a0d8ad14e790615acc4a809a84808eee0fbc8083a73f3c",
+    "kind": "burn",
+    "amount": 500.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2025-10-30T19:25:35Z",
+    "block": 23692269,
+    "tx": "0x69d28990fb1e0d8edc0370f9bf22cea03f0632e75b48cf20276191fbd00a2cdd",
+    "log_index": 601,
+    "kind": "mint",
+    "amount": 500.0,
+    "holder": "0x497f714fe52a0af389b61fa77024d2e7919addf0"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2025-11-01T00:42:43Z",
+    "block": null,
+    "tx": "831a07f5109b9ddcf1fac7a826c9aad147e62697b9aab388fe59b6875ff76138",
+    "kind": "burn",
+    "amount": 5.0,
+    "holder": "GAXHTR7YBQRQRV2YCVZMF3S6FMFTLV5APUK6DZLBJWUQJRLCFFBQQRGD",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2025-11-01T00:42:59Z",
+    "block": 23700980,
+    "tx": "0xa4e9d3e11b01617e95e875d47737df1133a6d6b4d165cec2e83d6a60f822126c",
+    "log_index": 296,
+    "kind": "mint",
+    "amount": 5.0,
+    "holder": "0xccfec723ef4139d6e06681089ed0f9667774db08"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2025-11-03T20:36:57Z",
+    "block": null,
+    "tx": "abe82a19c43146575161f6ecff635660ebba0527a9c2aaf6cd2deedd52d98181",
+    "kind": "burn",
+    "amount": 0.27,
+    "holder": "GARAMTX7BK6KRXUAQSZHK5U4UW2OVUAEQAXMDR2RXSDJ4QGMQRFWDPS3",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2025-11-03T16:51:35Z",
+    "block": 23720108,
+    "tx": "0x085a2f0dae8b2e1236afa976f7fc875c741b329780536ffc5ee2fad7c5322080",
+    "log_index": 928,
+    "kind": "mint",
+    "amount": 0.2779342216837838,
+    "holder": "0xbe4c7aef0389058363e1ba8fc3e189037d5ae07f"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2025-11-03T20:54:59Z",
+    "block": 23721316,
+    "tx": "0xe91952769d7b4f0fc45b8f3e0e2ce3e071920bde520aea4f216668d7176daf0a",
+    "log_index": 1143,
+    "kind": "burn",
+    "amount": 20.0,
+    "holder": "0x7dd65a0e2cb3c1442f5a6ae2a106c67c27c4abd8"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2025-11-03T20:56:34Z",
+    "block": null,
+    "tx": "e39293d640b5fab6a57043e15a856b8370ca2aca2a79f14db44244334d2c6994",
+    "kind": "mint",
+    "amount": 20.0,
+    "holder": "GAQER56TCYTVTQUX6KHUT74OGLHFIKCHARLZ2WPFEGIZUXJEMF6NZAPG",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2025-11-07T14:03:59Z",
+    "block": 23747865,
+    "tx": "0xb7f9a450b63d87a5da325964051602334b507b04c5b57e0150690b4dc5fb4a47",
+    "log_index": 457,
+    "kind": "burn",
+    "amount": 500.0,
+    "holder": "0xd28d9feaaca4afed8dfc35dae5221cd0a61e0599"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2025-11-07T14:05:51Z",
+    "block": null,
+    "tx": "6682dc8ab51048a2b2eea7a9156a38eb30472183b340e9c675608ed77b9ec590",
+    "kind": "mint",
+    "amount": 500.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
    }
   },
   {
@@ -97,6 +261,336 @@
   },
   {
    "burn": {
+    "chain": "ethereum",
+    "time": "2025-12-01T19:28:23Z",
+    "block": 23920718,
+    "tx": "0xe7410eb753c4b67bf3901ea83729098e98d51925eac933c842e33e016fb0f6ab",
+    "log_index": 882,
+    "kind": "burn",
+    "amount": 5.0,
+    "holder": "0xcb1a4854ab3c9acec5ebce4c12f759eb26c57ef5"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2025-12-01T19:30:15Z",
+    "block": null,
+    "tx": "91a40f3fc2adc2d99ca0ef854f50a1941836cb79469d927ab4b0ff38495aca15",
+    "kind": "mint",
+    "amount": 5.0,
+    "holder": "GAXHTR7YBQRQRV2YCVZMF3S6FMFTLV5APUK6DZLBJWUQJRLCFFBQQRGD",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-02-11T20:35:23Z",
+    "block": null,
+    "tx": "74a31416ef348b85c16c521939a71dad1095695e53cef6c7f119c8fb61851967",
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "GAMAOEDD2PHD4MNY4L37B4H4MMABAEXZ42MHCS3VHUFR52DNWTY653ZL",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-02-12T17:56:23Z",
+    "block": 24442324,
+    "tx": "0xad0e747917cb8a3d0285c0d1c6f4ec3ef147f1e56766d0ed833b9d64ae8f9cc6",
+    "log_index": 125,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0xd9f7e1c8e1c6c3dbe9964e727b2d96b67fd12a85"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-02-12T17:21:36Z",
+    "block": null,
+    "tx": "0d98c337ee665240c05d55c0d9fdfbf697e351f51cb8efce429573ca13ca6af3",
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "GCKOLG76DIC76Z4D7LHC67V3QNDAXVMX3S2X6PPFK24XGB47MNRIRJPG",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-02-12T18:35:23Z",
+    "block": 24442517,
+    "tx": "0xdf2c09494a7fe062edc8d8e3f6cf9a90ed299030658ec1360458cdba97501d63",
+    "log_index": 1260,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0x52054789c20f01b672eaaa7726d0be8580354a2e"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-02-17T17:18:04Z",
+    "block": null,
+    "tx": "9e72fea09bb302c6d54d5fa72944e7dd87cce43cc0cfabf95fa62eda5d773940",
+    "kind": "burn",
+    "amount": 2.0,
+    "holder": "GCKOLG76DIC76Z4D7LHC67V3QNDAXVMX3S2X6PPFK24XGB47MNRIRJPG",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-02-17T17:18:23Z",
+    "block": 24477995,
+    "tx": "0x39a0172af2df0eb87abee970de0e93ef0c4a2fa1b022d4a9620cc2445eb19e6e",
+    "log_index": 980,
+    "kind": "mint",
+    "amount": 2.0,
+    "holder": "0xd9f7e1c8e1c6c3dbe9964e727b2d96b67fd12a85"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-02-18T20:35:11Z",
+    "block": 24486147,
+    "tx": "0xbc85c6a3a0f7bb6fc6eaa121e0aab4742670f013ac5fba27e940ac3522d62605",
+    "log_index": 469,
+    "kind": "burn",
+    "amount": 10.0,
+    "holder": "0x4bd0501435446eeff38632738497674286d5962e"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-02-17T22:25:52Z",
+    "block": null,
+    "tx": "b1d6f7c81b0a1dbd6a013a4123d543dc9b9c5fefe43673da45cc2d99edd2b5f4",
+    "kind": "mint",
+    "amount": 10.0,
+    "holder": "GAC75LIY3XLWR5MNLX25RZEVNJISNJYMJ3VITOWYIJP2FOTPD2QAVOYF",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-03-05T17:47:11Z",
+    "block": 24592856,
+    "tx": "0xbc3ced994c6aead735cacd3c2034aee4dfada5211fdb295567a0a6b3016394ed",
+    "log_index": 421,
+    "kind": "burn",
+    "amount": 20.0,
+    "holder": "0x894bb63432e8c5865a50d6bc495fa70a765cbc84"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-03-04T21:05:52Z",
+    "block": null,
+    "tx": "76ef8b6f46205c09ef9bed3d705cbda0eeec7cd602cc8e9d13c041621ef3f879",
+    "kind": "mint",
+    "amount": 20.0,
+    "holder": "GA5QUW3CFVTH3JHEXMMSVIMOFDLKJL4ECR6IRPJQS2ZUO6FHPVGLDQEJ",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-03-05T20:35:23Z",
+    "block": null,
+    "tx": "b2efdb54bc3570d87f76ff234b9f192fe63ca5b00fcfdaf1f3c753cf90fe2f51",
+    "kind": "burn",
+    "amount": 10.0,
+    "holder": "GC2AEBKRFUOFFSMJAF4JN7SYGKN5X5RES74LKURI6GE7BSDIIROXZ5R4",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-03-04T21:05:23Z",
+    "block": 24586667,
+    "tx": "0xb0316fab059e8e8b678b937c1dbaafd847531ed48357b1933b722d3bb51f5f9a",
+    "log_index": 458,
+    "kind": "mint",
+    "amount": 9.99,
+    "holder": "0x894bb63432e8c5865a50d6bc495fa70a765cbc84"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-03-09T19:35:23Z",
+    "block": 24622039,
+    "tx": "0x422389064446060991361877fffbcf6b5ab75ed7e09203638cf548a1a6a51083",
+    "log_index": 642,
+    "kind": "burn",
+    "amount": 10.0,
+    "holder": "0x894bb63432e8c5865a50d6bc495fa70a765cbc84"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-03-09T21:02:28Z",
+    "block": null,
+    "tx": "57ea8bf3aa371e781a1f68e72abd3bae2d9a14a6ee9698a1e8332917b71cdd97",
+    "kind": "mint",
+    "amount": 10.0,
+    "holder": "GBK7IBJ3EVVPN3BRHIK24HXME47NO53GMOBCFDXBVZIZC7ZWNDGZ2LVX",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-03-12T19:35:28Z",
+    "block": null,
+    "tx": "fa19d9d261452c175a63d0763cf1a04d07153055abd7476f819953a76f5e6641",
+    "kind": "burn",
+    "amount": 5.0,
+    "holder": "GAMAOEDD2PHD4MNY4L37B4H4MMABAEXZ42MHCS3VHUFR52DNWTY653ZL",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-03-12T20:27:35Z",
+    "block": 24643771,
+    "tx": "0x26baecfc12f4f0fcc8217ad49e1f2784b16379ca6e25d090abb0eb5cf4314986",
+    "log_index": 1110,
+    "kind": "mint",
+    "amount": 5.0,
+    "holder": "0xe07ebe24b497824f0c1e9c3ffa4218e2bf916922"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-03-13T09:33:02Z",
+    "block": null,
+    "tx": "c2a1fcae03739b5b6d8068734eb636f28e6b6aaea1a3bab2e378e4b89fffd527",
+    "kind": "burn",
+    "amount": 4.0,
+    "holder": "GCRKLII6IO526RGEASICWL3AOLTNDDKWH2FZQX7HUVSQGYIHF664UHJC",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-03-13T09:33:23Z",
+    "block": 24647674,
+    "tx": "0xa59667b8098de7ebbfab39c36cd9a3357188ded572db3e25d88efaea040996e6",
+    "log_index": 602,
+    "kind": "mint",
+    "amount": 4.0,
+    "holder": "0xad761425638db089e2a00bab31d7de80b4446415"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-04-06T20:33:02Z",
+    "block": null,
+    "tx": "670610b972de942c8c191c6d9327c4235827eef32e5a65cd62512c503c4633a2",
+    "kind": "burn",
+    "amount": 2000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-04-07T01:11:35Z",
+    "block": 24824435,
+    "tx": "0x3b644a7e0e8d027e6f6060f783b318e6a01395846eb614b33e9bb626f554031d",
+    "log_index": 1123,
+    "kind": "mint",
+    "amount": 2000.0,
+    "holder": "0x497f714fe52a0af389b61fa77024d2e7919addf0"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-04-08T21:44:19Z",
+    "block": null,
+    "tx": "9d7415894985ff595d4004c0978ece2fc400f430edb39411b803dcce5f3c7161",
+    "kind": "burn",
+    "amount": 110.72,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-04-08T21:44:47Z",
+    "block": 24837764,
+    "tx": "0x2901a4c960452eb8059cf750998a3ae4b31442b2431059933b3410918cfbaaae",
+    "log_index": 1386,
+    "kind": "mint",
+    "amount": 110.72,
+    "holder": "0x497f714fe52a0af389b61fa77024d2e7919addf0"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-04-15T16:36:11Z",
+    "block": 24886450,
+    "tx": "0xc7979733574bdf68ef7b56bd2c1b029fb81b284d7d630571563b63008cc393a8",
+    "log_index": 1066,
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "0x419dc0d9fcd2e7f9c914f2b0ef19bb197665dbf4"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-04-15T16:37:37Z",
+    "block": null,
+    "tx": "b811418aec886bd1aabc09809aec9e4ca912f30e7e0018cf3fd3ac502559df7b",
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "GAMAOEDD2PHD4MNY4L37B4H4MMABAEXZ42MHCS3VHUFR52DNWTY653ZL",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-04-15T16:37:49Z",
+    "block": null,
+    "tx": "f428d6a7892f6106c918c014bda7efcf0f5d2dfabc0bf0f0d737d27128578197",
+    "kind": "burn",
+    "amount": 5.0,
+    "holder": "GAMAOEDD2PHD4MNY4L37B4H4MMABAEXZ42MHCS3VHUFR52DNWTY653ZL",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-04-15T16:38:11Z",
+    "block": 24886460,
+    "tx": "0x26ffa2a1dc970e07923f146c52d266823d21ecaf48033712bc3d23fc0d233769",
+    "log_index": 718,
+    "kind": "mint",
+    "amount": 5.0,
+    "holder": "0x075aff8071fb03c3cfda10837ad8c2e1bda7d5da"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-04-21T21:38:31Z",
+    "block": null,
+    "tx": "6a83bb6c7e30f6a37fbb7df3e2af4bcd5c267c22329e77b3a42d6994f1bb5591",
+    "kind": "burn",
+    "amount": 1000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-04-21T21:38:47Z",
+    "block": 24931039,
+    "tx": "0x28de5a75775bcd6dae1723a1a55beb6ffa5726b6aa6513deed152929a9976560",
+    "log_index": 1013,
+    "kind": "mint",
+    "amount": 1000.0,
+    "holder": "0x497f714fe52a0af389b61fa77024d2e7919addf0"
+   }
+  },
+  {
+   "burn": {
     "chain": "stellar",
     "time": "2026-05-01T16:16:11Z",
     "block": null,
@@ -104,6 +598,116 @@
     "kind": "burn",
     "amount": 7.39e-05,
     "holder": "GDOAASLDBUJK4AOL4WJXWJKNKLO4SKEFTTAW4CQ6MIYDBMMATMTFQ364",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:00:47Z",
+    "block": 25001452,
+    "tx": "0x7d12cfec311468bcedd5833f0ec3ff22e078c8b295715bf6b7283140d0c7052e",
+    "log_index": 519,
+    "kind": "mint",
+    "amount": 1.7371735075212e-05,
+    "holder": "0x373924ac179e6a246717efa00210b112bf04691c"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:17:02Z",
+    "block": null,
+    "tx": "419da89ed674057476ed278b945bbb426c0eb64030872a6cf20e61737df30d28",
+    "kind": "burn",
+    "amount": 0.0239704,
+    "holder": "GA4NBHTPJ4CYLM3O64I63AICF2C6QZ5F7V3BP3ZKCSWAMZOSLEJNKKRM",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:02:11Z",
+    "block": 25001459,
+    "tx": "0x608d4dd5828212a0581ab299030b4dce5c4d6d1e5e6bcefeaad907adebe29c00",
+    "log_index": 835,
+    "kind": "mint",
+    "amount": 0.014349729805679437,
+    "holder": "0xcf868d8bfe5e0815b0ca2b0fa0cd5cadb4fcd09d"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:17:59Z",
+    "block": null,
+    "tx": "cba1fb6a0fd7ff53adba7aa211f897273c2c7a390d215e1fc9aca2f1933390b0",
+    "kind": "burn",
+    "amount": 2.87e-05,
+    "holder": "GAXIYDILBX6ZKEEJBC2F3Q5CKXQX62SKMC7O6GP7VAG54SUXUKNEQG4M",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:02:35Z",
+    "block": 25001461,
+    "tx": "0x0db8ee706bb4433fe13d5b9d25a141e2e79a9c4818aae86d2daa01916ede6f3f",
+    "log_index": 556,
+    "kind": "mint",
+    "amount": 0.002830816021407626,
+    "holder": "0x52054789c20f01b672eaaa7726d0be8580354a2e"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:19:03Z",
+    "block": null,
+    "tx": "24707390b1dc8302bc723eaa64f5c7d9a76339e6f5123a7d11b7d54016070b86",
+    "kind": "burn",
+    "amount": 3.1e-05,
+    "holder": "GDEES5WUV3TXPTIB6J7SPGI5KUD7JBLE4RHSWOQVOQN7RZROIB26N67W",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:03:11Z",
+    "block": 25001464,
+    "tx": "0xc6c7ede4d1f6e2d2731dc10cf0d98e8d7c8706e4723d7108dde05f6babe0e160",
+    "log_index": 623,
+    "kind": "mint",
+    "amount": 0.001133388895712695,
+    "holder": "0x1d3d931d411a6db423ceff3d311498d87fd1ff86"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:20:51Z",
+    "block": null,
+    "tx": "ad317ac39e467539818e32a6cf662895cb2365fee063f9edd627edc8e6ad22d8",
+    "kind": "burn",
+    "amount": 0.0130836,
+    "holder": "GA6TL3KZ6U3URSSLPFVWZVRYEU477NKDMCWEGJGH63SVYQ6UTMSUXHY2",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:02:47Z",
+    "block": 25001462,
+    "tx": "0xd970711074233d1fde258e7fb6c41ea63e866254a65dcffc335755df5deaccec",
+    "log_index": 465,
+    "kind": "mint",
+    "amount": 0.017504859844543547,
+    "holder": "0x075aff8071fb03c3cfda10837ad8c2e1bda7d5da"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:21:50Z",
+    "block": null,
+    "tx": "ec97f82818f29a59d6f2ce8077d445dfbd084f6dc949b7d4ad939d0511b0d112",
+    "kind": "burn",
+    "amount": 1.01e-05,
+    "holder": "GAJAOYVEJ3V5QO7NSA6DK7NMAPGIYLJDJEZLLPHYQDDSPNTD2RFOLPKW",
     "op": "payment"
    },
    "mint": {
@@ -115,6 +719,380 @@
     "kind": "mint",
     "amount": 0.000222650237948236,
     "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:22:02Z",
+    "block": null,
+    "tx": "88b6dc674470c7497ab9b3e44fe5b7c2be53bef3190dcd595d7bdd943f0ae8fe",
+    "kind": "burn",
+    "amount": 0.0090197,
+    "holder": "GBCUQVNPU2Q546OG5VITRYE5XL5MTQD3QSUNODQ5SBN73KOL3S5NWQP5",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:04:23Z",
+    "block": 25001470,
+    "tx": "0xf7d28b75f10f58128cb9a0766ee713fdd6f12c11e57013c05ee42df61a132a73",
+    "log_index": 652,
+    "kind": "mint",
+    "amount": 0.0140031125523121,
+    "holder": "0x9acd8edc88d697613838f67a4a80508e99eb0f40"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:22:53Z",
+    "block": null,
+    "tx": "4aae2b9f705429b71b6f4f75ff1974fb1ee7855cf69a221d7029deb4e2161ed6",
+    "kind": "burn",
+    "amount": 0.0004604,
+    "holder": "GA5FX2CRNTE7TQUQAMTIAFO55ORENLRK3KX233BGCZMRMSHCH7RDRFXY",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:07:59Z",
+    "block": 25001488,
+    "tx": "0x7879a7e636bce00220c36324ea6a6c58de71157f05ae8b647dd6bb058ad6b1cf",
+    "log_index": 861,
+    "kind": "mint",
+    "amount": 0.002822004010096702,
+    "holder": "0xbf768de68068377b33de6be6eda3e18ea590e954"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:23:33Z",
+    "block": null,
+    "tx": "650a1cb1ac486dc853272bf38c63ce2b845dfcd79bfdf138fac0c782436d3722",
+    "kind": "burn",
+    "amount": 8.99e-05,
+    "holder": "GATNV5HQI4ZPDY6DXFOV5XFTE2FK7DG3TY5N6PW572W55BOJL7MQWNG7",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:08:11Z",
+    "block": 25001489,
+    "tx": "0x4c156592a483a8fe9104ee0f8318f432840e97157bb8b71fd25ab4e2b7090a8a",
+    "log_index": 433,
+    "kind": "mint",
+    "amount": 9.792859189216e-06,
+    "holder": "0x9fb222a06e609a67332a050061840493708cc96b"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:24:03Z",
+    "block": null,
+    "tx": "945cb143b7b7930c7e5343564a43b5e2215accb7d0a7f8736c212e2b8b595aa4",
+    "kind": "burn",
+    "amount": 5.99e-05,
+    "holder": "GCZJUBSEV2O3R5EKT5ESLEWINQNGITHJLLIIIFCCSK6BTMLG7ZT3YNHE",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:09:23Z",
+    "block": 25001495,
+    "tx": "0x0ab14ea7587505377c68376a308254edecc3fc6f168d04ca700c6d43dd2dcea4",
+    "log_index": 436,
+    "kind": "mint",
+    "amount": 0.003954276,
+    "holder": "0xaa935562071cefb2ab1538437190764ee0c17eab"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:25:30Z",
+    "block": null,
+    "tx": "0fc0461c68c5289cb9289234a3d44c538b6830d2d9d9bc7d4cfc211ab0bfaca5",
+    "kind": "burn",
+    "amount": 0.003048,
+    "holder": "GB7ZXU3K3375WXLFXNN5HU7VEW6MTMLWVZ67VRQ3R2377Q7XUINSBKQR",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:05:11Z",
+    "block": 25001474,
+    "tx": "0x6a073ebf4124d12a9f64d47deb26295446f0a7d59b0da5f25617e0cc088d7fd3",
+    "log_index": 759,
+    "kind": "mint",
+    "amount": 0.011586413076356715,
+    "holder": "0x4f95c5ba0c7c69fb2f9340e190ccee890b3bd87c"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:26:23Z",
+    "block": null,
+    "tx": "98d23686d389941ddcda0b4b4c16729d202a99a800664409115f46db4dcdfaa5",
+    "kind": "burn",
+    "amount": 0.0030179,
+    "holder": "GBE2H66XBALCBQRFDTUAWJSCXAE2LDVLFXF7WBF7YDNSQWWZ2EGE5SZX",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:07:35Z",
+    "block": 25001486,
+    "tx": "0x46cca18521b8773fe294d8e510cc884b99772a599e10474e42acf64a436f55ea",
+    "log_index": 666,
+    "kind": "mint",
+    "amount": 0.011292417025487249,
+    "holder": "0xad761425638db089e2a00bab31d7de80b4446415"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:27:17Z",
+    "block": null,
+    "tx": "22e65819b0769178d7b31c1e17579aa6fe168bb1761e15635811ecf6822c22ff",
+    "kind": "burn",
+    "amount": 0.0307415,
+    "holder": "GCEWIMQSLC4JPBZEUCTAF2BNA3ZIYUESPBC2R6MJTM3C4BBGARZDQAEU",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:02:59Z",
+    "block": 25001463,
+    "tx": "0xc34664ed1b2b964cb9a6badc5b0b75863449246f6bfb715168029451f3e0c4fa",
+    "log_index": 562,
+    "kind": "mint",
+    "amount": 0.034001666871380815,
+    "holder": "0x05327328807f48dbc72d767885c41e445b55c4ff"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:28:15Z",
+    "block": null,
+    "tx": "1dc202b22131473dfb13b150c4fdef7ae1eacea6140b98d59800a34231837f50",
+    "kind": "burn",
+    "amount": 0.0030243,
+    "holder": "GCQAPB4TXANKTRDYGXU3L5VSEMD4YFQEPUZJGJ66QJ2GMTZJMN754JWY",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:07:35Z",
+    "block": 25001486,
+    "tx": "0x28f1b16ab08ae9b6ad6a11111cc20c5e0ec11d868cbe2c7d16f326b011f3fac2",
+    "log_index": 668,
+    "kind": "mint",
+    "amount": 0.011294840175269417,
+    "holder": "0xe07ebe24b497824f0c1e9c3ffa4218e2bf916922"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:29:03Z",
+    "block": null,
+    "tx": "405d1f6806a714b712f3c78dd63c8704f59edb49ecfca3db25382f9fad2be7c2",
+    "kind": "burn",
+    "amount": 0.0152553,
+    "holder": "GA5BGFYH6MNJYPQ6TEWXDCYZXX2D6YQ26ZFFWH4ZPPCGVARJWRTOALUO",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:03:11Z",
+    "block": 25001464,
+    "tx": "0x59646bd6e633a80b2cbec3700476a1e903adab97b7478144b5084aa9aa2c2299",
+    "log_index": 624,
+    "kind": "mint",
+    "amount": 0.02265714381298842,
+    "holder": "0xd9f7e1c8e1c6c3dbe9964e727b2d96b67fd12a85"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:30:11Z",
+    "block": null,
+    "tx": "d4e89f4558c536ac0bc8387fcebbf8966b90fbaf8cbda9df7b05c6feef84fd76",
+    "kind": "burn",
+    "amount": 4.2e-06,
+    "holder": "GB6M6ZZQU4XU6SYSUAFYKSP4RTBQYCA4664SQXP7KRDIM4UFPQFADB7L",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:09:35Z",
+    "block": 25001496,
+    "tx": "0x8c2eb652a9061841d81ee2a24f358bd3ffb3be0d414fe7dedfc7df3a356d4553",
+    "log_index": 416,
+    "kind": "mint",
+    "amount": 0.00187656,
+    "holder": "0xa6082520589fa2b772a024427a4bca9920ebe6b2"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:40:25Z",
+    "block": null,
+    "tx": "8c3966571867e223e6e8709b070c34b35f4b39bd1b6e245133665e662ca258d7",
+    "kind": "burn",
+    "amount": 28.2389692,
+    "holder": "GAD7YSEOYI7JPIXCPRK2OWFFGAOKTH3S5RL3SBGYJB2TX62KZLSH4RGO",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:03:23Z",
+    "block": 25001465,
+    "tx": "0x5f0d3f6206c467d6ce281f1eb3c44ade0104d47c856389b3b0c7f97113bca3d5",
+    "log_index": 569,
+    "kind": "mint",
+    "amount": 28.23995505307229,
+    "holder": "0x71df7b1c33945ecde8e54da5be05f5b4f0fd8eb4"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:45:39Z",
+    "block": null,
+    "tx": "8e4faaa1fed57fc5ea4c1c9dddeb02446b04fae36af04705ef3f80513af081f4",
+    "kind": "burn",
+    "amount": 0.0311885,
+    "holder": "GDTJPNY6V27ZN64K76JBO7ARBBY4W6QGOA5LYBQTN7ROSWR7K5ZVNXPF",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:03:47Z",
+    "block": 25001467,
+    "tx": "0xaa47bf24403b5050d740cf1fe79efcdc0b9843b1f52accc459ccded53c9c19bb",
+    "log_index": 500,
+    "kind": "mint",
+    "amount": 0.028334722392817344,
+    "holder": "0xba4cfe5537eff53f3f2fd666be52ced7c8c602c9"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:46:13Z",
+    "block": null,
+    "tx": "8bec6598cc6df980405446b3abce97e8a80307b28f81851e1df6e9a379c13ee7",
+    "kind": "burn",
+    "amount": 0.0150708,
+    "holder": "GAY6OCFFOMJ7YZFEGDK3D3CJRMFLR3EVBBS7IQHXTMGDYLHM3H6VE4AW",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:04:23Z",
+    "block": 25001470,
+    "tx": "0x80b297e2c8d9128328af86b9777899e571bf97be883470e25c9e6e63f865752b",
+    "log_index": 655,
+    "kind": "mint",
+    "amount": 0.023859145072995927,
+    "holder": "0x5d99b2bf003b48e847c9d2e7a43b2b96121fd71a"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:51:54Z",
+    "block": null,
+    "tx": "6f2fee9d63978833ffce8920bd8c461dd5be2442055302dea6e440200b1cdece",
+    "kind": "burn",
+    "amount": 0.0864169,
+    "holder": "GA7AY5PY4Y5QSYCZOHISQ7CJ2J54VZEWF4VUQ6HCFW2JH36YVXABRJVS",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:09:11Z",
+    "block": 25001494,
+    "tx": "0x5db97a0370fcef14dac13c0c493dbf9c862a1f855b89555ae03b360128d0452a",
+    "log_index": 1066,
+    "kind": "mint",
+    "amount": 0.09408869928,
+    "holder": "0x453870167eedb194012a59a6ab69fabc23439f16"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-01T16:52:12Z",
+    "block": null,
+    "tx": "d541027f42fb5faeeb53a7f2293a1a7945ffefe0d2d708f336d120c16296794d",
+    "kind": "burn",
+    "amount": 0.0786792,
+    "holder": "GD7XYW5ACEBHJCVQIYP7MJZ5SOQX2UGZUP5NY6NN2NC5BJPP6ZXWSXPH",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-01T17:07:47Z",
+    "block": 25001487,
+    "tx": "0x81b8edbebd3c72c26f5ff7f0925b4e8bb60c5d1c327b371d9971608cdca2e0f0",
+    "log_index": 614,
+    "kind": "mint",
+    "amount": 0.07197202102509115,
+    "holder": "0xa05c84c4daa64bf29b35e1ff06446fb0766e0a69"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-05-11T19:35:11Z",
+    "block": 25073989,
+    "tx": "0xa0e182e439bc1d3729570a9aed436fd488a8d23f13bad1fa391a0e074024e767",
+    "log_index": 572,
+    "kind": "burn",
+    "amount": 100.0,
+    "holder": "0x63a8bb98d70d0ac73460d22b6756528a087ecbf8"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-05-11T20:06:16Z",
+    "block": null,
+    "tx": "2ec9bab58a914bcec47ac698228b4d7bbae542f4fc26056a1fb23f1c640266af",
+    "kind": "mint",
+    "amount": 100.0,
+    "holder": "GATGJ7D4MKTLN7H4HRMJGADGP5V6TMZRNGZILFZVNZ2UYEAJAGUCP3IW",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-05-21T21:55:06Z",
+    "block": null,
+    "tx": "8842cee4ac722874a1a0a26a58c363f7233a17d54d90746a643469ef36d4abf9",
+    "kind": "burn",
+    "amount": 20.0,
+    "holder": "GBCJ6CLCNAD33MYEQH43XQOI5Q4TRFWKONEYKVFX5763OLDXLS4E7QLP",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-05-21T21:55:23Z",
+    "block": 25146450,
+    "tx": "0xe612fa244a8c8ccd29dbbbd3d02432afaa93dfa223332e66b47756890bf4a07f",
+    "log_index": 915,
+    "kind": "mint",
+    "amount": 20.0,
+    "holder": "0xbfe996a7967a4715e9384d5d594c95ff8dcad8e9"
    }
   },
   {
@@ -141,6 +1119,116 @@
   },
   {
    "burn": {
+    "chain": "ethereum",
+    "time": "2026-06-01T19:35:23Z",
+    "block": 25224652,
+    "tx": "0xb80983a19a5f789a022f2719f5fc074970ce89ba5b7b4387db58df4f92e3fc7f",
+    "log_index": 1400,
+    "kind": "burn",
+    "amount": 0.56,
+    "holder": "0x63a8bb98d70d0ac73460d22b6756528a087ecbf8"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-06-01T14:13:27Z",
+    "block": null,
+    "tx": "9801026138a64c32df3001d2f39e497e360cd8a8ba5f084fb1be84943b8e20db",
+    "kind": "mint",
+    "amount": 0.5639926,
+    "holder": "GC5FKQ4K4DN6UJ7TJGVM6OZOVM4JH6ICYSIMRQRNMMG6B5VD4FRNXZI2",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-06-04T19:35:11Z",
+    "block": 25246146,
+    "tx": "0x58c088a08ea2176f1ea76d6a7f0467b49f16d36573b32af9b99846fa250407e1",
+    "log_index": 807,
+    "kind": "burn",
+    "amount": 100.0,
+    "holder": "0x63a8bb98d70d0ac73460d22b6756528a087ecbf8"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-06-03T20:09:43Z",
+    "block": null,
+    "tx": "451ea91c046135710ab482e061c8cbe781cf323f5a415e56932a1228338a6e42",
+    "kind": "mint",
+    "amount": 100.0,
+    "holder": "GCHQAMAO6FX64LFBRTCTWM5ZIE5EN3GBH3B4ICG7PJCE3KDTOVJTS6PW",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-06-23T19:49:23Z",
+    "block": 25382507,
+    "tx": "0x1fdbaa64e9081166fa11140e78adafaa38d7862fda3184589d0f4bcec31f43ec",
+    "log_index": 1343,
+    "kind": "burn",
+    "amount": 3125.3054749707658,
+    "holder": "0xd28d9feaaca4afed8dfc35dae5221cd0a61e0599"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-06-23T19:50:55Z",
+    "block": null,
+    "tx": "7e7534e85fda460cf2c8efe3b89ea7962d2598a2da70aa58bf81b6511aff9bec",
+    "kind": "mint",
+    "amount": 3125.3054749,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-06-25T19:35:35Z",
+    "block": 25396766,
+    "tx": "0xf8a13f32d9b1c95287e8fc7b85165eb6eb4b01c7f288766570d565b0b0b199b0",
+    "log_index": 273,
+    "kind": "burn",
+    "amount": 5.0,
+    "holder": "0x63a8bb98d70d0ac73460d22b6756528a087ecbf8"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-06-25T20:07:06Z",
+    "block": null,
+    "tx": "2c3c5b8897b8ce19faf16889872aec86a73d47991fa1b515ab066a89934e3c22",
+    "kind": "mint",
+    "amount": 5.0,
+    "holder": "GCDWX3NDJ6C3LPK43RXO3Y6V6RVCFJYEGNUTBHUHH4LST4UFAJ6GFL7I",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-06-28T11:35:23Z",
+    "block": null,
+    "tx": "6595af891e192cce3fcc813cb003a553fd766964d915c153c8b2f0bd92fd9237",
+    "kind": "burn",
+    "amount": 24000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-06-28T11:35:35Z",
+    "block": 25415895,
+    "tx": "0x366de39e4d5b3ebc5d342c41a8419390e0bde09076d0e302a69a1467e13953f5",
+    "log_index": 1512,
+    "kind": "mint",
+    "amount": 24000.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
     "chain": "stellar",
     "time": "2026-07-01T19:35:44Z",
     "block": null,
@@ -151,14 +1239,322 @@
     "op": "payment"
    },
    "mint": {
-    "chain": "arbitrum",
-    "time": "2026-07-01T14:27:35Z",
-    "block": 479298223,
-    "tx": "0xf145c597ff2d40a8d48ad756f7cabf2b2c3543a969f3a594248ebd71f7bef7ed",
-    "log_index": 21,
+    "chain": "ethereum",
+    "time": "2026-07-01T21:42:59Z",
+    "block": 25440421,
+    "tx": "0xe769fafce1944a88f232ca01fca5eb6a664a654bdb77c28ba4775e22c56963ca",
+    "log_index": 935,
     "kind": "mint",
-    "amount": 1.315855020942e-06,
-    "holder": "0x8ff7fc3ffeb1f813957e8c2afadbe456d8758921"
+    "amount": 0.009331355860010937,
+    "holder": "0x9ca5fa9e84b877346f66f38363bdb17b510eb17a"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-07-02T15:56:11Z",
+    "block": null,
+    "tx": "3abaa5382f4c31b265b718be083df412fc6fb6b6ad7bdd0f7c7d6bfcc5b761cf",
+    "kind": "burn",
+    "amount": 5000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-07-02T15:56:23Z",
+    "block": 25445862,
+    "tx": "0xb991d339035f32769e8bcadcf70b55165e9d63c388431d2df81f2041dd2d807d",
+    "log_index": 769,
+    "kind": "mint",
+    "amount": 5000.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-07-08T13:17:47Z",
+    "block": 25488095,
+    "tx": "0xfb28111f3379d10fa65305d4748dc42e89717629a622e92b7afd179638bd289e",
+    "log_index": 761,
+    "kind": "burn",
+    "amount": 0.2951663502809,
+    "holder": "0xd28d9feaaca4afed8dfc35dae5221cd0a61e0599"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-07-08T13:18:13Z",
+    "block": null,
+    "tx": "e093b68aafeb1df6978fa21d70cb11f1d4ab4b6c8293269975dc13186f9e0ab5",
+    "kind": "mint",
+    "amount": 0.2951663,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-07-14T13:26:13Z",
+    "block": null,
+    "tx": "412123e206f5ea83961832d862b1fd41a9964c0673d77ccd4bd73e7862f9fa21",
+    "kind": "burn",
+    "amount": 8900.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-07-14T13:26:47Z",
+    "block": 25531175,
+    "tx": "0x2c0381ed40c7014b05d694b611ce1df5d244470fe01fc7b86be8371ee78788f6",
+    "log_index": 1391,
+    "kind": "mint",
+    "amount": 8900.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-07-15T04:28:12Z",
+    "block": null,
+    "tx": "9b5606e4b421870211f9ead35ab6b62dbcda4ba33911a473f76d59b70e83bb1b",
+    "kind": "burn",
+    "amount": 500000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-07-15T04:28:23Z",
+    "block": 25535661,
+    "tx": "0xced6ee44b8fa5bcc47215c4048b32bc860e4f38be808357c6f76a8a03f02954f",
+    "log_index": 535,
+    "kind": "mint",
+    "amount": 500000.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-07-16T00:50:34Z",
+    "block": null,
+    "tx": "587f7dad516a6a34e62a23d5f411cb4e9a9a0625f2481179178d18d4e63d8f11",
+    "kind": "burn",
+    "amount": 5000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-07-16T00:50:47Z",
+    "block": 25541753,
+    "tx": "0x89d75692c2c450e43daf78adc8131cff2b7ce2c30c881f6acb1b5d3f0a055932",
+    "log_index": 538,
+    "kind": "mint",
+    "amount": 5000.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-07-24T19:36:07Z",
+    "block": null,
+    "tx": "caabbbc7b3554184757e421c3e5760ffbd8335077c107b6267ce3ddaae612740",
+    "kind": "burn",
+    "amount": 10.0,
+    "holder": "GCCQBYCB646WNDBJ3B7GRVVY6LVQ2CQVL4E7VOIF2OWDWNSUSDCCRYV3",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-07-23T20:10:11Z",
+    "block": 25597728,
+    "tx": "0x96458c53ddc666a58c485842b69645b057ce81660936b07daaa33ff3e7a2ac6c",
+    "log_index": 625,
+    "kind": "mint",
+    "amount": 10.0,
+    "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-08-01T04:47:39Z",
+    "block": null,
+    "tx": "37e27887d78d22afbe5a743e108c7934b31d543d2aca526339635730b783f6a6",
+    "kind": "burn",
+    "amount": 5000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-08-01T04:47:59Z",
+    "block": 25657726,
+    "tx": "0x763b63ac5a7926b54ae68ed28f1c5009646633996a347bba7beb861ea7de6790",
+    "log_index": 1069,
+    "kind": "mint",
+    "amount": 5000.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-08-07T19:35:11Z",
+    "block": 25705211,
+    "tx": "0xe45a111c0bd0ec621ffcb0ee846091dc29d7a7e2b1930b4b4da0deec259e89f7",
+    "log_index": 600,
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "0x4814879a54962ae7f91a06e0156b29df46853343"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-08-07T20:27:58Z",
+    "block": null,
+    "tx": "d59a0f4946caba15a2a73b86172e3bfb65bbef50bae49429d1b9d7499ee0deb7",
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "GBMKIRRWG2SVKPNCDKIXDYTL6Y3C3AUCLX4LBE5VFMKM6LDWYD7OGBSL",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-08-10T19:35:35Z",
+    "block": 25726726,
+    "tx": "0x13606477db60014cb5e2b4b8e14145053f291709f95d14d78e07d863076fb443",
+    "log_index": 934,
+    "kind": "burn",
+    "amount": 5.0,
+    "holder": "0x8d68480ea48003dbb7fef6c0d486d86fab921740"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-08-10T20:12:27Z",
+    "block": null,
+    "tx": "423125fe2653319f11446562135c70b6c9fa722e21e18d9d4aee34debc3560db",
+    "kind": "mint",
+    "amount": 5.0,
+    "holder": "GCGCHJ7OEQ5J2ZFZW2O3LYX4GBQOOURZD2PSEBE3NKH4NB4HDBA4V2ZS",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-08-15T01:05:29Z",
+    "block": null,
+    "tx": "07b1fbaf8b0b825ca74c78a33d1d6c04c1f4803def319ebbf1e3bb0e171621bb",
+    "kind": "burn",
+    "amount": 5000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-08-15T01:05:47Z",
+    "block": 25757048,
+    "tx": "0xcf74dcbdeacb61b3f42ea2cc90aa36efbc8da1afbffacb757e3b081575f27662",
+    "log_index": 278,
+    "kind": "mint",
+    "amount": 5000.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-08-24T19:35:11Z",
+    "block": 25827167,
+    "tx": "0xfcdc6dabd33abf5ac76578b93d21e67d827c63998ecac93b7d667fc8a12d3160",
+    "log_index": 746,
+    "kind": "burn",
+    "amount": 10.0,
+    "holder": "0x8d68480ea48003dbb7fef6c0d486d86fab921740"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-08-24T20:10:50Z",
+    "block": null,
+    "tx": "5f24beb570cccc77e7f978452f9c592ac39b3748f116c2b63013bdd811825dd3",
+    "kind": "mint",
+    "amount": 10.0,
+    "holder": "GBUM7V5757XSK6XSNUUVGL6G7PLPGCDXIHX2HK3E6LN7TLYXUZR3LGB3",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-08-28T14:14:32Z",
+    "block": null,
+    "tx": "9fa254b35e9d69445e67f41575eaada6b2501531ca0bd199feda90941af79bd1",
+    "kind": "burn",
+    "amount": 5.0,
+    "holder": "GAMAOEDD2PHD4MNY4L37B4H4MMABAEXZ42MHCS3VHUFR52DNWTY653ZL",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-08-28T14:14:47Z",
+    "block": 25854267,
+    "tx": "0xa0949d590c2ef1f5b583419e007307633119e1679e610ebb6dbdcc0e62bb5d97",
+    "log_index": 415,
+    "kind": "mint",
+    "amount": 5.0,
+    "holder": "0x075aff8071fb03c3cfda10837ad8c2e1bda7d5da"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-09-01T02:10:35Z",
+    "block": null,
+    "tx": "338ea31bbc53f0c2b4b72d98220615040eb0f18e8ab96d15a7a60fd03a22a8bf",
+    "kind": "burn",
+    "amount": 5120.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-09-01T02:10:47Z",
+    "block": 25879355,
+    "tx": "0xd34ae7509be7895bf8dd2303489ec91f7b14cbef97f39f690880c98c016eec51",
+    "log_index": 404,
+    "kind": "mint",
+    "amount": 5120.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-09-01T15:07:11Z",
+    "block": 25883224,
+    "tx": "0x183fc6e1998b389d51ce06fa40f096a20709f0e629980bc19e40606b0f2aa726",
+    "log_index": 913,
+    "kind": "burn",
+    "amount": 6.172466151736276,
+    "holder": "0xd28d9feaaca4afed8dfc35dae5221cd0a61e0599"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-09-01T15:08:39Z",
+    "block": null,
+    "tx": "507654c9ccb5edde2cb50ce49051bfed889c4b16c880b1df1c62195b2b1b3926",
+    "kind": "mint",
+    "amount": 6.1724661,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
    }
   },
   {
@@ -195,14 +1591,586 @@
     "holder": "0x4814879a54962ae7f91a06e0156b29df46853343"
    },
    "mint": {
-    "chain": "stellar",
-    "time": "2026-09-08T20:10:21Z",
-    "block": null,
-    "tx": "be9816a40bfe25843dc94aa02542133c3f76b7d02db15cbc601811cc90950c6f",
+    "chain": "ethereum",
+    "time": "2026-09-09T20:19:11Z",
+    "block": 25942157,
+    "tx": "0xde62695ab65e7eda28a7dbd88d018a7e2075b87ca6080f2f4f0188ac52f0cf17",
+    "log_index": 541,
     "kind": "mint",
     "amount": 1.0,
-    "holder": "GAU5RZXCHN3J3C6QE5A2QQAMB6QRX6LOOTDDEG6AORYSNS2GGM5I3AWJ",
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-09-10T19:35:33Z",
+    "block": null,
+    "tx": "f316f841b331277a990e6eca5fc85cad018d00ec2c8acd627908d777110179a8",
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "GCQ7NIDQT6AK34XRYH7A3N2CVUYLQC2CIGZREO3ZE2X4YVBR3VDODKS4",
     "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-09-10T20:09:59Z",
+    "block": 25949289,
+    "tx": "0x77e06d17477cf809b7cab76ac055cc4d3051e5a32ad77c7902ecd6aa9cf256e8",
+    "log_index": 257,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-09-15T22:30:11Z",
+    "block": null,
+    "tx": "893c0c7cb7b4327c568d4da942dc1e1fa2f1f81311aaaea2288bfe0234b332e5",
+    "kind": "burn",
+    "amount": 5000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-09-15T22:30:23Z",
+    "block": 25985860,
+    "tx": "0x5b88b017bc46701680c274dd3ca4b2009c7e66437f16ad58fbe2c651d189f461",
+    "log_index": 343,
+    "kind": "mint",
+    "amount": 5000.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-09-18T19:35:23Z",
+    "block": null,
+    "tx": "04575e03e56d6ecbd3c23fc5b7ad3f5dcdf59ced1db7bb1c4c6965836b024d31",
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "GBRS4XUCAAKO2HAIURKPSU6BPLND2EXKNIJYCPPY4GPOJOD6KZSYLUVE",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-09-18T20:12:23Z",
+    "block": 26006700,
+    "tx": "0xcd3d9c4a31401a1ba1f996421c436c41ea6570e15dc242dd9f30b49dce16781c",
+    "log_index": 417,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-09-22T23:54:33Z",
+    "block": null,
+    "tx": "063530898918c4f695cec25179c42eb7b297303354d9fda0d43a0298fe18451c",
+    "kind": "burn",
+    "amount": 0.0089097,
+    "holder": "GBAJFV6XHO42MHHR55X5AKFXIONEZ4VIXSGC26QI2WKFZM67WQTFP55Q",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-09-22T23:54:59Z",
+    "block": 26036438,
+    "tx": "0x6fb13ac6c291dd5c61739be5098ac99fd063405fa8ea036464cbfa210bac8743",
+    "log_index": 2609,
+    "kind": "mint",
+    "amount": 0.0089097,
+    "holder": "0x6c154e0296343a7f1194733b8f5d585a8208d161"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-09-25T19:35:54Z",
+    "block": null,
+    "tx": "1f43f2498bbe7067e601de242b3a4a123167924fe1458181f8fc469f5481bbb4",
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "GDRZH446JGX2S3XFPLHLAAEACDZTXF6T2XSM3PX5EBETE24J7R52VRGU",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-09-25T20:11:35Z",
+    "block": 26056769,
+    "tx": "0x5cd7069ff38068fe0aced2a8543ec5dbd02bb0ba8a76395a3b8a6625e3f36907",
+    "log_index": 608,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-09-28T19:35:31Z",
+    "block": null,
+    "tx": "bbdc46920760678d40e3e5e012665959ac43bd151ded38793601920f39f32c9a",
+    "kind": "burn",
+    "amount": 1.0007628,
+    "holder": "GADNGNQYDMA4B5Y33QRPICOZXXIYEQAHWYQYC3L5ZHYPERFHEGDEN23K",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-09-28T20:07:47Z",
+    "block": 26078241,
+    "tx": "0x30b2d483c322a4f4034c146eb07d0b5ee849856d45ccc675dcc018e788c8ff1e",
+    "log_index": 521,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-09-30T22:33:22Z",
+    "block": null,
+    "tx": "6ebff623a18b252682710114de4efcc7b93f92774718d3e74a259dfda6322cf7",
+    "kind": "burn",
+    "amount": 5000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-09-30T22:33:47Z",
+    "block": 26093309,
+    "tx": "0x8ea1ba9623e5ce4730a47268733d4ad43a5e64ff45be56fce67aa9ad9c205627",
+    "log_index": 3394,
+    "kind": "mint",
+    "amount": 5000.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-10-02T19:35:32Z",
+    "block": null,
+    "tx": "654699835727602463f00f88f00412aa21b4ed36e031db1cf41bff06774eb8ac",
+    "kind": "burn",
+    "amount": 5000.0,
+    "holder": "GBJ7KRJF4VA2WMND2XARA6HW32KESZ4H4AHEOXU4BSDCPTKN2GETEDN7",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-10-01T20:10:59Z",
+    "block": 26099770,
+    "tx": "0x605352c930d89deb6ea90be7d9b7528776cbb93828f2325ada274660a57d59ef",
+    "log_index": 524,
+    "kind": "mint",
+    "amount": 5000.0,
+    "holder": "0x4ac5f40b6bbab3ae634970286948bcca40662f44"
+   }
+  },
+  {
+   "burn": {
+    "chain": "arbitrum",
+    "time": "2026-10-06T19:35:11Z",
+    "block": 512340762,
+    "tx": "0xfebb3e545fc2bb9c9fb7d864663fa7afb6180cd100f7516ed5e0897cc323b505",
+    "log_index": 8,
+    "kind": "burn",
+    "amount": 1000000.0,
+    "holder": "0x4814879a54962ae7f91a06e0156b29df46853343"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-10-06T20:08:23Z",
+    "block": 26135626,
+    "tx": "0x6b8a30ee1db586d2d52dc1497f80f1028bb93f5114ba3d647fa364d673e384a1",
+    "log_index": 687,
+    "kind": "mint",
+    "amount": 1000000.0,
+    "holder": "0x4acef1a4beffb03eda8622e2ee3ca22e55f86bf0"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-10-14T19:35:11Z",
+    "block": 26192868,
+    "tx": "0xb8e7e466893f568afb5441918e98cde10d020e8f491831c130696a7d856b9f20",
+    "log_index": 711,
+    "kind": "burn",
+    "amount": 3.0,
+    "holder": "0x8d68480ea48003dbb7fef6c0d486d86fab921740"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-10-13T20:12:02Z",
+    "block": null,
+    "tx": "0d827b3d53f5a9847ae9050c88a9102a8c088a9846a7948474919be3fc786841",
+    "kind": "mint",
+    "amount": 3.0,
+    "holder": "GDI57LIZ3XUEIOTEEYTM3Z3NRVC2LIB2AR2Q7Y2TNQDEZWGQK26UUHPD",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-10-14T19:35:23Z",
+    "block": 26192869,
+    "tx": "0x3c46eb19eef136fa52a4798bca62fcb772eb2103034004a7c16cc0d8fff07c5a",
+    "log_index": 885,
+    "kind": "burn",
+    "amount": 2.0,
+    "holder": "0x8d68480ea48003dbb7fef6c0d486d86fab921740"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-10-14T20:08:37Z",
+    "block": null,
+    "tx": "81e149f399402b7de8066d101a6bb67b6eaf7ed797a95d4946f8ce8d2e1a9077",
+    "kind": "mint",
+    "amount": 2.0,
+    "holder": "GDIDUUXRZUTFJR6L7HJT7FWHNQWSSW6ARWOTO36PUXH7VQ6QEVKAIHGT",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-10-14T19:35:42Z",
+    "block": null,
+    "tx": "e512d15c81ffd90207f3baf0b2367633b01ac88ff4b819851c498d6bc58445be",
+    "kind": "burn",
+    "amount": 5.0,
+    "holder": "GBZGI2UGLYKTIJFXCN54LXL3I2GTTNZ2MGC6YWKNKYVKNGCMLGT5J76D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-10-14T20:08:23Z",
+    "block": 26193033,
+    "tx": "0x2a75d77cca64e1b8bac32acbd47a02378d138d3d742c3b700184b5fdc9f2ff49",
+    "log_index": 841,
+    "kind": "mint",
+    "amount": 5.0,
+    "holder": "0xc8ba5ab175eefa04feebb227ff85419679b52300"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-10-15T20:18:47Z",
+    "block": null,
+    "tx": "8db1f1205b4eb76a4e073daf72073696975f4d442a63df25aa1654f2685b39d4",
+    "kind": "burn",
+    "amount": 5000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-10-15T20:19:11Z",
+    "block": 26200265,
+    "tx": "0x528e3ec3a50058ff8351e0225b1daf37a7568d84b99f81b251d2836bd77ff9d5",
+    "log_index": 3154,
+    "kind": "mint",
+    "amount": 5000.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-10-21T19:35:43Z",
+    "block": null,
+    "tx": "3ba3599aaee3e4bf2060525abd13ce3552582a9e2ca872e5f3971ab5eb2d6366",
+    "kind": "burn",
+    "amount": 20000.0,
+    "holder": "GBKBJYYLNE46KRFZX44DFNRMJNBTYLW6KQILZW6HC4INBSD2AJWQ6MWJ",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-10-20T20:09:11Z",
+    "block": 26236090,
+    "tx": "0xa61b3f38a9e15076847bc04cf54def9ff55ba6e2fc7754c742ab90962fe2fbdf",
+    "log_index": 1144,
+    "kind": "mint",
+    "amount": 20000.0,
+    "holder": "0x2cbc43e16a34a9b2ec74155d8a9b2ff9fc679231"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-10-23T19:35:11Z",
+    "block": 26257453,
+    "tx": "0xa44b4ee691e4e84322dac841d324941731b8b81b0e8e78dceca69cad4a6f948e",
+    "log_index": 709,
+    "kind": "burn",
+    "amount": 25.0,
+    "holder": "0x63a8bb98d70d0ac73460d22b6756528a087ecbf8"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-10-23T20:12:53Z",
+    "block": null,
+    "tx": "143d1d92d439c849d08eccc7082a4655a818809ef43585c6a88697aaa3b53ea2",
+    "kind": "mint",
+    "amount": 25.0,
+    "holder": "GC5MH5O4LUWX7SVEETQF5PCFC4KT3TIPOHQ3TF4KAB7YMKGSRIDDQN4E",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-10-23T19:35:23Z",
+    "block": 26257454,
+    "tx": "0x2518e9eb2085175d266434494585f5e574c095fb2fd27e0fddb25182cb203870",
+    "log_index": 711,
+    "kind": "burn",
+    "amount": 25.0,
+    "holder": "0x8d68480ea48003dbb7fef6c0d486d86fab921740"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-10-22T20:18:13Z",
+    "block": null,
+    "tx": "9bfed9a0cc6e295a108f8b913060fe34bf3011e55f48d12ebd6a956b2944638f",
+    "kind": "mint",
+    "amount": 25.0,
+    "holder": "GADJTGXTIPG6TGXQGN5V45HZSABELLIN3AFKCP244V6P7B75ELVGG3VA",
+    "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-10-26T19:35:38Z",
+    "block": null,
+    "tx": "afc4d5a9d37a9b0ded8682f402859f79442385b1742020596a553fbf6592522a",
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "GCDX7RDFXNFDQTNAUDAG6KV7WMOE3HFFLUXARVZMLIHKLHPYR5MBPIV2",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-10-26T20:11:11Z",
+    "block": 26279169,
+    "tx": "0xf30cfb962d15d95ef9d7e97e84afeeecb60ecdc2d4ae2d1ee9e35ecfab684afa",
+    "log_index": 1014,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-10-26T19:36:08Z",
+    "block": null,
+    "tx": "d61257de8212c7cdf0fea727c15c4ea049d548027651aabcdf4673af88e8e185",
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "GCQ7NIDQT6AK34XRYH7A3N2CVUYLQC2CIGZREO3ZE2X4YVBR3VDODKS4",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-10-26T20:11:35Z",
+    "block": 26279171,
+    "tx": "0xe0b4c5f57781da2d10d948f69aaa28af34d456d815e278876b884b4b59377422",
+    "log_index": 395,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-10-30T20:17:54Z",
+    "block": null,
+    "tx": "d1a328078c8d56f954cd302bcb4ac628e22905d685625e17ff28c60dc36c46b7",
+    "kind": "burn",
+    "amount": 5000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-10-30T20:18:47Z",
+    "block": 26307917,
+    "tx": "0x9fccd842aab628ede2699791603aac04292bd25872f6ad94802f93808bf12eaf",
+    "log_index": 1510,
+    "kind": "mint",
+    "amount": 5000.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-11-02T21:14:30Z",
+    "block": null,
+    "tx": "8f4831e823c12dce9102cc7ff4f4eaf44116cd17f9a59ffcea3d3167ae2eaab4",
+    "kind": "burn",
+    "amount": 517.1996843,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-11-02T21:14:47Z",
+    "block": 26329716,
+    "tx": "0x67a4f7dde0b21cadac981d9944006301376e106012bfd78141d06c687012d9f3",
+    "log_index": 212,
+    "kind": "mint",
+    "amount": 517.1996843,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "arbitrum",
+    "time": "2026-11-04T20:35:21Z",
+    "block": 521280963,
+    "tx": "0x1c8fc37dc9bd0d4ff1b9f80778ea928f1645cfab6ac2d7a554723f1c08239712",
+    "log_index": 2,
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "0x8d869971bdd91256117304c51dbe3ac6dc7fa262"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-11-04T21:12:47Z",
+    "block": 26344063,
+    "tx": "0xfd1c82ec37afac12d35a05de23c49d2fb28c4284d89106e0dcda09f99677fe86",
+    "log_index": 704,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+   }
+  },
+  {
+   "burn": {
+    "chain": "arbitrum",
+    "time": "2026-11-09T20:35:18Z",
+    "block": 522782610,
+    "tx": "0xf3f0c5d848454f396235128be3c32b79468a36d12c812e83f865de4c1bec1863",
+    "log_index": 7,
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "0x2ad530a2a0244a2e973b8ac0e74869ebf6fbd07d"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-11-09T21:13:47Z",
+    "block": 26379953,
+    "tx": "0xc000528d9c73a52d1892a5500d673282e5d05969b52be2dec10c88f661633409",
+    "log_index": 551,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+   }
+  },
+  {
+   "burn": {
+    "chain": "arbitrum",
+    "time": "2026-11-09T21:05:10Z",
+    "block": 522788778,
+    "tx": "0xc74a25f2a1f58d371fb241e58338f58c82e4ac4841a1de923e9f0f4f40262725",
+    "log_index": 3,
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "0xd5f6eb7da2bf1aed25b719f37206dac9dea0757c"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-11-09T21:14:35Z",
+    "block": 26379957,
+    "tx": "0xf8a203c234a5143452342329e789aaed2e6eb78309c78c0a6d0bc68b39698871",
+    "log_index": 1333,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+   }
+  },
+  {
+   "burn": {
+    "chain": "arbitrum",
+    "time": "2026-11-10T20:35:15Z",
+    "block": 523085094,
+    "tx": "0xc363a7f3efd80273fc4bbf8ada06e0aa6dd40363ff6fc568d48f855b9ce26d4b",
+    "log_index": 5,
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "0xd5f6eb7da2bf1aed25b719f37206dac9dea0757c"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-11-10T21:12:11Z",
+    "block": 26387121,
+    "tx": "0xc323451eac466a523c2c7c5ef355119bd6d517ada3b343fe4a8b667f865da860",
+    "log_index": 1105,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-11-15T10:09:12Z",
+    "block": null,
+    "tx": "f28b7fd61a0fb621b0f4a122cd3db649946f6a6912e28b507a9357e5be2c86a3",
+    "kind": "burn",
+    "amount": 5000.0,
+    "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-11-15T10:09:23Z",
+    "block": 26419710,
+    "tx": "0x9bf3f55b8f7e8a438c75c32c95c462c83ca1effcb11df37a09dfff82d9070578",
+    "log_index": 850,
+    "kind": "mint",
+    "amount": 5000.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
+   }
+  },
+  {
+   "burn": {
+    "chain": "arbitrum",
+    "time": "2026-11-16T20:35:14Z",
+    "block": 524850148,
+    "tx": "0x0bfd1a084e78f04d03b085b8bde68fbeb9c920079565fb94a62e33a2dcc7482b",
+    "log_index": 0,
+    "kind": "burn",
+    "amount": 1.0,
+    "holder": "0xd5f6eb7da2bf1aed25b719f37206dac9dea0757c"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-11-16T21:09:23Z",
+    "block": 26430187,
+    "tx": "0xfff254722d566ff3b6f4d4ca837a8e5bcd0f4c008cb6d7f259edc8bdff6e5f18",
+    "log_index": 710,
+    "kind": "mint",
+    "amount": 1.0,
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
    }
   },
   {
@@ -217,33 +2185,269 @@
     "holder": "0xd5f6eb7da2bf1aed25b719f37206dac9dea0757c"
    },
    "mint": {
-    "chain": "stellar",
+    "chain": "ethereum",
     "time": "2026-11-19T21:07:23Z",
-    "block": null,
-    "tx": "f461edc371fae98d4ff1e5aaeb7c7a28f334f0d1605e45078272b45ef91f9cb9",
+    "block": 26451719,
+    "tx": "0x75f9b68be8d1121789e496c9d73e84f467079a8bf505e244bbe1bf9d34b3a02b",
+    "log_index": 575,
     "kind": "mint",
     "amount": 1.0,
-    "holder": "GDIDUUXRZUTFJR6L7HJT7FWHNQWSSW6ARWOTO36PUXH7VQ6QEVKAIHGT",
+    "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+   }
+  },
+  {
+   "burn": {
+    "chain": "ethereum",
+    "time": "2026-11-30T20:35:11Z",
+    "block": 26530520,
+    "tx": "0x7782f73545c14495900ef8c309a242602e0ccdf183785ec1483343e80670d32f",
+    "log_index": 986,
+    "kind": "burn",
+    "amount": 500.0,
+    "holder": "0xdc4cbc401b79c8c39d08dae61b5909559e8f7e38"
+   },
+   "mint": {
+    "chain": "stellar",
+    "time": "2026-11-30T21:13:05Z",
+    "block": null,
+    "tx": "adbbbd8922773a3ff07b83947d6d0e8bf08616f57770e285ea1026bd80844e58",
+    "kind": "mint",
+    "amount": 500.0,
+    "holder": "GD2JNOSLPVMMNU7TQ5SFQYLUWPDNHIKOKPQE7UYJNWMRZEXDGKXBJFDS",
     "op": "payment"
+   }
+  },
+  {
+   "burn": {
+    "chain": "stellar",
+    "time": "2026-11-30T20:35:45Z",
+    "block": null,
+    "tx": "3eeab601412da4a82c6c13515261590d2bb266c804b4895644c96dd3360a96a6",
+    "kind": "burn",
+    "amount": 5500.0,
+    "holder": "GAQER56TCYTVTQUX6KHUT74OGLHFIKCHARLZ2WPFEGIZUXJEMF6NZAPG",
+    "op": "payment"
+   },
+   "mint": {
+    "chain": "ethereum",
+    "time": "2026-11-30T21:50:11Z",
+    "block": 26530895,
+    "tx": "0x951b5c24957f66f3aa3c81e81f8831bd3f290dad1ae19f113f577b8838b20ae8",
+    "log_index": 1041,
+    "kind": "mint",
+    "amount": 5500.0,
+    "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
    }
   }
  ],
  "days": [
   {
-   "date": "2025-02-04",
-   "mint": 12.0,
+   "date": "2024-09-16",
+   "mint": 50.0,
    "burn": 0.0,
    "move": 0.0,
    "n": 1,
-   "net_new": 12.0
+   "net_new": 50.0
   },
   {
-   "date": "2025-03-06",
-   "mint": 22.0,
+   "date": "2024-09-17",
+   "mint": 8060.0,
+   "burn": 11.0,
+   "move": 0.0,
+   "n": 3,
+   "net_new": 8049.0
+  },
+  {
+   "date": "2024-09-18",
+   "mint": 11159699.3150425,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 3,
+   "net_new": 11159699.3150425
+  },
+  {
+   "date": "2024-09-30",
+   "mint": 23901.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 23901.0
+  },
+  {
+   "date": "2024-10-04",
+   "mint": 0.0,
+   "burn": 35.0,
+   "move": 0.0,
+   "n": 2,
+   "net_new": -35.0
+  },
+  {
+   "date": "2024-10-09",
+   "mint": 0.0,
+   "burn": 25.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": -25.0
+  },
+  {
+   "date": "2024-10-11",
+   "mint": 0.0,
+   "burn": 30.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": -30.0
+  },
+  {
+   "date": "2024-10-29",
+   "mint": 90.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 90.0
+  },
+  {
+   "date": "2024-11-20",
+   "mint": 10.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 10.0
+  },
+  {
+   "date": "2024-11-25",
+   "mint": 0.0,
+   "burn": 10.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": -10.0
+  },
+  {
+   "date": "2024-11-27",
+   "mint": 78010.0,
+   "burn": 15.0,
+   "move": 0.0,
+   "n": 4,
+   "net_new": 77995.0
+  },
+  {
+   "date": "2024-12-19",
+   "mint": 10.0,
+   "burn": 15.0,
+   "move": 0.0,
+   "n": 2,
+   "net_new": -5.0
+  },
+  {
+   "date": "2025-01-23",
+   "mint": 10.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 10.0
+  },
+  {
+   "date": "2025-01-24",
+   "mint": 90.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 90.0
+  },
+  {
+   "date": "2025-01-29",
+   "mint": 0.0,
+   "burn": 10.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": -10.0
+  },
+  {
+   "date": "2025-02-04",
+   "mint": 10000012.0,
    "burn": 0.0,
    "move": 0.0,
    "n": 2,
-   "net_new": 22.0
+   "net_new": 10000012.0
+  },
+  {
+   "date": "2025-02-05",
+   "mint": 10000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 10000000.0
+  },
+  {
+   "date": "2025-02-10",
+   "mint": 1000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 1000000.0
+  },
+  {
+   "date": "2025-02-11",
+   "mint": 23.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 2,
+   "net_new": 23.0
+  },
+  {
+   "date": "2025-02-12",
+   "mint": 2000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 2000000.0
+  },
+  {
+   "date": "2025-02-18",
+   "mint": 5000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 5000000.0
+  },
+  {
+   "date": "2025-02-19",
+   "mint": 10000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 10000000.0
+  },
+  {
+   "date": "2025-02-20",
+   "mint": 35000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 2,
+   "net_new": 35000000.0
+  },
+  {
+   "date": "2025-02-21",
+   "mint": 27000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 27000000.0
+  },
+  {
+   "date": "2025-03-05",
+   "mint": 10000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 10000.0
+  },
+  {
+   "date": "2025-03-06",
+   "mint": 159506.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 4,
+   "net_new": 159506.0
   },
   {
    "date": "2025-03-10",
@@ -255,19 +2459,19 @@
   },
   {
    "date": "2025-03-14",
-   "mint": 10.0,
+   "mint": 0.0,
    "burn": 0.0,
-   "move": 0.0,
-   "n": 1,
-   "net_new": 10.0
+   "move": 10.0,
+   "n": 2,
+   "net_new": 0.0
   },
   {
    "date": "2025-03-17",
-   "mint": 5000000.0,
+   "mint": 0.0,
    "burn": 0.0,
-   "move": 0.0,
-   "n": 1,
-   "net_new": 5000000.0
+   "move": 5000000.0,
+   "n": 2,
+   "net_new": 0.0
   },
   {
    "date": "2025-03-26",
@@ -287,27 +2491,163 @@
   },
   {
    "date": "2025-04-02",
-   "mint": 0.0,
+   "mint": 813990.0,
    "burn": 25.0,
    "move": 0.0,
+   "n": 3,
+   "net_new": 813965.0
+  },
+  {
+   "date": "2025-04-03",
+   "mint": 1.0,
+   "burn": 0.0,
+   "move": 0.0,
    "n": 1,
-   "net_new": -25.0
+   "net_new": 1.0
+  },
+  {
+   "date": "2025-04-07",
+   "mint": 7.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 7,
+   "net_new": 7.0
+  },
+  {
+   "date": "2025-04-09",
+   "mint": 30.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 30.0
+  },
+  {
+   "date": "2025-04-10",
+   "mint": 1.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 1.0
+  },
+  {
+   "date": "2025-05-02",
+   "mint": 342290.418495148,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 4,
+   "net_new": 342290.418495148
+  },
+  {
+   "date": "2025-05-08",
+   "mint": 7999998.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 7999998.0
+  },
+  {
+   "date": "2025-05-09",
+   "mint": 30803712.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 3,
+   "net_new": 30803712.0
+  },
+  {
+   "date": "2025-05-15",
+   "mint": 42000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 42000.0
+  },
+  {
+   "date": "2025-05-16",
+   "mint": 16000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 16000000.0
+  },
+  {
+   "date": "2025-05-21",
+   "mint": 1000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 1000000.0
+  },
+  {
+   "date": "2025-05-23",
+   "mint": 25000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 25000000.0
+  },
+  {
+   "date": "2025-05-27",
+   "mint": 1000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 1000000.0
+  },
+  {
+   "date": "2025-05-28",
+   "mint": 0.0,
+   "burn": 10000.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": -10000.0
+  },
+  {
+   "date": "2025-05-29",
+   "mint": 32000000.0,
+   "burn": 16000000.0,
+   "move": 0.0,
+   "n": 3,
+   "net_new": 16000000.0
+  },
+  {
+   "date": "2025-05-30",
+   "mint": 8594685.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 8594685.0
   },
   {
    "date": "2025-06-02",
-   "mint": 17784.221034275,
+   "mint": 99574021.36805692,
+   "burn": 3.0,
+   "move": 0.0,
+   "n": 11,
+   "net_new": 99574018.36805692
+  },
+  {
+   "date": "2025-06-04",
+   "mint": 600000.0,
    "burn": 0.0,
    "move": 0.0,
    "n": 1,
-   "net_new": 17784.221034275
+   "net_new": 600000.0
+  },
+  {
+   "date": "2025-06-20",
+   "mint": 878969.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 878969.0
   },
   {
    "date": "2025-07-01",
-   "mint": 16216.85333718939,
+   "mint": 709406.5406091413,
    "burn": 0.0,
    "move": 0.0,
-   "n": 1,
-   "net_new": 16216.85333718939
+   "n": 8,
+   "net_new": 709406.5406091413
   },
   {
    "date": "2025-07-02",
@@ -318,20 +2658,52 @@
    "net_new": 100.0
   },
   {
-   "date": "2025-07-18",
-   "mint": 900.0,
+   "date": "2025-07-07",
+   "mint": 150000000.0,
    "burn": 0.0,
    "move": 0.0,
    "n": 1,
-   "net_new": 900.0
+   "net_new": 150000000.0
+  },
+  {
+   "date": "2025-07-09",
+   "mint": 5.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 5.0
+  },
+  {
+   "date": "2025-07-11",
+   "mint": 11.0,
+   "burn": 1.0,
+   "move": 0.0,
+   "n": 3,
+   "net_new": 10.0
+  },
+  {
+   "date": "2025-07-14",
+   "mint": 15000019.0,
+   "burn": 7.0,
+   "move": 0.0,
+   "n": 7,
+   "net_new": 15000012.0
+  },
+  {
+   "date": "2025-07-18",
+   "mint": 400900.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 2,
+   "net_new": 400900.0
   },
   {
    "date": "2025-07-24",
-   "mint": 3278404.0,
-   "burn": 0.0,
+   "mint": 3278405.0,
+   "burn": 5.0,
    "move": 0.0,
-   "n": 1,
-   "net_new": 3278404.0
+   "n": 3,
+   "net_new": 3278400.0
   },
   {
    "date": "2025-07-29",
@@ -343,51 +2715,227 @@
   },
   {
    "date": "2025-08-01",
-   "mint": 17558.2318268529,
+   "mint": 801089.6169525472,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 8,
+   "net_new": 801089.6169525472
+  },
+  {
+   "date": "2025-08-05",
+   "mint": 100000010.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 2,
+   "net_new": 100000010.0
+  },
+  {
+   "date": "2025-08-07",
+   "mint": 5.4,
+   "burn": 2.0,
+   "move": 0.0,
+   "n": 6,
+   "net_new": 3.4000000000000004
+  },
+  {
+   "date": "2025-08-14",
+   "mint": 336000000.0,
    "burn": 0.0,
    "move": 0.0,
    "n": 1,
-   "net_new": 17558.2318268529
+   "net_new": 336000000.0
+  },
+  {
+   "date": "2025-08-15",
+   "mint": 5.0,
+   "burn": 5.0,
+   "move": 0.0,
+   "n": 2,
+   "net_new": 0.0
+  },
+  {
+   "date": "2025-08-16",
+   "mint": 1149300.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 1149300.0
+  },
+  {
+   "date": "2025-08-21",
+   "mint": 10.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 2,
+   "net_new": 10.0
+  },
+  {
+   "date": "2025-08-28",
+   "mint": 10.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 10.0
+  },
+  {
+   "date": "2025-08-29",
+   "mint": 0.0,
+   "burn": 50236341.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": -50236341.0
   },
   {
    "date": "2025-09-02",
-   "mint": 38679.24529906435,
+   "mint": 1877930.2199249268,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 9,
+   "net_new": 1877930.2199249268
+  },
+  {
+   "date": "2025-09-05",
+   "mint": 0.0,
+   "burn": 52615713.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": -52615713.0
+  },
+  {
+   "date": "2025-09-08",
+   "mint": 50.0,
+   "burn": 10.0,
+   "move": 0.0,
+   "n": 2,
+   "net_new": 40.0
+  },
+  {
+   "date": "2025-09-10",
+   "mint": 1100000.0,
    "burn": 0.0,
    "move": 0.0,
    "n": 2,
-   "net_new": 38679.24529906435
+   "net_new": 1100000.0
+  },
+  {
+   "date": "2025-09-11",
+   "mint": 1000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 1000000.0
+  },
+  {
+   "date": "2025-09-19",
+   "mint": 100.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 100.0
+  },
+  {
+   "date": "2025-09-24",
+   "mint": 0.0,
+   "burn": 275000000.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": -275000000.0
   },
   {
    "date": "2025-10-01",
-   "mint": 34796.59375483597,
+   "mint": 1673500.2600730683,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 14,
+   "net_new": 1673500.2600730683
+  },
+  {
+   "date": "2025-10-02",
+   "mint": 2.0,
    "burn": 0.0,
    "move": 0.0,
    "n": 2,
-   "net_new": 34796.59375483597
+   "net_new": 2.0
+  },
+  {
+   "date": "2025-10-03",
+   "mint": 3.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 3,
+   "net_new": 3.0
+  },
+  {
+   "date": "2025-10-06",
+   "mint": 15000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 15000000.0
+  },
+  {
+   "date": "2025-10-07",
+   "mint": 12087273.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 12087273.0
+  },
+  {
+   "date": "2025-10-09",
+   "mint": 15010000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 2,
+   "net_new": 15010000.0
+  },
+  {
+   "date": "2025-10-14",
+   "mint": 5.01,
+   "burn": 8000000.0,
+   "move": 0.0,
+   "n": 2,
+   "net_new": -7999994.99
+  },
+  {
+   "date": "2025-10-20",
+   "mint": 243707.39,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 3,
+   "net_new": 243707.39
+  },
+  {
+   "date": "2025-10-21",
+   "mint": 6344818.57,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 2,
+   "net_new": 6344818.57
   },
   {
    "date": "2025-10-22",
-   "mint": 111.49000000000001,
+   "mint": 425324.8,
    "burn": 114.72113980000002,
    "move": 0.0,
-   "n": 7,
-   "net_new": -3.231139800000008
+   "n": 9,
+   "net_new": 425210.0788602
   },
   {
    "date": "2025-10-23",
-   "mint": 25.0,
+   "mint": 164782.57,
    "burn": 690.5379666,
    "move": 0.0,
-   "n": 4,
-   "net_new": -665.5379666
+   "n": 5,
+   "net_new": 164092.0320334
   },
   {
    "date": "2025-10-24",
-   "mint": 1121.42,
+   "mint": 15619625.639999999,
    "burn": 5.8,
    "move": 0.0,
-   "n": 5,
-   "net_new": 1115.6200000000001
+   "n": 8,
+   "net_new": 15619619.839999998
   },
   {
    "date": "2025-10-27",
@@ -416,34 +2964,34 @@
   {
    "date": "2025-10-30",
    "mint": 10001017.97,
-   "burn": 1501.762408,
-   "move": 0.0,
-   "n": 9,
-   "net_new": 9999516.207592001
+   "burn": 1001.762408,
+   "move": 500.0,
+   "n": 10,
+   "net_new": 10000016.207592001
   },
   {
    "date": "2025-10-31",
-   "mint": 500.0,
+   "mint": 10341818.86,
    "burn": 127.05,
    "move": 0.0,
-   "n": 3,
-   "net_new": 372.95
+   "n": 5,
+   "net_new": 10341691.809999999
   },
   {
    "date": "2025-11-01",
    "mint": 0.0,
-   "burn": 5.0,
-   "move": 0.0,
-   "n": 1,
-   "net_new": -5.0
+   "burn": 0.0,
+   "move": 5.0,
+   "n": 2,
+   "net_new": 0.0
   },
   {
    "date": "2025-11-03",
-   "mint": 46416.105591582695,
-   "burn": 6578.664574400002,
-   "move": 0.0,
-   "n": 597,
-   "net_new": 39837.44101718269
+   "mint": 1207906.2739881894,
+   "burn": 6598803.674574399,
+   "move": 20.27396711084189,
+   "n": 616,
+   "net_new": -5390897.40058621
   },
   {
    "date": "2025-11-04",
@@ -471,11 +3019,11 @@
   },
   {
    "date": "2025-11-07",
-   "mint": 500.0,
+   "mint": 0.0,
    "burn": 9.203519499999999,
-   "move": 0.0,
-   "n": 3,
-   "net_new": 490.79648050000003
+   "move": 500.0,
+   "n": 4,
+   "net_new": -9.203519499999999
   },
   {
    "date": "2025-11-10",
@@ -487,27 +3035,27 @@
   },
   {
    "date": "2025-11-12",
-   "mint": 2104.92,
-   "burn": 2507.4377489,
+   "mint": 4502104.92,
+   "burn": 4002511.4477489,
    "move": 23.0,
-   "n": 8,
-   "net_new": -402.5177488999998
+   "n": 11,
+   "net_new": 499593.4722511
   },
   {
    "date": "2025-11-13",
-   "mint": 2.0,
+   "mint": 65000002.0,
    "burn": 0.17,
    "move": 0.0,
-   "n": 2,
-   "net_new": 1.83
+   "n": 3,
+   "net_new": 65000001.83
   },
   {
    "date": "2025-11-14",
    "mint": 5305.0,
-   "burn": 5002.9,
+   "burn": 1211246.9,
    "move": 0.0,
-   "n": 5,
-   "net_new": 302.10000000000036
+   "n": 6,
+   "net_new": -1205941.9
   },
   {
    "date": "2025-11-17",
@@ -535,35 +3083,35 @@
   },
   {
    "date": "2025-11-20",
-   "mint": 50.0,
-   "burn": 464.598527,
+   "mint": 1000050.0,
+   "burn": 1250313.598527,
    "move": 0.0,
-   "n": 3,
-   "net_new": -414.598527
+   "n": 5,
+   "net_new": -250263.59852700005
   },
   {
    "date": "2025-11-21",
-   "mint": 0.0,
-   "burn": 2041.3005440000002,
+   "mint": 1000000.0,
+   "burn": 5002041.300544001,
    "move": 0.0,
-   "n": 4,
-   "net_new": -2041.3005440000002
+   "n": 6,
+   "net_new": -4002041.300544001
   },
   {
    "date": "2025-11-24",
    "mint": 1220.0,
-   "burn": 2631.0499953000003,
+   "burn": 15002631.0499953,
    "move": 0.0,
-   "n": 10,
-   "net_new": -1411.0499953000003
+   "n": 11,
+   "net_new": -15001411.0499953
   },
   {
    "date": "2025-11-25",
    "mint": 5912.639999999999,
-   "burn": 1098.71,
+   "burn": 15001098.71,
    "move": 0.0,
-   "n": 7,
-   "net_new": 4813.929999999999
+   "n": 8,
+   "net_new": -14995186.07
   },
   {
    "date": "2025-11-26",
@@ -583,19 +3131,19 @@
   },
   {
    "date": "2025-12-01",
-   "mint": 104407.10958096424,
+   "mint": 51224952.24716253,
    "burn": 0.0,
-   "move": 0.0,
-   "n": 583,
-   "net_new": 104407.10958096424
+   "move": 5.0,
+   "n": 602,
+   "net_new": 51224952.24716253
   },
   {
    "date": "2025-12-02",
    "mint": 2151.4,
-   "burn": 5547.7906186,
+   "burn": 6031180.790618599,
    "move": 0.0,
-   "n": 8,
-   "net_new": -3396.3906186
+   "n": 10,
+   "net_new": -6029029.390618599
   },
   {
    "date": "2025-12-03",
@@ -607,35 +3155,43 @@
   },
   {
    "date": "2025-12-04",
-   "mint": 6051.5,
-   "burn": 100.0,
+   "mint": 50006051.5,
+   "burn": 25252915.0,
    "move": 0.0,
-   "n": 4,
-   "net_new": 5951.5
+   "n": 6,
+   "net_new": 24753136.5
   },
   {
    "date": "2025-12-05",
    "mint": 42106.0,
-   "burn": 10000.0,
+   "burn": 110000.0,
    "move": 0.0,
-   "n": 4,
-   "net_new": 32106.0
+   "n": 5,
+   "net_new": -67894.0
   },
   {
    "date": "2025-12-08",
    "mint": 209.0,
-   "burn": 17506.6099718,
+   "burn": 217506.6099718,
    "move": 0.0,
-   "n": 7,
-   "net_new": -17297.6099718
+   "n": 9,
+   "net_new": -217297.6099718
   },
   {
    "date": "2025-12-09",
    "mint": 6000.0,
-   "burn": 0.0,
+   "burn": 25000000.0,
    "move": 0.0,
-   "n": 2,
-   "net_new": 6000.0
+   "n": 3,
+   "net_new": -24994000.0
+  },
+  {
+   "date": "2025-12-10",
+   "mint": 0.0,
+   "burn": 100000.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": -100000.0
   },
   {
    "date": "2025-12-11",
@@ -646,20 +3202,28 @@
    "net_new": -4000.2700000000004
   },
   {
+   "date": "2025-12-12",
+   "mint": 0.0,
+   "burn": 100000.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": -100000.0
+  },
+  {
    "date": "2025-12-15",
-   "mint": 2288.05,
+   "mint": 2298.05,
    "burn": 1111.3384067,
    "move": 0.0,
-   "n": 9,
-   "net_new": 1176.7115933000002
+   "n": 10,
+   "net_new": 1186.7115933000002
   },
   {
    "date": "2025-12-16",
    "mint": 2542.03,
-   "burn": 40.684462599999996,
+   "burn": 200040.6844626,
    "move": 0.0,
-   "n": 7,
-   "net_new": 2501.3455374
+   "n": 8,
+   "net_new": -197498.6544626
   },
   {
    "date": "2025-12-17",
@@ -671,43 +3235,43 @@
   },
   {
    "date": "2025-12-18",
-   "mint": 10.0,
+   "mint": 110.0,
    "burn": 1500.0,
    "move": 0.0,
-   "n": 2,
-   "net_new": -1490.0
+   "n": 3,
+   "net_new": -1390.0
   },
   {
    "date": "2025-12-19",
-   "mint": 1516.0,
+   "mint": 12704236.629999999,
    "burn": 230.4527315,
    "move": 0.0,
-   "n": 7,
-   "net_new": 1285.5472685
+   "n": 11,
+   "net_new": 12704006.1772685
   },
   {
    "date": "2025-12-22",
-   "mint": 5398.46,
+   "mint": 3623148.76,
    "burn": 1029.4467629,
    "move": 0.0,
-   "n": 16,
-   "net_new": 4369.0132371
+   "n": 17,
+   "net_new": 3622119.3132371
   },
   {
    "date": "2025-12-23",
-   "mint": 1900.0,
+   "mint": 4019745.58,
    "burn": 9000.0,
    "move": 0.0,
-   "n": 5,
-   "net_new": -7100.0
+   "n": 6,
+   "net_new": 4010745.58
   },
   {
    "date": "2025-12-24",
-   "mint": 23.0,
+   "mint": 8335072.18,
    "burn": 405.1681949,
    "move": 0.0,
-   "n": 4,
-   "net_new": -382.1681949
+   "n": 6,
+   "net_new": 8334667.011805099
   },
   {
    "date": "2025-12-26",
@@ -720,42 +3284,42 @@
   {
    "date": "2025-12-29",
    "mint": 4015.0,
-   "burn": 50003.0,
+   "burn": 1050003.0,
    "move": 0.0,
-   "n": 8,
-   "net_new": -45988.0
+   "n": 9,
+   "net_new": -1045988.0
   },
   {
    "date": "2025-12-30",
-   "mint": 5569.0706897865975,
+   "mint": 96902.04100740542,
    "burn": 3517.5261984494,
    "move": 0.0,
-   "n": 38,
-   "net_new": 2051.5444913371975
+   "n": 57,
+   "net_new": 93384.51480895602
   },
   {
    "date": "2025-12-31",
-   "mint": 529.49,
+   "mint": 750529.4899999999,
    "burn": 161.0264766,
    "move": 0.0,
-   "n": 8,
-   "net_new": 368.4635234
+   "n": 9,
+   "net_new": 750368.4635233999
   },
   {
    "date": "2026-01-02",
-   "mint": 73206.33926045835,
+   "mint": 1140250.955981639,
    "burn": 1105.7410094,
    "move": 0.0,
-   "n": 595,
-   "net_new": 72100.59825105836
+   "n": 614,
+   "net_new": 1139145.214972239
   },
   {
    "date": "2026-01-05",
-   "mint": 89.32999999999998,
+   "mint": 2177779.6099999994,
    "burn": 4222.9181734,
    "move": 0.0,
-   "n": 12,
-   "net_new": -4133.5881734
+   "n": 13,
+   "net_new": 2173556.691826599
   },
   {
    "date": "2026-01-06",
@@ -807,11 +3371,11 @@
   },
   {
    "date": "2026-01-14",
-   "mint": 1000.0,
+   "mint": 1300.0,
    "burn": 3022.2753554,
    "move": 0.0,
-   "n": 4,
-   "net_new": -2022.2753554
+   "n": 7,
+   "net_new": -1722.2753554
   },
   {
    "date": "2026-01-15",
@@ -831,11 +3395,11 @@
   },
   {
    "date": "2026-01-20",
-   "mint": 6794.57,
+   "mint": 506794.57,
    "burn": 20312.372995899997,
    "move": 0.0,
-   "n": 11,
-   "net_new": -13517.802995899998
+   "n": 12,
+   "net_new": 486482.1970041
   },
   {
    "date": "2026-01-21",
@@ -864,10 +3428,10 @@
   {
    "date": "2026-01-27",
    "mint": 3642.17,
-   "burn": 60.150000000000006,
+   "burn": 4200060.15,
    "move": 0.0,
-   "n": 5,
-   "net_new": 3582.02
+   "n": 6,
+   "net_new": -4196417.98
   },
   {
    "date": "2026-01-28",
@@ -895,11 +3459,11 @@
   },
   {
    "date": "2026-02-02",
-   "mint": 55270.756186369785,
+   "mint": 1149366.0746421749,
    "burn": 26193.271665358367,
    "move": 0.0,
-   "n": 57,
-   "net_new": 29077.484521011418
+   "n": 76,
+   "net_new": 1123172.8029768164
   },
   {
    "date": "2026-02-03",
@@ -911,27 +3475,27 @@
   },
   {
    "date": "2026-02-04",
-   "mint": 126.94,
+   "mint": 1750126.94,
    "burn": 21335.2492568,
    "move": 0.0,
-   "n": 5,
-   "net_new": -21208.309256800003
+   "n": 6,
+   "net_new": 1728791.6907432
   },
   {
    "date": "2026-02-05",
-   "mint": 48540.13,
-   "burn": 1174.3313499,
+   "mint": 2348540.13,
+   "burn": 3002174.3313499,
    "move": 0.0,
-   "n": 8,
-   "net_new": 47365.7986501
+   "n": 10,
+   "net_new": -653634.2013499001
   },
   {
    "date": "2026-02-06",
-   "mint": 21019.89,
+   "mint": 3021019.89,
    "burn": 14003.2853554,
    "move": 0.0,
-   "n": 8,
-   "net_new": 7016.6046446
+   "n": 9,
+   "net_new": 3007016.6046446003
   },
   {
    "date": "2026-02-09",
@@ -952,41 +3516,41 @@
   {
    "date": "2026-02-11",
    "mint": 5811.0,
-   "burn": 10008.51,
-   "move": 0.0,
+   "burn": 10007.51,
+   "move": 0.5,
    "n": 8,
-   "net_new": -4197.51
+   "net_new": -4196.51
   },
   {
    "date": "2026-02-12",
    "mint": 412.63,
-   "burn": 2433.8689754,
-   "move": 0.0,
-   "n": 8,
-   "net_new": -2021.2389754
+   "burn": 2432.8689754,
+   "move": 1.5,
+   "n": 10,
+   "net_new": -2020.2389754
   },
   {
    "date": "2026-02-13",
-   "mint": 8309.07,
+   "mint": 2208309.0700000003,
    "burn": 33574.8728823,
    "move": 0.0,
-   "n": 15,
-   "net_new": -25265.8028823
+   "n": 16,
+   "net_new": 2174734.1971177002
   },
   {
    "date": "2026-02-17",
-   "mint": 3850.28,
-   "burn": 4801.8219009,
-   "move": 0.0,
-   "n": 21,
-   "net_new": -951.5419009000002
+   "mint": 3840.28,
+   "burn": 4799.8219009,
+   "move": 7.0,
+   "n": 22,
+   "net_new": -959.5419009000002
   },
   {
    "date": "2026-02-18",
    "mint": 55.28,
    "burn": 13.16,
-   "move": 0.0,
-   "n": 4,
+   "move": 5.0,
+   "n": 5,
    "net_new": 42.120000000000005
   },
   {
@@ -1008,26 +3572,26 @@
   {
    "date": "2026-02-23",
    "mint": 5076.4,
-   "burn": 16727.3498369,
+   "burn": 516727.3498369,
    "move": 0.0,
-   "n": 14,
-   "net_new": -11650.949836900001
+   "n": 17,
+   "net_new": -511650.9498369
   },
   {
    "date": "2026-02-24",
    "mint": 5021.02,
-   "burn": 5434.4241037,
+   "burn": 605434.4241037,
    "move": 0.0,
-   "n": 10,
-   "net_new": -413.4041036999997
+   "n": 11,
+   "net_new": -600413.4041037
   },
   {
    "date": "2026-02-25",
    "mint": 1220.5,
-   "burn": 2093.8742443,
+   "burn": 277093.87424429995,
    "move": 0.0,
-   "n": 8,
-   "net_new": -873.3742443000001
+   "n": 9,
+   "net_new": -275873.37424429995
   },
   {
    "date": "2026-02-26",
@@ -1055,83 +3619,91 @@
   },
   {
    "date": "2026-03-02",
-   "mint": 67430.29860725306,
+   "mint": 1034552.317123818,
    "burn": 1603.0058447000001,
    "move": 0.0,
-   "n": 609,
-   "net_new": 65827.29276255306
+   "n": 640,
+   "net_new": 1032949.311279118
   },
   {
    "date": "2026-03-03",
-   "mint": 1276.65,
-   "burn": 3753.9111755000004,
+   "mint": 50001276.65,
+   "burn": 2860206.5011754995,
    "move": 0.0,
-   "n": 15,
-   "net_new": -2477.2611755000003
+   "n": 17,
+   "net_new": 47141070.1488245
   },
   {
    "date": "2026-03-04",
-   "mint": 2982.13,
+   "mint": 2962.13,
    "burn": 1013.5139025,
-   "move": 0.0,
-   "n": 20,
-   "net_new": 1968.6160975000003
+   "move": 14.995000000000001,
+   "n": 21,
+   "net_new": 1948.6160975000003
   },
   {
    "date": "2026-03-05",
-   "mint": 4771.45,
-   "burn": 60.8844487,
-   "move": 0.0,
-   "n": 12,
-   "net_new": 4710.5655513
+   "mint": 4776.4400000000005,
+   "burn": 1000105.8844487,
+   "move": 15.0,
+   "n": 19,
+   "net_new": -995329.4444487001
   },
   {
    "date": "2026-03-06",
-   "mint": 40537.51,
-   "burn": 1367.1683449999998,
+   "mint": 441337.51,
+   "burn": 1377.1683449999998,
    "move": 0.0,
-   "n": 7,
-   "net_new": 39170.341655000004
+   "n": 10,
+   "net_new": 439960.341655
+  },
+  {
+   "date": "2026-03-08",
+   "mint": 30.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 30.0
   },
   {
    "date": "2026-03-09",
-   "mint": 15062.0,
-   "burn": 41.13,
-   "move": 0.0,
-   "n": 6,
-   "net_new": 15020.87
+   "mint": 15052.0,
+   "burn": 2436022.56,
+   "move": 10.0,
+   "n": 9,
+   "net_new": -2420970.56
   },
   {
    "date": "2026-03-10",
-   "mint": 10719.19,
-   "burn": 19612.42,
+   "mint": 10739.17,
+   "burn": 19622.42,
    "move": 0.0,
-   "n": 10,
-   "net_new": -8893.229999999998
+   "n": 12,
+   "net_new": -8883.249999999998
   },
   {
    "date": "2026-03-11",
-   "mint": 1060.67,
-   "burn": 91.39999999999999,
+   "mint": 1276070.67,
+   "burn": 20000091.4,
    "move": 0.0,
-   "n": 8,
-   "net_new": 969.2700000000001
+   "n": 12,
+   "net_new": -18724020.729999997
   },
   {
    "date": "2026-03-12",
-   "mint": 572.0,
-   "burn": 2300.7122683,
-   "move": 0.0,
-   "n": 7,
-   "net_new": -1728.7122682999998
+   "mint": 670583.0,
+   "burn": 10717295.692268299,
+   "move": 5.0,
+   "n": 13,
+   "net_new": -10046712.692268299
   },
   {
    "date": "2026-03-13",
    "mint": 27532.739999999998,
-   "burn": 146.72427199999998,
-   "move": 0.0,
-   "n": 44,
-   "net_new": 27386.015728
+   "burn": 101952.97236175569,
+   "move": 4.0,
+   "n": 46,
+   "net_new": -74420.23236175568
   },
   {
    "date": "2026-03-16",
@@ -1143,11 +3715,11 @@
   },
   {
    "date": "2026-03-17",
-   "mint": 665.6,
-   "burn": 0.0,
+   "mint": 5665.6,
+   "burn": 2976705.0,
    "move": 0.0,
-   "n": 5,
-   "net_new": 665.6
+   "n": 7,
+   "net_new": -2971039.4
   },
   {
    "date": "2026-03-18",
@@ -1159,27 +3731,27 @@
   },
   {
    "date": "2026-03-19",
-   "mint": 1997.36,
+   "mint": 15001997.36,
    "burn": 520.0,
    "move": 0.0,
-   "n": 6,
-   "net_new": 1477.36
+   "n": 7,
+   "net_new": 15001477.36
   },
   {
    "date": "2026-03-20",
-   "mint": 875.0,
+   "mint": 877.0,
    "burn": 200.6583314,
    "move": 0.0,
-   "n": 6,
-   "net_new": 674.3416686
+   "n": 7,
+   "net_new": 676.3416686
   },
   {
    "date": "2026-03-23",
    "mint": 61802.92,
-   "burn": 4449.87,
+   "burn": 6004449.87,
    "move": 0.0,
-   "n": 13,
-   "net_new": 57353.049999999996
+   "n": 15,
+   "net_new": -5942646.95
   },
   {
    "date": "2026-03-24",
@@ -1191,59 +3763,59 @@
   },
   {
    "date": "2026-03-25",
-   "mint": 255.0,
+   "mint": 260.0,
    "burn": 145.5218833,
    "move": 0.0,
-   "n": 2,
-   "net_new": 109.47811669999999
+   "n": 3,
+   "net_new": 114.47811669999999
   },
   {
    "date": "2026-03-26",
    "mint": 1611.1,
-   "burn": 8.0,
+   "burn": 10.0,
    "move": 0.0,
-   "n": 6,
-   "net_new": 1603.1
+   "n": 7,
+   "net_new": 1601.1
   },
   {
    "date": "2026-03-27",
-   "mint": 359.61,
+   "mint": 500377.61,
    "burn": 0.0,
    "move": 0.0,
-   "n": 2,
-   "net_new": 359.61
+   "n": 5,
+   "net_new": 500377.61
   },
   {
    "date": "2026-03-30",
-   "mint": 5893.0,
-   "burn": 0.0,
+   "mint": 80005893.0,
+   "burn": 5.0,
    "move": 0.0,
-   "n": 6,
-   "net_new": 5893.0
+   "n": 8,
+   "net_new": 80005888.0
   },
   {
    "date": "2026-03-31",
    "mint": 11836.59,
-   "burn": 5000.0,
+   "burn": 4772382.59,
    "move": 0.0,
-   "n": 10,
-   "net_new": 6836.59
+   "n": 12,
+   "net_new": -4760546.0
   },
   {
    "date": "2026-04-01",
-   "mint": 37056.336368975986,
-   "burn": 0.0,
+   "mint": 1027699.9255095514,
+   "burn": 5.1,
    "move": 0.0,
-   "n": 600,
-   "net_new": 37056.336368975986
+   "n": 642,
+   "net_new": 1027694.8255095514
   },
   {
    "date": "2026-04-02",
-   "mint": 66615.43,
-   "burn": 2629.1934465,
+   "mint": 17567190.43,
+   "burn": 2634.4764561053453,
    "move": 0.0,
-   "n": 11,
-   "net_new": 63986.23655349999
+   "n": 16,
+   "net_new": 17564555.953543894
   },
   {
    "date": "2026-04-05",
@@ -1255,27 +3827,27 @@
   },
   {
    "date": "2026-04-06",
-   "mint": 2845.46,
-   "burn": 20649.9709501,
-   "move": 0.0,
-   "n": 17,
-   "net_new": -17804.5109501
+   "mint": 5002640.459999999,
+   "burn": 138749.9709501,
+   "move": 1000.0,
+   "n": 21,
+   "net_new": 4863890.489049899
   },
   {
    "date": "2026-04-07",
    "mint": 249.5,
    "burn": 1002.817608,
-   "move": 0.0,
-   "n": 3,
+   "move": 1000.0,
+   "n": 4,
    "net_new": -753.317608
   },
   {
    "date": "2026-04-08",
    "mint": 809.52,
-   "burn": 614.0820924999999,
-   "move": 0.0,
-   "n": 6,
-   "net_new": 195.43790750000005
+   "burn": 503.36209249999996,
+   "move": 110.72,
+   "n": 7,
+   "net_new": 306.1579075
   },
   {
    "date": "2026-04-09",
@@ -1295,27 +3867,27 @@
   },
   {
    "date": "2026-04-13",
-   "mint": 804.69,
+   "mint": 10000804.69,
    "burn": 2596.7020703,
    "move": 0.0,
-   "n": 11,
-   "net_new": -1792.0120702999998
+   "n": 12,
+   "net_new": 9998207.9879297
   },
   {
    "date": "2026-04-14",
-   "mint": 128696.33,
-   "burn": 1854.9965694,
+   "mint": 1149146.33,
+   "burn": 1977982.9965694,
    "move": 0.0,
-   "n": 8,
-   "net_new": 126841.3334306
+   "n": 12,
+   "net_new": -828836.6665693999
   },
   {
    "date": "2026-04-15",
-   "mint": 11295.99,
-   "burn": 32008.089999999997,
-   "move": 0.0,
-   "n": 15,
-   "net_new": -20712.1
+   "mint": 261294.99,
+   "burn": 32003.089999999997,
+   "move": 6.0,
+   "n": 18,
+   "net_new": 229291.9
   },
   {
    "date": "2026-04-16",
@@ -1335,27 +3907,27 @@
   },
   {
    "date": "2026-04-20",
-   "mint": 10351.01,
+   "mint": 10500.45,
    "burn": 7167.519556699999,
    "move": 0.0,
-   "n": 21,
-   "net_new": 3183.490443300001
+   "n": 22,
+   "net_new": 3332.9304433000016
   },
   {
    "date": "2026-04-21",
-   "mint": 1215.0,
-   "burn": 1565.0,
-   "move": 0.0,
-   "n": 8,
-   "net_new": -350.0
+   "mint": 2066.58,
+   "burn": 2800565.0,
+   "move": 1000.0,
+   "n": 11,
+   "net_new": -2798498.42
   },
   {
    "date": "2026-04-22",
    "mint": 50.0,
-   "burn": 10675.4197695,
+   "burn": 10825.4197695,
    "move": 0.0,
-   "n": 4,
-   "net_new": -10625.4197695
+   "n": 5,
+   "net_new": -10775.4197695
   },
   {
    "date": "2026-04-23",
@@ -1367,19 +3939,19 @@
   },
   {
    "date": "2026-04-24",
-   "mint": 349.95,
+   "mint": 355.95,
    "burn": 1138.43,
    "move": 0.0,
-   "n": 3,
-   "net_new": -788.48
+   "n": 4,
+   "net_new": -782.48
   },
   {
    "date": "2026-04-27",
    "mint": 57504.46436,
-   "burn": 255.4929702,
+   "burn": 45160.8929702,
    "move": 0.0,
-   "n": 16,
-   "net_new": 57248.9713898
+   "n": 17,
+   "net_new": 12343.571389799996
   },
   {
    "date": "2026-04-28",
@@ -1391,27 +3963,27 @@
   },
   {
    "date": "2026-04-29",
-   "mint": 4260.0,
+   "mint": 9804513.0,
    "burn": 3.0,
    "move": 0.0,
-   "n": 5,
-   "net_new": 4257.0
+   "n": 7,
+   "net_new": 9804510.0
   },
   {
    "date": "2026-04-30",
-   "mint": 23987.090000000004,
+   "mint": 9348440.91,
    "burn": 12.890326000000002,
    "move": 0.0,
-   "n": 11,
-   "net_new": 23974.199674000003
+   "n": 15,
+   "net_new": 9348428.019674
   },
   {
    "date": "2026-05-01",
-   "mint": 36849.14067460528,
-   "burn": 16131.7581552,
-   "move": 0.000148275118974118,
-   "n": 713,
-   "net_new": 20717.382519405284
+   "mint": 101283534.09853609,
+   "burn": 16108.2059857,
+   "move": 28.580005041883325,
+   "n": 762,
+   "net_new": 101267425.8925504
   },
   {
    "date": "2026-05-04",
@@ -1448,10 +4020,10 @@
   {
    "date": "2026-05-08",
    "mint": 1000.0,
-   "burn": 525.39,
+   "burn": 2329372.8600000003,
    "move": 0.0,
-   "n": 2,
-   "net_new": 474.61
+   "n": 4,
+   "net_new": -2328372.8600000003
   },
   {
    "date": "2026-05-10",
@@ -1463,67 +4035,75 @@
   },
   {
    "date": "2026-05-11",
-   "mint": 76049.9,
-   "burn": 2686.3589333,
-   "move": 0.0,
-   "n": 15,
-   "net_new": 73363.5410667
+   "mint": 85949.9,
+   "burn": 4337686.3589333,
+   "move": 100.0,
+   "n": 18,
+   "net_new": -4251736.458933299
   },
   {
    "date": "2026-05-12",
-   "mint": 252.0,
+   "mint": 287.8,
    "burn": 26455.7593465,
    "move": 0.0,
-   "n": 5,
-   "net_new": -26203.7593465
+   "n": 6,
+   "net_new": -26167.9593465
   },
   {
    "date": "2026-05-13",
-   "mint": 51.300000000000004,
-   "burn": 2775.2068609,
+   "mint": 90053.40000000001,
+   "burn": 7898737.1968609,
    "move": 0.0,
-   "n": 5,
-   "net_new": -2723.9068608999996
+   "n": 9,
+   "net_new": -7808683.7968609
   },
   {
    "date": "2026-05-14",
    "mint": 34.0,
-   "burn": 1589.3,
+   "burn": 10309605.72,
    "move": 0.0,
-   "n": 6,
-   "net_new": -1555.3
+   "n": 8,
+   "net_new": -10309571.72
   },
   {
    "date": "2026-05-15",
-   "mint": 21279.769999999997,
-   "burn": 1630.0,
+   "mint": 97434.23000000001,
+   "burn": 4077784.4691518466,
    "move": 0.0,
-   "n": 21,
-   "net_new": 19649.769999999997
+   "n": 24,
+   "net_new": -3980350.2391518466
+  },
+  {
+   "date": "2026-05-18",
+   "mint": 1000000.0,
+   "burn": 0.0,
+   "move": 0.0,
+   "n": 1,
+   "net_new": 1000000.0
   },
   {
    "date": "2026-05-19",
-   "mint": 40153.41,
+   "mint": 220253.41,
    "burn": 782.6137034,
    "move": 0.0,
-   "n": 13,
-   "net_new": 39370.796296600005
+   "n": 15,
+   "net_new": 219470.7962966
   },
   {
    "date": "2026-05-20",
-   "mint": 1030.0,
+   "mint": 201030.0,
    "burn": 6500.0,
    "move": 0.0,
-   "n": 4,
-   "net_new": -5470.0
+   "n": 5,
+   "net_new": 194530.0
   },
   {
    "date": "2026-05-21",
-   "mint": 22.0,
-   "burn": 270.5970057,
-   "move": 0.0,
-   "n": 5,
-   "net_new": -248.5970057
+   "mint": 221.0,
+   "burn": 250.5970057,
+   "move": 20.0,
+   "n": 7,
+   "net_new": -29.59700570000001
   },
   {
    "date": "2026-05-22",
@@ -1535,75 +4115,75 @@
   },
   {
    "date": "2026-05-26",
-   "mint": 1681.5,
-   "burn": 51703.9685581,
+   "mint": 101681.5,
+   "burn": 7605079.088558099,
    "move": 0.0,
-   "n": 33,
-   "net_new": -50022.4685581
+   "n": 37,
+   "net_new": -7503397.588558099
   },
   {
    "date": "2026-05-27",
    "mint": 4358.86,
-   "burn": 0.0,
+   "burn": 100000.0,
    "move": 0.0,
-   "n": 7,
-   "net_new": 4358.86
+   "n": 8,
+   "net_new": -95641.14
   },
   {
    "date": "2026-05-28",
    "mint": 103.0,
-   "burn": 15252.426978899999,
+   "burn": 33015252.4269789,
    "move": 0.0,
-   "n": 6,
-   "net_new": -15149.426978899999
+   "n": 7,
+   "net_new": -33015149.4269789
   },
   {
    "date": "2026-05-29",
-   "mint": 34672.82,
+   "mint": 37272.82,
    "burn": 21415.4917272,
    "move": 0.0,
-   "n": 21,
-   "net_new": 13257.328272800001
+   "n": 23,
+   "net_new": 15857.328272800001
   },
   {
    "date": "2026-06-01",
-   "mint": 53526.24448427286,
-   "burn": 17549.513423200002,
-   "move": 1.0,
-   "n": 607,
-   "net_new": 35976.73106107286
+   "mint": 1330887.5471754828,
+   "burn": 16517549.513423197,
+   "move": 1.5619963000000001,
+   "n": 663,
+   "net_new": -15186661.966247715
   },
   {
    "date": "2026-06-02",
-   "mint": 567.0,
-   "burn": 13765.2644382,
+   "mint": 666.84,
+   "burn": 13865.105612660001,
    "move": 0.0,
-   "n": 12,
-   "net_new": -13198.2644382
+   "n": 14,
+   "net_new": -13198.265612660001
   },
   {
    "date": "2026-06-03",
-   "mint": 4729.8099999999995,
-   "burn": 76007.1002012,
-   "move": 0.0,
-   "n": 14,
-   "net_new": -71277.2902012
+   "mint": 4629.8099999999995,
+   "burn": 13584700.440201199,
+   "move": 50.0,
+   "n": 15,
+   "net_new": -13580070.630201198
   },
   {
    "date": "2026-06-04",
    "mint": 73.22,
    "burn": 0.0,
-   "move": 0.0,
-   "n": 9,
+   "move": 50.0,
+   "n": 10,
    "net_new": 73.22
   },
   {
    "date": "2026-06-05",
-   "mint": 318.7,
-   "burn": 318.2974268,
+   "mint": 502818.7,
+   "burn": 418.2974268,
    "move": 0.0,
-   "n": 10,
-   "net_new": 0.4025732000000062
+   "n": 13,
+   "net_new": 502400.4025732
   },
   {
    "date": "2026-06-08",
@@ -1616,26 +4196,26 @@
   {
    "date": "2026-06-09",
    "mint": 75.0,
-   "burn": 29485.9119853,
+   "burn": 5035648.5719853,
    "move": 0.0,
-   "n": 8,
-   "net_new": -29410.9119853
+   "n": 9,
+   "net_new": -5035573.5719853
   },
   {
    "date": "2026-06-10",
-   "mint": 22298.0,
+   "mint": 36301.79,
    "burn": 100000.0,
    "move": 0.0,
-   "n": 3,
-   "net_new": -77702.0
+   "n": 4,
+   "net_new": -63698.21
   },
   {
    "date": "2026-06-11",
-   "mint": 1.0,
-   "burn": 0.0,
+   "mint": 2001.0,
+   "burn": 80000000.0,
    "move": 0.0,
-   "n": 1,
-   "net_new": 1.0
+   "n": 3,
+   "net_new": -79997999.0
   },
   {
    "date": "2026-06-12",
@@ -1647,27 +4227,27 @@
   },
   {
    "date": "2026-06-15",
-   "mint": 20638.9,
-   "burn": 52197.406099,
+   "mint": 26138.9,
+   "burn": 5225200.476099,
    "move": 0.0,
-   "n": 26,
-   "net_new": -31558.506099
+   "n": 28,
+   "net_new": -5199061.576099
   },
   {
    "date": "2026-06-16",
-   "mint": 1523.0,
+   "mint": 26523.0,
    "burn": 11703.64,
    "move": 0.0,
-   "n": 4,
-   "net_new": -10180.64
+   "n": 5,
+   "net_new": 14819.36
   },
   {
    "date": "2026-06-17",
    "mint": 7271.61,
-   "burn": 25.0,
+   "burn": 165025.0,
    "move": 0.0,
-   "n": 8,
-   "net_new": 7246.61
+   "n": 9,
+   "net_new": -157753.39
   },
   {
    "date": "2026-06-18",
@@ -1680,18 +4260,18 @@
   {
    "date": "2026-06-22",
    "mint": 8156.89,
-   "burn": 20099.932150200002,
+   "burn": 26220099.9321502,
    "move": 0.0,
-   "n": 14,
-   "net_new": -11943.042150200003
+   "n": 15,
+   "net_new": -26211943.0421502
   },
   {
    "date": "2026-06-23",
-   "mint": 13437.1054749,
-   "burn": 11337.4964884,
-   "move": 0.0,
-   "n": 9,
-   "net_new": 2099.6089864999994
+   "mint": 10311.8,
+   "burn": 611337.4964883999,
+   "move": 3125.305474935383,
+   "n": 12,
+   "net_new": -601025.6964883999
   },
   {
    "date": "2026-06-24",
@@ -1703,11 +4283,11 @@
   },
   {
    "date": "2026-06-25",
-   "mint": 122.86,
+   "mint": 117.86,
    "burn": 75032.1490093,
-   "move": 0.0,
-   "n": 11,
-   "net_new": -74909.2890093
+   "move": 5.0,
+   "n": 12,
+   "net_new": -74914.2890093
   },
   {
    "date": "2026-06-26",
@@ -1720,42 +4300,42 @@
   {
    "date": "2026-06-28",
    "mint": 0.0,
-   "burn": 24000.0,
-   "move": 0.0,
-   "n": 1,
-   "net_new": -24000.0
+   "burn": 0.0,
+   "move": 24000.0,
+   "n": 2,
+   "net_new": 0.0
   },
   {
    "date": "2026-06-29",
    "mint": 8084.0199999999995,
-   "burn": 1769.5054342,
+   "burn": 25002037.1054342,
    "move": 0.0,
-   "n": 16,
-   "net_new": 6314.514565799999
+   "n": 17,
+   "net_new": -24993953.085434202
   },
   {
    "date": "2026-06-30",
    "mint": 36443.759999999995,
-   "burn": 25.0,
+   "burn": 22000025.0,
    "move": 0.0,
-   "n": 18,
-   "net_new": 36418.759999999995
+   "n": 19,
+   "net_new": -21963581.24
   },
   {
    "date": "2026-07-01",
-   "mint": 36226.97194368827,
-   "burn": 755.7371453999999,
-   "move": 0.000835757927510471,
-   "n": 605,
-   "net_new": 35471.23479828827
+   "mint": 877643.3348831811,
+   "burn": 3711754.4916557875,
+   "move": 0.0055007779300054686,
+   "n": 663,
+   "net_new": -2834111.156772606
   },
   {
    "date": "2026-07-02",
-   "mint": 1016.95,
-   "burn": 5310.799882199999,
-   "move": 0.0,
-   "n": 10,
-   "net_new": -4293.849882199999
+   "mint": 1016.9593313600001,
+   "burn": 310.80921356,
+   "move": 5000.0,
+   "n": 13,
+   "net_new": 706.1501178000001
   },
   {
    "date": "2026-07-06",
@@ -1775,27 +4355,27 @@
   },
   {
    "date": "2026-07-08",
-   "mint": 279.1751663,
-   "burn": 4092.5378332,
-   "move": 0.0,
-   "n": 9,
-   "net_new": -3813.3626669
+   "mint": 278.88,
+   "burn": 4092.537833200351,
+   "move": 0.29516632514045,
+   "n": 11,
+   "net_new": -3813.657833200351
   },
   {
    "date": "2026-07-09",
-   "mint": 8539.0,
+   "mint": 50008539.0,
    "burn": 0.0,
    "move": 0.0,
-   "n": 6,
-   "net_new": 8539.0
+   "n": 7,
+   "net_new": 50008539.0
   },
   {
    "date": "2026-07-10",
-   "mint": 210.99,
+   "mint": 211.99,
    "burn": 52.39,
    "move": 0.0,
-   "n": 8,
-   "net_new": 158.60000000000002
+   "n": 9,
+   "net_new": 159.60000000000002
   },
   {
    "date": "2026-07-13",
@@ -1808,26 +4388,26 @@
   {
    "date": "2026-07-14",
    "mint": 521097.14,
-   "burn": 13805.312445999998,
-   "move": 0.0,
-   "n": 17,
-   "net_new": 507291.827554
+   "burn": 4905.312446,
+   "move": 8900.0,
+   "n": 18,
+   "net_new": 516191.827554
   },
   {
    "date": "2026-07-15",
    "mint": 42064.2,
-   "burn": 522460.14750739996,
-   "move": 0.0,
-   "n": 22,
-   "net_new": -480395.94750739995
+   "burn": 22460.147507399997,
+   "move": 500000.0,
+   "n": 23,
+   "net_new": 19604.0524926
   },
   {
    "date": "2026-07-16",
    "mint": 8.33,
-   "burn": 5000.0,
-   "move": 0.0,
-   "n": 4,
-   "net_new": -4991.67
+   "burn": 0.0,
+   "move": 5000.0,
+   "n": 5,
+   "net_new": 8.33
   },
   {
    "date": "2026-07-17",
@@ -1840,10 +4420,10 @@
   {
    "date": "2026-07-20",
    "mint": 1710.13,
-   "burn": 3934.69,
+   "burn": 79723.69,
    "move": 0.0,
-   "n": 12,
-   "net_new": -2224.56
+   "n": 13,
+   "net_new": -78013.56
   },
   {
    "date": "2026-07-21",
@@ -1863,19 +4443,19 @@
   },
   {
    "date": "2026-07-23",
-   "mint": 5077.54,
+   "mint": 1005142.49,
    "burn": 5683.38,
-   "move": 0.0,
-   "n": 6,
-   "net_new": -605.8400000000001
+   "move": 5.0,
+   "n": 10,
+   "net_new": 999459.11
   },
   {
    "date": "2026-07-24",
-   "mint": 209.5,
-   "burn": 23494.75,
-   "move": 0.0,
-   "n": 9,
-   "net_new": -23285.25
+   "mint": 1000209.5,
+   "burn": 23484.75,
+   "move": 5.0,
+   "n": 10,
+   "net_new": 976724.75
   },
   {
    "date": "2026-07-27",
@@ -1888,18 +4468,18 @@
   {
    "date": "2026-07-28",
    "mint": 6.0,
-   "burn": 250.0,
+   "burn": 1850300.0,
    "move": 0.0,
-   "n": 5,
-   "net_new": -244.0
+   "n": 8,
+   "net_new": -1850294.0
   },
   {
    "date": "2026-07-29",
-   "mint": 19.5,
+   "mint": 119.48,
    "burn": 1503.5864576,
    "move": 0.0,
-   "n": 10,
-   "net_new": -1484.0864576
+   "n": 11,
+   "net_new": -1384.1064575999999
   },
   {
    "date": "2026-07-30",
@@ -1920,18 +4500,18 @@
   {
    "date": "2026-08-01",
    "mint": 0.0,
-   "burn": 5000.0,
-   "move": 0.0,
-   "n": 1,
-   "net_new": -5000.0
+   "burn": 0.0,
+   "move": 5000.0,
+   "n": 2,
+   "net_new": 0.0
   },
   {
    "date": "2026-08-03",
-   "mint": 54832.89412559704,
-   "burn": 9754.4777233,
+   "mint": 688315.8654141752,
+   "burn": 1119754.4777233,
    "move": 0.0,
-   "n": 601,
-   "net_new": 45078.41640229704
+   "n": 659,
+   "net_new": -431438.6123091248
   },
   {
    "date": "2026-08-04",
@@ -1943,59 +4523,59 @@
   },
   {
    "date": "2026-08-05",
-   "mint": 50.33,
+   "mint": 2550.33,
    "burn": 505.4563162,
    "move": 0.0,
-   "n": 7,
-   "net_new": -455.1263162
+   "n": 8,
+   "net_new": 2044.8736838
   },
   {
    "date": "2026-08-06",
-   "mint": 253.0,
-   "burn": 15.5878824,
+   "mint": 256.0,
+   "burn": 1000015.5878824,
    "move": 0.0,
-   "n": 4,
-   "net_new": 237.4121176
+   "n": 7,
+   "net_new": -999759.5878824
   },
   {
    "date": "2026-08-07",
-   "mint": 1503.33,
+   "mint": 1001502.33,
    "burn": 345.68,
-   "move": 0.0,
-   "n": 11,
-   "net_new": 1157.6499999999999
+   "move": 1.0,
+   "n": 13,
+   "net_new": 1001156.6499999999
   },
   {
    "date": "2026-08-10",
-   "mint": 104.33,
+   "mint": 99.33,
    "burn": 4100.525953099999,
-   "move": 0.0,
-   "n": 9,
-   "net_new": -3996.1959530999993
+   "move": 5.0,
+   "n": 10,
+   "net_new": -4001.1959530999993
   },
   {
    "date": "2026-08-11",
-   "mint": 6.08,
+   "mint": 106.08,
    "burn": 500.0,
    "move": 0.0,
-   "n": 5,
-   "net_new": -493.92
+   "n": 6,
+   "net_new": -393.92
   },
   {
    "date": "2026-08-12",
    "mint": 313.0,
-   "burn": 433.249702,
+   "burn": 533.2497020000001,
    "move": 0.0,
-   "n": 7,
-   "net_new": -120.24970200000001
+   "n": 8,
+   "net_new": -220.24970200000007
   },
   {
    "date": "2026-08-13",
-   "mint": 21.0,
+   "mint": 1021.0,
    "burn": 2286.7,
    "move": 0.0,
-   "n": 4,
-   "net_new": -2265.7
+   "n": 5,
+   "net_new": -1265.6999999999998
   },
   {
    "date": "2026-08-14",
@@ -2008,10 +4588,10 @@
   {
    "date": "2026-08-15",
    "mint": 0.0,
-   "burn": 5000.0,
-   "move": 0.0,
-   "n": 1,
-   "net_new": -5000.0
+   "burn": 0.0,
+   "move": 5000.0,
+   "n": 2,
+   "net_new": 0.0
   },
   {
    "date": "2026-08-17",
@@ -2023,604 +4603,604 @@
   },
   {
    "date": "2026-08-18",
-   "mint": 51.0,
-   "burn": 14765.32,
+   "mint": 4005081.75,
+   "burn": 14790.32,
    "move": 0.0,
-   "n": 4,
-   "net_new": -14714.32
+   "n": 8,
+   "net_new": 3990291.43
   },
   {
    "date": "2026-08-19",
-   "mint": 177.5,
+   "mint": 178.5,
    "burn": 5038.9800481,
    "move": 0.0,
-   "n": 7,
-   "net_new": -4861.4800481
+   "n": 8,
+   "net_new": -4860.4800481
   },
   {
    "date": "2026-08-20",
-   "mint": 2602.0,
+   "mint": 2604.0,
    "burn": 837.7255598,
    "move": 0.0,
-   "n": 6,
-   "net_new": 1764.2744401999998
+   "n": 8,
+   "net_new": 1766.2744401999998
   },
   {
    "date": "2026-08-21",
-   "mint": 100915.70999999999,
-   "burn": 34426.009999999995,
+   "mint": 100916.70999999999,
+   "burn": 384426.01,
    "move": 0.0,
-   "n": 12,
-   "net_new": 66489.7
+   "n": 14,
+   "net_new": -283509.30000000005
   },
   {
    "date": "2026-08-24",
-   "mint": 19.33,
+   "mint": 20.32,
    "burn": 45058.1892096,
-   "move": 0.0,
-   "n": 15,
-   "net_new": -45038.8592096
+   "move": 10.0,
+   "n": 18,
+   "net_new": -45037.8692096
   },
   {
    "date": "2026-08-25",
-   "mint": 22.689999999999998,
-   "burn": 1827.39,
+   "mint": 23.689999999999998,
+   "burn": 851827.39,
    "move": 0.0,
-   "n": 7,
-   "net_new": -1804.7
+   "n": 9,
+   "net_new": -851803.7000000001
   },
   {
    "date": "2026-08-26",
-   "mint": 110607.69,
+   "mint": 250253132.73,
    "burn": 12093.550000000001,
    "move": 0.0,
-   "n": 9,
-   "net_new": 98514.14
+   "n": 14,
+   "net_new": 250241039.17999998
   },
   {
    "date": "2026-08-27",
-   "mint": 1190010.0,
+   "mint": 1192511.0,
    "burn": 2724.5,
    "move": 0.0,
-   "n": 8,
-   "net_new": 1187285.5
+   "n": 10,
+   "net_new": 1189786.5
   },
   {
    "date": "2026-08-28",
-   "mint": 42543.0,
-   "burn": 1492.0,
-   "move": 0.0,
-   "n": 16,
-   "net_new": 41051.0
+   "mint": 42544.0,
+   "burn": 1487.0,
+   "move": 5.0,
+   "n": 18,
+   "net_new": 41057.0
   },
   {
    "date": "2026-08-31",
-   "mint": 152376.01,
+   "mint": 152379.01,
    "burn": 15405.3563889,
    "move": 0.0,
-   "n": 30,
-   "net_new": 136970.65361110002
+   "n": 33,
+   "net_new": 136973.65361110002
   },
   {
    "date": "2026-09-01",
-   "mint": 48303.11045017332,
-   "burn": 213549.4219548,
-   "move": 0.0,
-   "n": 615,
-   "net_new": -165246.31150462668
+   "mint": 200606847.1406328,
+   "burn": 208429.4219548,
+   "move": 5126.172466125869,
+   "n": 681,
+   "net_new": 200398417.718678
   },
   {
    "date": "2026-09-02",
-   "mint": 3.0,
+   "mint": 4.0,
    "burn": 110000.0,
    "move": 0.0,
-   "n": 3,
-   "net_new": -109997.0
+   "n": 4,
+   "net_new": -109996.0
   },
   {
    "date": "2026-09-03",
-   "mint": 13.0,
+   "mint": 14.0,
    "burn": 5918.0289395,
    "move": 0.0,
-   "n": 9,
-   "net_new": -5905.0289395
+   "n": 10,
+   "net_new": -5904.0289395
   },
   {
    "date": "2026-09-04",
-   "mint": 540.0,
+   "mint": 541.0,
    "burn": 0.0,
    "move": 0.0,
-   "n": 8,
-   "net_new": 540.0
+   "n": 9,
+   "net_new": 541.0
   },
   {
    "date": "2026-09-08",
-   "mint": 1172.93,
+   "mint": 1192.93,
    "burn": 31600.5804895,
-   "move": 5.5,
-   "n": 17,
-   "net_new": -30427.6504895
+   "move": 5.0,
+   "n": 22,
+   "net_new": -30407.6504895
   },
   {
    "date": "2026-09-09",
-   "mint": 43.0,
+   "mint": 142.9,
    "burn": 226048.87,
-   "move": 5.5,
-   "n": 10,
-   "net_new": -226005.87
+   "move": 6.0,
+   "n": 12,
+   "net_new": -225905.97
   },
   {
    "date": "2026-09-10",
    "mint": 4256.02,
-   "burn": 30956.9522019,
-   "move": 0.0,
-   "n": 18,
-   "net_new": -26700.9322019
+   "burn": 30955.9522019,
+   "move": 1.0,
+   "n": 19,
+   "net_new": -26699.9322019
   },
   {
    "date": "2026-09-11",
-   "mint": 631.0,
-   "burn": 15868.450264699999,
+   "mint": 632.0,
+   "burn": 15969.3513647,
    "move": 0.0,
-   "n": 7,
-   "net_new": -15237.450264699999
+   "n": 9,
+   "net_new": -15337.3513647
   },
   {
    "date": "2026-09-14",
-   "mint": 70579.33,
+   "mint": 10070582.33,
    "burn": 51772.82,
    "move": 0.0,
-   "n": 18,
-   "net_new": 18806.510000000002
+   "n": 22,
+   "net_new": 10018809.51
   },
   {
    "date": "2026-09-15",
-   "mint": 138598.09,
-   "burn": 7650.0,
-   "move": 0.0,
-   "n": 19,
-   "net_new": 130948.09
+   "mint": 138599.09,
+   "burn": 1002650.0,
+   "move": 5000.0,
+   "n": 22,
+   "net_new": -864050.91
   },
   {
    "date": "2026-09-16",
-   "mint": 1000301.11,
+   "mint": 1000327.11,
    "burn": 1616.93,
    "move": 0.0,
-   "n": 8,
-   "net_new": 998684.1799999999
+   "n": 10,
+   "net_new": 998710.1799999999
   },
   {
    "date": "2026-09-17",
-   "mint": 513.0,
-   "burn": 100120.0,
+   "mint": 514.0,
+   "burn": 230120.0,
    "move": 0.0,
-   "n": 7,
-   "net_new": -99607.0
+   "n": 9,
+   "net_new": -229606.0
   },
   {
    "date": "2026-09-18",
    "mint": 649.03,
-   "burn": 1.0,
-   "move": 0.0,
-   "n": 7,
-   "net_new": 648.03
+   "burn": 0.0,
+   "move": 1.0,
+   "n": 8,
+   "net_new": 649.03
   },
   {
    "date": "2026-09-21",
-   "mint": 864.0,
+   "mint": 867.0,
    "burn": 746.4293375999999,
    "move": 0.0,
-   "n": 9,
-   "net_new": 117.57066240000006
+   "n": 12,
+   "net_new": 120.57066240000006
   },
   {
    "date": "2026-09-22",
-   "mint": 25.0,
-   "burn": 904.1289097,
-   "move": 0.0,
-   "n": 3,
-   "net_new": -879.1289097
+   "mint": 110.99,
+   "burn": 680895.89204998,
+   "move": 0.0089097,
+   "n": 11,
+   "net_new": -680784.90204998
   },
   {
    "date": "2026-09-23",
-   "mint": 1000800.0,
+   "mint": 1000801.0,
    "burn": 30030.82,
    "move": 0.0,
-   "n": 12,
-   "net_new": 970769.18
+   "n": 13,
+   "net_new": 970770.18
   },
   {
    "date": "2026-09-24",
-   "mint": 7.0,
-   "burn": 4500.0,
+   "mint": 8.0,
+   "burn": 5042618.935851406,
    "move": 0.0,
-   "n": 3,
-   "net_new": -4493.0
+   "n": 8,
+   "net_new": -5042610.935851406
   },
   {
    "date": "2026-09-25",
-   "mint": 25322.0,
-   "burn": 326.8324179,
-   "move": 0.0,
-   "n": 10,
-   "net_new": 24995.1675821
+   "mint": 225522.91,
+   "burn": 325.8324179,
+   "move": 1.0,
+   "n": 12,
+   "net_new": 225197.0775821
   },
   {
    "date": "2026-09-28",
-   "mint": 10399.49,
-   "burn": 663.9976115999999,
-   "move": 0.0,
-   "n": 15,
-   "net_new": 9735.4923884
+   "mint": 10401.49,
+   "burn": 662.9968488,
+   "move": 1.0003814,
+   "n": 18,
+   "net_new": 9738.4931512
   },
   {
    "date": "2026-09-29",
-   "mint": 64.0,
+   "mint": 69.0,
    "burn": 46.0392602,
    "move": 0.0,
-   "n": 8,
-   "net_new": 17.9607398
+   "n": 9,
+   "net_new": 22.9607398
   },
   {
    "date": "2026-09-30",
-   "mint": 1832757.76,
-   "burn": 5000.0,
-   "move": 0.0,
-   "n": 31,
-   "net_new": 1827757.76
+   "mint": 1832762.76,
+   "burn": 0.0,
+   "move": 5000.0,
+   "n": 33,
+   "net_new": 1832762.76
   },
   {
    "date": "2026-10-01",
-   "mint": 53639.59391057701,
-   "burn": 1806296.8830249084,
-   "move": 0.0,
-   "n": 627,
-   "net_new": -1752657.2891143314
+   "mint": 1675394.1211719627,
+   "burn": 2506296.883024908,
+   "move": 2500.0,
+   "n": 701,
+   "net_new": -830902.7618529454
   },
   {
    "date": "2026-10-02",
-   "mint": 52174.7659378,
-   "burn": 5301.1793529999995,
-   "move": 0.0,
-   "n": 17,
-   "net_new": 46873.5865848
+   "mint": 52328.7659378,
+   "burn": 301.179353,
+   "move": 2500.0,
+   "n": 20,
+   "net_new": 52027.5865848
   },
   {
    "date": "2026-10-05",
-   "mint": 10001688.45,
+   "mint": 10017694.45,
    "burn": 112162.5095924,
    "move": 0.0,
-   "n": 19,
-   "net_new": 9889525.940407598
+   "n": 23,
+   "net_new": 9905531.940407598
   },
   {
    "date": "2026-10-06",
-   "mint": 590132.39,
-   "burn": 10011907.7610544,
-   "move": 0.0,
-   "n": 10,
-   "net_new": -9421775.3710544
+   "mint": 890262.39,
+   "burn": 9011907.7610544,
+   "move": 1000000.0,
+   "n": 16,
+   "net_new": -8121645.371054401
   },
   {
    "date": "2026-10-07",
-   "mint": 1535752.4,
+   "mint": 1535753.4,
    "burn": 555979.4767740001,
    "move": 0.0,
-   "n": 8,
-   "net_new": 979772.9232259998
+   "n": 9,
+   "net_new": 979773.9232259998
   },
   {
    "date": "2026-10-08",
-   "mint": 325479.95,
+   "mint": 1326484.95,
    "burn": 1536673.1989963998,
    "move": 0.0,
-   "n": 10,
-   "net_new": -1211193.2489963998
+   "n": 13,
+   "net_new": -210188.2489963998
   },
   {
    "date": "2026-10-09",
-   "mint": 459190.86,
+   "mint": 459314.86,
    "burn": 328051.7156621,
    "move": 0.0,
-   "n": 17,
-   "net_new": 131139.14433789998
+   "n": 21,
+   "net_new": 131263.14433789998
   },
   {
    "date": "2026-10-13",
-   "mint": 4182949.9200000004,
+   "mint": 4185451.9200000004,
    "burn": 364502.1552977,
-   "move": 0.0,
-   "n": 19,
-   "net_new": 3818447.7647023005
+   "move": 1.5,
+   "n": 21,
+   "net_new": 3820949.7647023005
   },
   {
    "date": "2026-10-14",
-   "mint": 3955601.7100000004,
-   "burn": 4212775.548260399,
-   "move": 0.0,
-   "n": 11,
-   "net_new": -257173.8382603987
+   "mint": 34955605.68,
+   "burn": 4212835.548260399,
+   "move": 8.5,
+   "n": 23,
+   "net_new": 30742770.1317396
   },
   {
    "date": "2026-10-15",
-   "mint": 2631166.08,
-   "burn": 3962894.22,
-   "move": 0.0,
-   "n": 22,
-   "net_new": -1331728.1400000001
+   "mint": 2631167.08,
+   "burn": 203957894.22,
+   "move": 5000.0,
+   "n": 25,
+   "net_new": -201326727.14
   },
   {
    "date": "2026-10-16",
-   "mint": 2069150.9800000002,
+   "mint": 2069161.9800000002,
    "burn": 2594595.455937,
    "move": 0.0,
-   "n": 14,
-   "net_new": -525444.4759369998
+   "n": 16,
+   "net_new": -525433.4759369998
   },
   {
    "date": "2026-10-19",
-   "mint": 2588451.8899999997,
-   "burn": 2050257.7577716,
+   "mint": 2808479.86,
+   "burn": 202050257.75777164,
    "move": 0.0,
-   "n": 13,
-   "net_new": 538194.1322283996
+   "n": 19,
+   "net_new": -199241777.89777163
   },
   {
    "date": "2026-10-20",
-   "mint": 2010648.74,
-   "burn": 2453187.7532466,
-   "move": 0.0,
-   "n": 9,
-   "net_new": -442539.0132465998
+   "mint": 2011649.74,
+   "burn": 2573237.7532466,
+   "move": 10000.0,
+   "n": 14,
+   "net_new": -561588.0132465998
   },
   {
    "date": "2026-10-21",
-   "mint": 4944590.06,
-   "burn": 2101913.37,
-   "move": 0.0,
-   "n": 13,
-   "net_new": 2842676.6899999995
+   "mint": 4944591.06,
+   "burn": 102081913.37,
+   "move": 10000.0,
+   "n": 15,
+   "net_new": -97137322.31
   },
   {
    "date": "2026-10-22",
-   "mint": 1997522.06,
+   "mint": 2097498.06,
    "burn": 4914470.06,
-   "move": 0.0,
-   "n": 9,
-   "net_new": -2916947.9999999995
+   "move": 12.5,
+   "n": 11,
+   "net_new": -2816971.9999999995
   },
   {
    "date": "2026-10-23",
-   "mint": 1997730.39,
-   "burn": 1999217.6199999999,
-   "move": 0.0,
-   "n": 10,
-   "net_new": -1487.2299999999814
+   "mint": 1997706.39,
+   "burn": 1999240.6199999999,
+   "move": 37.5,
+   "n": 15,
+   "net_new": -1534.2299999999814
   },
   {
    "date": "2026-10-26",
-   "mint": 2578786.28,
-   "burn": 2011952.4177984,
-   "move": 0.0,
-   "n": 16,
-   "net_new": 566833.8622015999
+   "mint": 3360482.26,
+   "burn": 2032950.4177984,
+   "move": 2.0,
+   "n": 24,
+   "net_new": 1327531.8422015999
   },
   {
    "date": "2026-10-27",
-   "mint": 1578667.39,
-   "burn": 2580051.2020385,
+   "mint": 1778693.39,
+   "burn": 3480056.2020385,
    "move": 0.0,
-   "n": 6,
-   "net_new": -1001383.8120385001
+   "n": 12,
+   "net_new": -1701362.8120385
   },
   {
    "date": "2026-10-28",
-   "mint": 2239971.2399999998,
+   "mint": 2239972.2399999998,
    "burn": 1578575.89,
    "move": 0.0,
-   "n": 6,
-   "net_new": 661395.3499999999
+   "n": 7,
+   "net_new": 661396.3499999999
   },
   {
    "date": "2026-10-29",
-   "mint": 254897.63,
-   "burn": 2239723.05,
+   "mint": 454918.63,
+   "burn": 102239723.05,
    "move": 0.0,
-   "n": 6,
-   "net_new": -1984825.42
+   "n": 10,
+   "net_new": -101784804.42
   },
   {
    "date": "2026-10-30",
-   "mint": 2603462.26,
-   "burn": 261035.9602108,
-   "move": 0.0,
-   "n": 27,
-   "net_new": 2342426.2997891996
+   "mint": 7603463.259999999,
+   "burn": 256035.9602108,
+   "move": 5000.0,
+   "n": 30,
+   "net_new": 7347427.299789199
   },
   {
    "date": "2026-11-02",
-   "mint": 2077232.585026797,
-   "burn": 2573545.5960433125,
-   "move": 0.0,
-   "n": 624,
-   "net_new": -496313.01101651555
+   "mint": 2837704.1975087803,
+   "burn": 2573028.3963590125,
+   "move": 517.1996843,
+   "n": 701,
+   "net_new": 264675.8011497678
   },
   {
    "date": "2026-11-03",
-   "mint": 745328.13,
-   "burn": 2028805.5599999998,
+   "mint": 812707.6,
+   "burn": 2978805.5599999996,
    "move": 0.0,
-   "n": 11,
-   "net_new": -1283477.4299999997
+   "n": 14,
+   "net_new": -2166097.9599999995
   },
   {
    "date": "2026-11-04",
-   "mint": 2008503.36,
-   "burn": 745181.1876890999,
-   "move": 0.0,
-   "n": 7,
-   "net_new": 1263322.1723109002
+   "mint": 2608558.3200000003,
+   "burn": 745256.1876890999,
+   "move": 1.0,
+   "n": 18,
+   "net_new": 1863302.1323109004
   },
   {
    "date": "2026-11-05",
-   "mint": 1024723.79,
+   "mint": 1642187.51,
    "burn": 2008848.8683283,
    "move": 0.0,
-   "n": 7,
-   "net_new": -984125.0783283
+   "n": 9,
+   "net_new": -366661.35832830006
   },
   {
    "date": "2026-11-06",
-   "mint": 142999.59,
+   "mint": 853016.5599999999,
    "burn": 1106846.58,
    "move": 0.0,
-   "n": 16,
-   "net_new": -963846.9900000001
+   "n": 20,
+   "net_new": -253830.02000000014
   },
   {
    "date": "2026-11-09",
-   "mint": 26971.78,
-   "burn": 181716.44,
-   "move": 0.0,
-   "n": 17,
-   "net_new": -154744.66
+   "mint": 27027.78,
+   "burn": 181754.44,
+   "move": 2.0,
+   "n": 23,
+   "net_new": -154726.66
   },
   {
    "date": "2026-11-10",
-   "mint": 897761.76,
-   "burn": 21300.11,
-   "move": 0.0,
-   "n": 8,
-   "net_new": 876461.65
+   "mint": 997700.23,
+   "burn": 21376.11,
+   "move": 1.0,
+   "n": 15,
+   "net_new": 976324.12
   },
   {
    "date": "2026-11-12",
-   "mint": 1459855.1600000001,
-   "burn": 887816.8869027,
+   "mint": 6660166.86,
+   "burn": 888051.8910716999,
    "move": 0.0,
-   "n": 9,
-   "net_new": 572038.2730973002
+   "n": 26,
+   "net_new": 5772114.968928301
   },
   {
    "date": "2026-11-13",
-   "mint": 43678.200000000004,
+   "mint": 3043679.2,
    "burn": 1471117.5599999998,
    "move": 0.0,
-   "n": 26,
-   "net_new": -1427439.3599999999
+   "n": 28,
+   "net_new": 1572561.6400000004
   },
   {
    "date": "2026-11-15",
    "mint": 0.0,
-   "burn": 5000.0,
-   "move": 0.0,
-   "n": 1,
-   "net_new": -5000.0
+   "burn": 0.0,
+   "move": 5000.0,
+   "n": 2,
+   "net_new": 0.0
   },
   {
    "date": "2026-11-16",
-   "mint": 1106305.22,
-   "burn": 170202.6015233,
-   "move": 0.0,
-   "n": 22,
-   "net_new": 936102.6184767
+   "mint": 8769503.19,
+   "burn": 170201.6015233,
+   "move": 1.0,
+   "n": 29,
+   "net_new": 8599301.588476699
   },
   {
    "date": "2026-11-17",
-   "mint": 990632.07,
-   "burn": 1011793.2734107999,
+   "mint": 1195867.0699999998,
+   "burn": 6012793.2734108,
    "move": 0.0,
-   "n": 11,
-   "net_new": -21161.203410799964
+   "n": 15,
+   "net_new": -4816926.203410801
   },
   {
    "date": "2026-11-18",
-   "mint": 629780.86,
-   "burn": 1060774.2,
+   "mint": 629781.86,
+   "burn": 1180774.1999999997,
    "move": 0.0,
-   "n": 7,
-   "net_new": -430993.33999999997
+   "n": 9,
+   "net_new": -550992.3399999997
   },
   {
    "date": "2026-11-19",
-   "mint": 361210.89,
-   "burn": 579682.7988088,
+   "mint": 2059213.9299999997,
+   "burn": 10579707.7988088,
    "move": 1.0,
-   "n": 7,
-   "net_new": -218471.90880880004
+   "n": 15,
+   "net_new": -8520493.8688088
   },
   {
    "date": "2026-11-20",
-   "mint": 551.0,
+   "mint": 4000552.0,
    "burn": 399209.89,
    "move": 0.0,
-   "n": 9,
-   "net_new": -398658.89
+   "n": 12,
+   "net_new": 3601342.11
   },
   {
    "date": "2026-11-23",
-   "mint": 1290340.98,
+   "mint": 3290343.98,
    "burn": 204654.11000000002,
    "move": 0.0,
-   "n": 8,
-   "net_new": 1085686.8699999999
+   "n": 12,
+   "net_new": 3085689.87
   },
   {
    "date": "2026-11-24",
-   "mint": 1000035.59,
-   "burn": 1292038.3699999999,
+   "mint": 1001036.59,
+   "burn": 1942038.3699999999,
    "move": 0.0,
-   "n": 5,
-   "net_new": -292002.7799999999
+   "n": 8,
+   "net_new": -941001.7799999999
   },
   {
    "date": "2026-11-25",
-   "mint": 629951.3099999999,
-   "burn": 1151188.8497843,
+   "mint": 629952.3099999999,
+   "burn": 1751188.8497843,
    "move": 0.0,
-   "n": 8,
-   "net_new": -521237.5397843
+   "n": 10,
+   "net_new": -1121236.5397843001
   },
   {
    "date": "2026-11-27",
-   "mint": 421.37,
-   "burn": 635889.6886192999,
+   "mint": 601322.92,
+   "burn": 661389.9236192999,
    "move": 0.0,
-   "n": 9,
-   "net_new": -635468.3186192999
+   "n": 15,
+   "net_new": -60067.00361929985
   },
   {
    "date": "2026-11-30",
-   "mint": 284855.17000000004,
-   "burn": 16933.0208543,
-   "move": 0.0,
-   "n": 35,
-   "net_new": 267922.14914570004
+   "mint": 383458.56999999995,
+   "burn": 2111433.0208543004,
+   "move": 6000.0,
+   "n": 43,
+   "net_new": -1727974.4508543005
   },
   {
    "date": "2026-12-01",
-   "mint": 2898195.453545051,
+   "mint": 3657201.9444388333,
    "burn": 264762.3211995628,
    "move": 0.0,
-   "n": 620,
-   "net_new": 2633433.1323454883
+   "n": 698,
+   "net_new": 3392439.6232392704
   },
   {
    "date": "2026-12-02",
-   "mint": 2314142.96,
+   "mint": 30314143.96,
    "burn": 2871125.7800000003,
    "move": 0.0,
-   "n": 10,
-   "net_new": -556982.8200000003
+   "n": 12,
+   "net_new": 27443018.18
   }
  ],
  "ties": [
   {
    "date": "2026-09-23",
    "shares_outstanding": 1225672163.0,
-   "onchain": 18878550.806064975,
-   "offchain": 1206793612.193935,
-   "share_onchain": 0.015402610401020403,
+   "onchain": 1232596037.2420435,
+   "offchain": -6923874.242043495,
+   "share_onchain": 1.0056490425833744,
    "approx_chains": [
     "solana"
    ]
@@ -2629,24 +5209,17 @@
  "findings": [
   {
    "check": "coverage",
-   "chain": "ethereum",
-   "severity": "break",
-   "title": "ethereum: no reading (error)",
-   "detail": "RangeTooWide: {'code': -32602, 'message': 'eth_getLogs is limited to 0 - 50 blocks range'} (line 60)"
-  },
-  {
-   "check": "coverage",
    "chain": "avalanche",
    "severity": "break",
    "title": "avalanche: no reading (error)",
-   "detail": "RangeTooWide: {'code': -32602, 'message': 'block range too large: total block range in this request exceeds the maximum of 100 blocks'} (line 60)"
+   "detail": "SourceError: eth_getLogs failed: https://avalanche.drpc.org: HTTP Error 400: Bad Request (line 76)"
   },
   {
    "check": "coverage",
    "chain": "base",
    "severity": "break",
    "title": "base: no reading (error)",
-   "detail": "SourceError: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden (line 68)"
+   "detail": "SourceError: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden (line 76)"
   },
   {
    "check": "supply_roll",
@@ -2659,18 +5232,26 @@
   {
    "check": "supply_roll",
    "chain": "stellar",
-   "severity": "break",
-   "title": "stellar: supply is +958,805.95 shares off its own mint and burn history",
-   "detail": "Events are missing from the history (or the token mints outside Transfer events).",
+   "severity": "review",
+   "title": "stellar: public history starts 2025-10-22; 958,805.95 shares were issued before then",
+   "detail": "The public node keeps a rolling window, so the roll ties only from that date. Confirm the opening balance against the transfer agent or a full-history source.",
    "amount": 958805.9474614996
   },
   {
    "check": "chain_moves",
    "chain": "all",
    "severity": "info",
-   "title": "8 chain moves (30,055 shares) reclassified out of subscriptions and redemptions",
+   "title": "99 chain moves (6,652,300 shares) reclassified out of subscriptions and redemptions",
    "detail": "Counted as mints and burns, these would overstate both sides of the fund's onchain flows.",
-   "amount": 30055.0017441
+   "amount": 6652300.086377873
+  },
+  {
+   "check": "fund_tie",
+   "chain": "all",
+   "severity": "break",
+   "title": "2026-09-23: 6,923,874 more shares onchain than the fund reports outstanding",
+   "detail": "Tokens exist that the official register does not count.",
+   "amount": 6923874.242043495
   }
  ]
 }
