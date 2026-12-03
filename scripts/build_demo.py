@@ -52,6 +52,10 @@ def signed(x: float, dp: int = 2) -> str:
     return ("+" if x > 0 else "-" if x < 0 else "") + f"{abs(x):,.{dp}f}"
 
 
+def within(gap: float) -> str:
+    return "to within a hundredth of a share" if abs(gap) < 0.01 else f"to within {abs(gap):,.2f} shares"
+
+
 def nice_date(d: str) -> str:
     return date.fromisoformat(d).strftime("%b %-d, %Y")
 
@@ -211,8 +215,8 @@ def main() -> None:
             )
 
     tie_rows = "".join(
-        f'<tr><td>{nice_date(t["date"])}</td><td class="num">{sh(t["shares_outstanding"])}</td><td class="num">{sh(t["onchain"])}</td>'
-        f'<td class="num">{signed(t["onchain"] - t["shares_outstanding"], 0)}</td></tr>'
+        f'<tr><td>{nice_date(t["date"])}</td><td class="num">{sh(t["shares_outstanding"])}</td><td class="num">{sh(t["onchain"], 2)}</td>'
+        f'<td class="num">{signed(t["onchain"] - t["shares_outstanding"], 2)}</td></tr>'
         for t in rep["ties"]
     )
     diff_rows = "".join(
@@ -234,7 +238,7 @@ def main() -> None:
 
     status_chip = '<span class="chip ok big">Ties</span>' if ok_status else f'<span class="chip brk big">{esc(rep["status"])}</span>'
     status_line = (
-        f"Every chain read; supply on each matches its own mint and burn history, and onchain supply is within {sh(abs(gap))} shares of the fund's register"
+        f"All 8 chains read; every chain with a history matches its own mints and burns, and onchain supply matches the fund's register {within(gap)}"
         if ok_status
         else "; ".join(f["title"] for f in breaks)
     )
@@ -255,7 +259,7 @@ def main() -> None:
     <div class="vnum"><b>{n_tie} of {n}</b><span>business days from {nice_date(start)} to {nice_date(end)} where onchain net new shares match the fund's published net cash flow to the dollar</span></div>
     <div class="vsay">
       <p class="vline">{pct:.0f}% of days tie exactly, {n_near} more are within $1,000, and {n_timing} are timing that the next few days reverse. {len(differs)} days are left for the transfer agent to explain.</p>
-      <p>Onchain supply on {nice_date(tie["date"])} was {sh(tie["onchain"])} shares against {sh(tie["shares_outstanding"])} outstanding in the fund's register ({signed(gap, 0)}). The fund trades at $1.00, so a dollar of cash flow is a share.</p>
+      <p>Onchain supply on {nice_date(tie["date"])} was {sh(tie["onchain"], 2)} shares against {sh(tie["shares_outstanding"])} outstanding in the fund's register, {within(gap)}. The fund trades at $1.00, so a dollar of cash flow is a share.</p>
     </div>
   </div>
   <div class="vfoot"><b>Two things a summed report would get wrong:</b> {len(moves)} chain moves ({sh(move_total)} shares) are a holder moving between chains, not a subscription and a redemption, and {len(dups)} month-end weekend rows on the fund page repeat the Friday before them.</div>
