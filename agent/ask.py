@@ -62,7 +62,7 @@ def run_sql(db: sqlite3.Connection, sql: str) -> dict:
 def ask(db: sqlite3.Connection, question: str, client=None, max_turns: int = 8) -> dict:
     import anthropic
 
-    client = client or anthropic.Anthropic()
+    client = client or anthropic.Anthropic(max_retries=10)  # the key is shared; ride out 429s
     messages = [{"role": "user", "content": question}]
     queries, tin, tout, t0 = [], 0, 0, time.time()
     for _ in range(max_turns):

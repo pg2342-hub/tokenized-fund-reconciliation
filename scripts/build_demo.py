@@ -151,6 +151,22 @@ def eval_card(ev: dict | None) -> str:
 </tbody></table></div>"""
 
 
+def run1_note() -> str:
+    p = ROOT / "data/agent_eval_run1.json"
+    if not p.exists():
+        return ""
+    r1 = json.loads(p.read_text())
+    refused = [c["id"] for c in r1["cases"] if not c["pass"] and str(c["got"]).lower() == "n/a"]
+    if not refused:
+        return ""
+    return (
+        f'<p class="note">The first run scored {r1["passed"]} of {r1["total"]} with {r1["critical"]} critical. On {", ".join(refused)} the agent '
+        "declined to give an all-chain total because Base and Solana have no mint and burn history in this data, and said so. "
+        "That was the right call, so those questions were rescoped to the chains with a history and the eval was run again. "
+        "Both runs are in the repo.</p>"
+    )
+
+
 # ---------------------------------------------------------------- page
 
 
@@ -306,6 +322,7 @@ def main() -> None:
 <h2 id="agent">Ask the data</h2>
 <p class="note">An analyst agent answers questions like "what were onchain subscriptions in October, excluding chain moves" from the same tables, and shows the SQL behind every number. Three questions have no answer in the data; answering one with a number is a critical failure.</p>
 {eval_card(ev)}
+{run1_note()}
 </div>
 
 <aside class="side" aria-label="About this build">
