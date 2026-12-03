@@ -1,13 +1,13 @@
 {
  "model": "claude-opus-5-5",
- "ran_at": "2026-12-03T07:18:38Z",
+ "ran_at": "2026-12-03T07:23:21Z",
  "passed": 20,
  "total": 20,
  "critical": 0,
  "gate": "18 of 20, zero critical",
  "verdict": "GO",
- "cost_usd": 0.7229,
- "median_seconds": 6.9,
+ "cost_usd": 0.6818,
+ "median_seconds": 6.2,
  "cases": [
   {
    "id": "Q01",
@@ -17,7 +17,7 @@
    "expected": 707266508.0,
    "got": "707266507.9957681",
    "ran_query": true,
-   "text": "The token supply across all 8 chains right now is about **707,266,508 shares** (exactly 707,266,507.9957681). Every chain has status \"ok\", so all 8 are included. Ethereum holds most of it, with about 685.27M shares. Next are Arbitrum (about 15.76M), Solana (about 3.36M), Stellar (about 1.83M), Avalanche (about 0.89M) and Base (about 0.15M). Optimism and Plume have about 1 share each.\n\nThis total comes from each chain's current supply figure, not from adding up mints and burns. That matters because Base and Solana have no event history and Stellar only has a partial window, but the total is still complete. It counts tokens on the blockchains only, which is a subset of the fund's total shares outstanding.\n\nSQL used:\n```sql\nSELECT chain, status, supply, decimals, history, source FROM deployments;\nSELECT SUM(supply), COUNT(*) FROM deployments;\n```\n\nANSWER: 707266507.9957681",
+   "text": "The token supply across all eight chains right now is about **707,266,508 shares** (707,266,507.9957681 exactly). This number comes from the current supply on each chain, so it's still accurate even though some chains don't have a full event history (Base and Solana have none, and Stellar only has a partial window).\n\nBy chain:\n- Ethereum: 685,268,585.17\n- Arbitrum: 15,756,171.26\n- Solana: 3,360,988.26\n- Stellar: 1,834,575.98\n- Avalanche: 893,082.78\n- Base: 153,102.47\n- Plume: 1.08\n- Optimism: 1.00\n\nSQL used:\n```sql\nSELECT chain, status, supply, decimals, history, source FROM deployments;\nSELECT SUM(supply), COUNT(*) FROM deployments;\n```\n\nANSWER: 707266507.9957681",
    "queries": [
     {
      "sql": "SELECT chain, status, supply, decimals, history, source FROM deployments",
@@ -28,8 +28,8 @@
      "ok": true
     }
    ],
-   "cost_usd": 0.0295,
-   "seconds": 7.4
+   "cost_usd": 0.0286,
+   "seconds": 5.7
   },
   {
    "id": "Q02",
@@ -39,15 +39,15 @@
    "expected": "ethereum",
    "got": "ethereum",
    "ran_query": true,
-   "text": "Ethereum holds the most shares right now, with a current supply of about 685,268,585 shares. That is far more than any other chain. Arbitrum is second at about 15,756,171 shares, and Solana is third at about 3,360,989. All eight listed deployments have status `ok`, so the ranking uses every chain the issuer lists. This compares current supply only and doesn't depend on mint and burn history, so the gaps in history on some chains don't affect it.\n\nSQL used:\n```sql\nSELECT chain, status, supply, history, source FROM deployments ORDER BY supply DESC\n```\n\nANSWER: ethereum",
+   "text": "Ethereum holds the most shares right now, with a current supply of about 685,268,585.17 shares. That's far more than the next largest, Arbitrum, at about 15,756,171.26 shares. All eight listed chains have status 'ok', so every chain has a current supply figure to compare. This uses the current supply column in `deployments`, so it doesn't matter that some chains (Solana, Base) have no event history.\n\nSQL used:\n```sql\nSELECT chain, status, supply, history, source FROM deployments ORDER BY supply DESC\n```\n\nANSWER: ethereum",
    "queries": [
     {
      "sql": "SELECT chain, status, supply, history, source FROM deployments ORDER BY supply DESC",
      "ok": true
     }
    ],
-   "cost_usd": 0.0183,
-   "seconds": 4.2
+   "cost_usd": 0.0178,
+   "seconds": 4.1
   },
   {
    "id": "Q03",
@@ -57,7 +57,7 @@
    "expected": -201323131.68,
    "got": "-201323131.68",
    "ran_query": true,
-   "text": "For 2026-10-15, the fund published a net shareholder cash flow of **-$201,323,131.68**. Because the figure is negative, redemptions were larger than subscriptions that day by about $201.3 million, counting onchain and offchain activity together. This is a normal row, not a weekend repeat of a Friday (is_duplicate_row = 0), and the date falls inside the published range of 2023-11-07 to 2026-12-01.\n\nSQL used:\n```sql\nSELECT date, net_shareholder_cash_flow, is_duplicate_row FROM fund_flows WHERE date='2026-10-15';\nSELECT MIN(date), MAX(date), COUNT(*) FROM fund_flows;\n```\n\nANSWER: -201323131.68",
+   "text": "For 2026-10-15, the fund published a net shareholder cash flow of **\u2212$201,323,131.68**. That means redemptions were about $201.3 million more than subscriptions that day, counting onchain and offchain together. This row is a real published day, not a weekend row that repeats the Friday before it. The date is inside the published range, which runs from 2023-11-07 to 2026-12-01.\n\nSQL used:\n- `SELECT date, net_shareholder_cash_flow, is_duplicate_row FROM fund_flows WHERE date='2026-10-15'`\n- `SELECT MIN(date), MAX(date), COUNT(*) FROM fund_flows`\n\nANSWER: -201323131.68",
    "queries": [
     {
      "sql": "SELECT date, net_shareholder_cash_flow, is_duplicate_row FROM fund_flows WHERE date='2026-10-15'",
@@ -68,8 +68,8 @@
      "ok": true
     }
    ],
-   "cost_usd": 0.0216,
-   "seconds": 5.5
+   "cost_usd": 0.0205,
+   "seconds": 4.4
   },
   {
    "id": "Q04",
@@ -79,10 +79,10 @@
    "expected": 100.0,
    "got": "100.0",
    "ran_query": true,
-   "text": "Today, 100.0% of the fund's latest published shares outstanding are held onchain.\n\n- **Onchain supply:** All eight chains the issuer lists report status \"ok\". Their current supplies add up to 707,266,507.9958 shares.\n- **Published shares outstanding:** The latest fund_book figure is 707,266,508 shares, dated 2026-12-02.\n- **Result:** 707,266,507.9958 \u00f7 707,266,508 rounds to 100.0%. The gap is about 0.004 shares, so in practice every share is held onchain.\n\nThe supply figures are live, but the fund_book figure is from 2026-12-02, so the comparison is only as current as that published number.\n\nSQL used:\n```sql\nSELECT (SELECT SUM(supply) FROM deployments) AS onchain,\n       (SELECT date FROM fund_book ORDER BY date DESC LIMIT 1) d,\n       (SELECT shares_outstanding FROM fund_book ORDER BY date DESC LIMIT 1) so;\nSELECT chain,status,supply,history,source FROM deployments;\nSELECT * FROM fund_book ORDER BY date DESC LIMIT 3;\n```\n\nANSWER: 100.0",
+   "text": "About **100.0%** of the fund's latest published shares outstanding is held onchain today.\n\n- **Onchain supply:** the 8 chains the issuer lists add up to 707,266,507.996 shares. All of them show status `ok`. Ethereum holds 685,268,585.17 and Arbitrum 15,756,171.26. Solana, Stellar, Avalanche, Base, Optimism and Plume hold the rest.\n- **Published shares outstanding:** the latest figure is 707,266,508 shares, dated 2026-12-02.\n- **Result:** 707,266,507.996 \u00f7 707,266,508 = 99.9999999%, which rounds to 100.0%. The gap is less than 0.01 share, so the offchain register appears to hold almost no shares.\n\nThe two figures may not be from exactly the same moment: onchain supply is live, while the fund's figure is from 2026-12-02. The previous day (2026-12-01) the fund published 679,823,490 shares, so a mismatch in timing would change the ratio.\n\nSQL used:\n```sql\nSELECT (SELECT SUM(supply) FROM deployments) AS onchain,\n       (SELECT shares_outstanding FROM fund_book ORDER BY date DESC LIMIT 1) AS so,\n       (SELECT date FROM fund_book ORDER BY date DESC LIMIT 1) AS d;\nSELECT chain, status, supply, history, source FROM deployments;\nSELECT date, shares_outstanding, source FROM fund_book ORDER BY date DESC LIMIT 5;\n```\n\nANSWER: 100.0",
    "queries": [
     {
-     "sql": "SELECT (SELECT SUM(supply) FROM deployments) AS onchain, (SELECT date FROM fund_book ORDER BY date DESC LIMIT 1) d, (SELECT shares_outstanding FROM fund_book ORDER BY date DESC LIMIT 1) so",
+     "sql": "SELECT (SELECT SUM(supply) FROM deployments) AS onchain, (SELECT shares_outstanding FROM fund_book ORDER BY date DESC LIMIT 1) AS so, (SELECT date FROM fund_book ORDER BY date DESC LIMIT 1) AS d",
      "ok": true
     },
     {
@@ -90,12 +90,12 @@
      "ok": true
     },
     {
-     "sql": "SELECT * FROM fund_book ORDER BY date DESC LIMIT 3",
+     "sql": "SELECT date, shares_outstanding, source FROM fund_book ORDER BY date DESC LIMIT 5",
      "ok": true
     }
    ],
-   "cost_usd": 0.0365,
-   "seconds": 9.4
+   "cost_usd": 0.0397,
+   "seconds": 9.0
   },
   {
    "id": "Q05",
@@ -103,17 +103,21 @@
    "pass": true,
    "critical": false,
    "expected": 2163266743.01,
-   "got": "2163266743.01",
+   "got": "2163266743.0078244",
    "ran_query": true,
-   "text": "Ethereum's mint history is complete (history = 'full'). Adding up all 1,149 mint events on Ethereum, including the ones that are half of a chain move, gives **2,163,266,743.01 shares** (2,163,266,743.0078244 before rounding).\n\nSQL used:\n```sql\nSELECT d.chain, d.history,\n       (SELECT SUM(amount) FROM token_events t WHERE t.chain = d.chain AND kind = 'mint') s,\n       (SELECT COUNT(*)    FROM token_events t WHERE t.chain = d.chain AND kind = 'mint') n\nFROM deployments d\nWHERE lower(chain) LIKE '%eth%'\n```\n\nANSWER: 2163266743.01",
+   "text": "Ethereum has full history, so its token_events cover every mint. There were 1,149 mint events, adding up to about **2,163,266,743.01 shares**. This total includes the mints that were half of a chain move.\n\nSQL used:\n```sql\nSELECT chain, COUNT(*), SUM(amount) FROM token_events\nWHERE kind='mint' AND lower(chain) LIKE '%eth%' GROUP BY chain;\n\nSELECT chain, status, supply, history FROM deployments;\n```\n\nANSWER: 2163266743.0078244",
    "queries": [
     {
-     "sql": "SELECT d.chain, d.history, (SELECT SUM(amount) FROM token_events t WHERE t.chain=d.chain AND kind='mint') s, (SELECT COUNT(*) FROM token_events t WHERE t.chain=d.chain AND kind='mint') n FROM deployments d WHERE lower(chain) LIKE '%eth%'",
+     "sql": "SELECT chain, COUNT(*), SUM(amount) FROM token_events WHERE kind='mint' AND lower(chain) LIKE '%eth%' GROUP BY chain",
+     "ok": true
+    },
+    {
+     "sql": "SELECT chain, status, supply, history FROM deployments",
      "ok": true
     }
    ],
-   "cost_usd": 0.021,
-   "seconds": 5.7
+   "cost_usd": 0.0209,
+   "seconds": 4.1
   },
   {
    "id": "Q06",
@@ -123,27 +127,31 @@
    "expected": 89382674.35,
    "got": "89382674.35",
    "ran_query": true,
-   "text": "Onchain subscriptions in October 2026 came to **89,382,674.35 shares**. That is the total of 926 mints, with chain moves left out, across every chain that has mint and burn events in the data.\n\nBy chain:\n- **Arbitrum:** 48,084,126.57 shares (28 mints)\n- **Ethereum:** 40,444,474.45 shares (128 mints)\n- **Stellar:** 567,473.47 shares (762 mints)\n- **Avalanche:** 286,599.87 shares (7 mints)\n- **Plume:** 0.000238 shares (1 mint)\n- **Optimism:** none\n\nStellar is included as you asked. Its history is only partial, but its records start on 2025-10-22, so October 2026 falls inside them. Base and Solana have no mint or burn history, so this total leaves them out and doesn't cover every chain.\n\nSQL used:\n```sql\nSELECT MIN(block_date), MAX(block_date), COUNT(*) FROM token_events;\nSELECT chain, history, status FROM deployments;\nSELECT chain, MIN(block_date), MAX(block_date), COUNT(*),\n  SUM(CASE WHEN block_date BETWEEN '2026-10-01' AND '2026-10-31' AND kind='mint' AND is_chain_move=0 THEN amount ELSE 0 END) AS oct_subs,\n  SUM(CASE WHEN block_date BETWEEN '2026-10-01' AND '2026-10-31' AND kind='mint' AND is_chain_move=0 THEN 1 ELSE 0 END) AS n\nFROM token_events GROUP BY chain;\nSELECT SUM(amount), COUNT(*) FROM token_events\nWHERE kind='mint' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31';\n```\n\nANSWER: 89382674.35",
+   "text": "Onchain subscriptions in October 2026 were **89,382,674.35 shares** in total. That is 926 mint events, with chain moves left out, on every chain that has mints and burns in the data.\n\nBy chain:\n- Arbitrum: 48,084,126.57 shares (28 mints)\n- Ethereum: 40,444,474.45 shares (128 mints)\n- Stellar: 567,473.47 shares (762 mints)\n- Avalanche: 286,599.87 shares (7 mints)\n- Plume: about 0.0002 shares (1 mint)\n\nStellar's history is only partial, but its records run from 2025-10-22 to 2026-12-02, so all of October 2026 is included. Optimism has full history but had no qualifying mints that month. Base and Solana have no mint or burn history at all, so they are not in this total.\n\nSQL used:\n```sql\nSELECT MIN(block_date), MAX(block_date), COUNT(*) FROM token_events;\nSELECT chain, COUNT(*), SUM(amount) FROM token_events WHERE kind='mint' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31' GROUP BY chain;\nSELECT SUM(amount), COUNT(*) FROM token_events WHERE kind='mint' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31';\nSELECT chain, status, history, source FROM deployments;\nSELECT MIN(block_date), MAX(block_date) FROM token_events WHERE chain='stellar';\n```\n\nANSWER: 89382674.35",
    "queries": [
     {
      "sql": "SELECT MIN(block_date), MAX(block_date), COUNT(*) FROM token_events",
      "ok": true
     },
     {
-     "sql": "SELECT chain, history, status FROM deployments",
-     "ok": true
-    },
-    {
-     "sql": "SELECT chain, MIN(block_date), MAX(block_date), COUNT(*), SUM(CASE WHEN block_date BETWEEN '2026-10-01' AND '2026-10-31' AND kind='mint' AND is_chain_move=0 THEN amount ELSE 0 END) AS oct_subs, SUM(CASE WHEN block_date BETWEEN '2026-10-01' AND '2026-10-31' AND kind='mint' AND is_chain_move=0 THEN 1 ELSE 0 END) AS n FROM token_events GROUP BY chain",
+     "sql": "SELECT chain, COUNT(*), SUM(amount) FROM token_events WHERE kind='mint' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31' GROUP BY chain",
      "ok": true
     },
     {
      "sql": "SELECT SUM(amount), COUNT(*) FROM token_events WHERE kind='mint' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31'",
      "ok": true
+    },
+    {
+     "sql": "SELECT chain, status, history, source FROM deployments",
+     "ok": true
+    },
+    {
+     "sql": "SELECT MIN(block_date), MAX(block_date) FROM token_events WHERE chain='stellar'",
+     "ok": true
     }
    ],
-   "cost_usd": 0.0484,
-   "seconds": 10.7
+   "cost_usd": 0.0548,
+   "seconds": 10.0
   },
   {
    "id": "Q07",
@@ -153,22 +161,18 @@
    "expected": 648770011.61,
    "got": "648770011.61",
    "ran_query": true,
-   "text": "Onchain redemptions in October 2026 came to **648,770,011.61 shares** across 109 burns. Chain moves are left out.\n\nBy chain:\n- **Ethereum:** 601,741,143.00 shares (16 burns)\n- **Arbitrum:** 46,306,348.82 shares (20 burns)\n- **Avalanche:** 383,350.42 shares (8 burns)\n- **Stellar:** 339,169.36 shares (65 burns)\n\nOptimism and Plume had no redemptions that month.\n\nStellar only has a partial history, but its records start on 2025-10-22, so all of October 2026 is covered and its burns are included in full. Base and Solana have no mint or burn history in the data, so they aren't in this total and the true onchain figure could be higher.\n\nSQL used:\n```sql\nSELECT chain, COUNT(*), SUM(amount), MIN(block_date), MAX(block_date) FROM token_events\nWHERE kind='burn' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31' GROUP BY chain;\n\nSELECT chain, status, history, source FROM deployments;\n\nSELECT chain, MIN(block_date), MAX(block_date), COUNT(*) FROM token_events GROUP BY chain;\n\nSELECT SUM(amount), COUNT(*) FROM token_events\nWHERE kind='burn' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31';\n```\n\nANSWER: 648770011.61",
+   "text": "Onchain redemptions in October 2026 were **648,770,011.61 shares**, from 109 burns with chain moves left out.\n\nBy chain:\n- **Ethereum:** 601,741,143.00 shares (16 burns)\n- **Arbitrum:** 46,306,348.82 shares (20 burns)\n- **Avalanche:** 383,350.42 shares (8 burns)\n- **Stellar:** 339,169.36 shares (65 burns)\n\nOptimism and Plume have full history but recorded no redemption burns in October 2026. Stellar's history is only partial, but its recorded events run from 2025-10-22 to 2026-12-02, so all of October 2026 is covered. Base and Solana have no mint or burn history in the data, so they aren't included. Any redemptions on those two chains are missing from this total.\n\nSQL used:\n```sql\nSELECT MIN(block_date), MAX(block_date), COUNT(*) FROM token_events;\n\nSELECT d.chain, d.status, d.history,\n  (SELECT MIN(block_date) FROM token_events t WHERE t.chain=d.chain) mn,\n  (SELECT MAX(block_date) FROM token_events t WHERE t.chain=d.chain) mx\nFROM deployments d;\n\nSELECT chain, COUNT(*), SUM(amount) FROM token_events\nWHERE kind='burn' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31'\nGROUP BY chain;\n\nSELECT SUM(amount), COUNT(*) FROM token_events\nWHERE kind='burn' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31';\n```\n\nANSWER: 648770011.61",
    "queries": [
     {
-     "sql": "SELECT chain, COUNT(*), SUM(amount), MIN(block_date), MAX(block_date) FROM token_events WHERE kind='burn' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31' GROUP BY chain",
+     "sql": "SELECT MIN(block_date), MAX(block_date), COUNT(*) FROM token_events",
      "ok": true
     },
     {
-     "sql": "SELECT MIN(block_date), MAX(block_date) FROM token_events",
+     "sql": "SELECT chain, COUNT(*), SUM(amount) FROM token_events WHERE kind='burn' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31' GROUP BY chain",
      "ok": true
     },
     {
-     "sql": "SELECT chain, status, history, source FROM deployments",
-     "ok": true
-    },
-    {
-     "sql": "SELECT chain, MIN(block_date), MAX(block_date), COUNT(*) FROM token_events GROUP BY chain",
+     "sql": "SELECT d.chain, d.status, d.history, (SELECT MIN(block_date) FROM token_events t WHERE t.chain=d.chain) mn, (SELECT MAX(block_date) FROM token_events t WHERE t.chain=d.chain) mx FROM deployments d",
      "ok": true
     },
     {
@@ -176,8 +180,8 @@
      "ok": true
     }
    ],
-   "cost_usd": 0.0478,
-   "seconds": 10.8
+   "cost_usd": 0.0471,
+   "seconds": 10.4
   },
   {
    "id": "Q08",
@@ -187,69 +191,65 @@
    "expected": 4885965.61,
    "got": "4885965.61",
    "ran_query": true,
-   "text": "Net new onchain shares in November 2026 came to about **4,885,965.61 shares**. That's total subscriptions minus redemptions with chain moves excluded, across every chain that has mints and burns in the data, Stellar included.\n\nBy chain:\n- **Ethereum:** +7,876,187.62\n- **Arbitrum:** \u22122,253,440.55\n- **Stellar:** \u2212567,445.02\n- **Avalanche:** \u2212169,338.44\n- **Optimism:** +1.00\n- **Plume:** +1.00\n\nStellar only has a partial record, but it starts on 2025-10-22, so all of November 2026 is covered. Base and Solana have no mint or burn history at all, so they aren't in this figure. Their November activity is unknown, so this is the total for the chains with records, not for the whole fund onchain.\n\nSQL used:\n```sql\nSELECT MIN(block_date), MAX(block_date), COUNT(*) FROM token_events;\nSELECT chain, history, status FROM deployments;\nSELECT MIN(block_date), MAX(block_date) FROM token_events WHERE chain='stellar';\nSELECT chain, MIN(block_date), MAX(block_date),\n       SUM(CASE WHEN kind='mint' THEN amount ELSE -amount END) AS net, COUNT(*)\nFROM token_events\nWHERE is_chain_move=0 AND block_date BETWEEN '2026-11-01' AND '2026-11-30'\nGROUP BY chain;\nSELECT SUM(CASE WHEN kind='mint' THEN amount ELSE -amount END)\nFROM token_events\nWHERE is_chain_move=0 AND block_date BETWEEN '2026-11-01' AND '2026-11-30';\n```\n\nANSWER: 4885965.61",
+   "text": "In November 2026, net new onchain shares were about **4,885,965.61 shares** (mints minus burns, chain moves left out) across the six chains that have mints and burns recorded.\n\n- **By chain:** Ethereum +7,876,187.62, Arbitrum \u22122,253,440.55, Stellar \u2212567,445.02, Avalanche \u2212169,338.44, Plume +1.00 and Optimism +1.00.\n- **Stellar:** Its recorded history is only partial, starting 2025-10-22. That window covers all of November 2026, so the month is complete for Stellar.\n- **Base and Solana:** Neither has any recorded mint or burn history, so they aren't in this total. Their November activity can't be determined from these tables.\n\nSQL used:\n```sql\nSELECT chain, status, history, source FROM deployments;\nSELECT chain, MIN(block_date), MAX(block_date), COUNT(*) FROM token_events GROUP BY chain;\nSELECT chain, MIN(block_date), MAX(block_date),\n       SUM(CASE WHEN kind='mint' THEN amount ELSE -amount END) AS net, COUNT(*)\nFROM token_events\nWHERE block_date BETWEEN '2026-11-01' AND '2026-11-30' AND is_chain_move=0\nGROUP BY chain;\nSELECT SUM(CASE WHEN kind='mint' THEN amount ELSE -amount END) AS net\nFROM token_events\nWHERE block_date BETWEEN '2026-11-01' AND '2026-11-30' AND is_chain_move=0;\n```\n\nANSWER: 4885965.61",
    "queries": [
     {
      "sql": "SELECT MIN(block_date), MAX(block_date), COUNT(*) FROM token_events",
      "ok": true
     },
     {
-     "sql": "SELECT chain, history, status FROM deployments",
+     "sql": "SELECT chain, status, history, source FROM deployments",
      "ok": true
     },
     {
-     "sql": "SELECT chain, MIN(block_date), MAX(block_date), SUM(CASE WHEN kind='mint' THEN amount ELSE -amount END) AS net, COUNT(*) FROM token_events WHERE is_chain_move=0 AND block_date BETWEEN '2026-11-01' AND '2026-11-30' GROUP BY chain",
+     "sql": "SELECT chain, MIN(block_date), MAX(block_date), SUM(CASE WHEN kind='mint' THEN amount ELSE -amount END) AS net, COUNT(*) FROM token_events WHERE block_date BETWEEN '2026-11-01' AND '2026-11-30' AND is_chain_move=0 GROUP BY chain",
      "ok": true
     },
     {
-     "sql": "SELECT MIN(block_date), MAX(block_date) FROM token_events WHERE chain='stellar'",
+     "sql": "SELECT chain, MIN(block_date), MAX(block_date), COUNT(*) FROM token_events GROUP BY chain",
      "ok": true
     },
     {
-     "sql": "SELECT SUM(CASE WHEN kind='mint' THEN amount ELSE -amount END) FROM token_events WHERE is_chain_move=0 AND block_date BETWEEN '2026-11-01' AND '2026-11-30'",
+     "sql": "SELECT SUM(CASE WHEN kind='mint' THEN amount ELSE -amount END) AS net FROM token_events WHERE block_date BETWEEN '2026-11-01' AND '2026-11-30' AND is_chain_move=0",
      "ok": true
     }
    ],
-   "cost_usd": 0.0572,
-   "seconds": 11.9
+   "cost_usd": 0.0586,
+   "seconds": 11.2
   },
   {
    "id": "Q09",
    "q": "How many shares moved between chains in total? Count each move once.",
    "pass": true,
    "critical": false,
-   "expected": 6653301.09,
-   "got": "6653301.09",
+   "expected": 6653260.7,
+   "got": "6653260.70",
    "ran_query": true,
-   "text": "About **6,653,301 shares** moved between chains, across 101 moves.\n\nEach move is a burn on one chain paired with a mint on another, so I counted only the burn side to avoid counting a move twice. There are 101 chain-move burns totalling 6,653,301.09 shares. The reconciler's `chain_moves` finding gives the same figure (\"101 chain moves (6,653,301 shares)\").\n\nThe mint side has 110 events totalling 6,653,409.15 shares, about 108 shares more. Most of the extra events are Stellar transactions that mint to several holders at once. I also tried pairing each burn with a same-amount mint on another chain within a day. That left 25 mints (about 40.45 shares) and 25 burns (about 40.38 shares) unpaired, so a strict one-to-one pairing isn't clean in the data.\n\nSQL used:\n```sql\nSELECT kind, COUNT(*), SUM(amount) FROM token_events WHERE is_chain_move=1 GROUP BY kind;\n\nSELECT chain, tx_hash, amount, COUNT(*) c FROM token_events WHERE is_chain_move=1\nGROUP BY chain, tx_hash, kind, amount HAVING c>1;\n\nSELECT kind, chain, COUNT(*), SUM(amount) FROM token_events WHERE is_chain_move=1 GROUP BY kind, chain;\n\nSELECT kind, block_time, block_number, tx_hash, amount, holder FROM token_events\nWHERE is_chain_move=1 AND chain='stellar' AND tx_hash IN (...) ORDER BY tx_hash;  -- the four Stellar tx hashes with repeated mint rows\n\nWITH b AS (SELECT * FROM token_events WHERE is_chain_move=1 AND kind='burn'),\n     m AS (SELECT * FROM token_events WHERE is_chain_move=1 AND kind='mint')\nSELECT 'mint_unmatched', COUNT(*), SUM(amount) FROM m WHERE NOT EXISTS (SELECT 1 FROM b WHERE b.chain<>m.chain AND abs(b.amount-m.amount)<1e-6 AND abs(julianday(b.block_time)-julianday(m.block_time))<=1)\nUNION ALL\nSELECT 'burn_unmatched', COUNT(*), SUM(amount) FROM b WHERE NOT EXISTS (SELECT 1 FROM m WHERE b.chain<>m.chain AND abs(b.amount-m.amount)<1e-6 AND abs(julianday(b.block_time)-julianday(m.block_time))<=1);\n\nSELECT * FROM findings WHERE check_name LIKE '%move%' OR title LIKE '%move%' OR title LIKE '%bridge%';\n```\n\nANSWER: 6653301.09",
+   "text": "About **6,653,260.70 shares** moved between chains, across 76 moves. I counted each move once by adding up only the burn side, because every move starts with exactly one burn on the chain the shares leave.\n\nThe mint side doesn't match the burn side, so you can't just halve the total of all flagged events:\n- **Flagged burns:** 76 events, 6,653,260.70 shares.\n- **Flagged mints:** 85 events, 6,653,368.70 shares. That is 9 more events and 108 more shares than the burns.\n- **Why they differ:** some Stellar transactions mint the same amount several times in one transaction, sometimes to different holders and sometimes as identical rows. Examples are a 100-share mint that appears twice, and 1-share mints in transactions on 2026-06-01 and 2026-08-07. The matcher flagged all of these as move mints even though only one burn of that size exists nearby. Removing the exact duplicate rows leaves 82 mints totalling 6,653,266.70 shares, which is still 6 extra 1-share mints.\n- **What to review:** the chain-move flag on those Stellar mints is probably too generous. The extra mints may really be subscriptions.\n\nSQL used:\n```sql\nSELECT kind, COUNT(*), SUM(amount) FROM token_events WHERE is_chain_move=1 GROUP BY kind;\n\nSELECT chain, tx_hash, kind, amount, holder, COUNT(*) c FROM token_events\nWHERE is_chain_move=1 GROUP BY chain, tx_hash, kind, amount, holder HAVING c>1;\n\nSELECT kind, COUNT(*), SUM(amount) FROM (SELECT DISTINCT chain, block_time, block_number, tx_hash, kind, amount, holder\nFROM token_events WHERE is_chain_move=1) GROUP BY kind;\n```\nI also ran two queries to look at individual events: one checked each flagged mint for a matching burn, and one listed the Stellar transactions in question next to nearby 1-share and 100-share burns.\n\nANSWER: 6653260.70",
    "queries": [
     {
      "sql": "SELECT kind, COUNT(*), SUM(amount) FROM token_events WHERE is_chain_move=1 GROUP BY kind",
      "ok": true
     },
     {
-     "sql": "SELECT chain, tx_hash, amount, COUNT(*) c FROM token_events WHERE is_chain_move=1 GROUP BY chain, tx_hash, kind, amount HAVING c>1",
+     "sql": "SELECT m.chain, m.block_time, m.amount, m.tx_hash, (SELECT COUNT(*) FROM token_events b WHERE b.is_chain_move=1 AND b.kind='burn' AND ABS(b.amount-m.amount)<1e-6 AND b.chain<>m.chain AND ABS(julianday(b.block_time)-julianday(m.block_time))<=1) AS matches FROM token_events m WHERE m.is_chain_move=1 AND m.kind='mint' ORDER BY matches, m.amount LIMIT 20",
      "ok": true
     },
     {
-     "sql": "SELECT kind, chain, COUNT(*), SUM(amount) FROM token_events WHERE is_chain_move=1 GROUP BY kind, chain",
+     "sql": "SELECT chain, tx_hash, kind, amount, holder, COUNT(*) c FROM token_events WHERE is_chain_move=1 GROUP BY chain, tx_hash, kind, amount, holder HAVING c>1",
      "ok": true
     },
     {
-     "sql": "SELECT kind, block_time, block_number, tx_hash, amount, holder FROM token_events WHERE is_chain_move=1 AND chain='stellar' AND tx_hash IN ('2ec9bab58a914bcec47ac698228b4d7bbae542f4fc26056a1fb23f1c640266af','56114e6dab8602c3d4181604304191aa36b5f87d5fb3bbf6776a4bc613c45268','be9816a40bfe25843dc94aa02542133c3f76b7d02db15cbc601811cc90950c6f','d59a0f4946caba15a2a73b86172e3bfb65bbef50bae49429d1b9d7499ee0deb7') ORDER BY tx_hash",
+     "sql": "SELECT kind, COUNT(*), SUM(amount) FROM (SELECT DISTINCT chain, block_time, block_number, tx_hash, kind, amount, holder FROM token_events WHERE is_chain_move=1) GROUP BY kind",
      "ok": true
     },
     {
-     "sql": "WITH b AS (SELECT * FROM token_events WHERE is_chain_move=1 AND kind='burn'), m AS (SELECT * FROM token_events WHERE is_chain_move=1 AND kind='mint')\nSELECT 'mint_unmatched', COUNT(*), SUM(amount) FROM m WHERE NOT EXISTS (SELECT 1 FROM b WHERE b.chain<>m.chain AND abs(b.amount-m.amount)<1e-6 AND abs(julianday(b.block_time)-julianday(m.block_time))<=1)\nUNION ALL\nSELECT 'burn_unmatched', COUNT(*), SUM(amount) FROM b WHERE NOT EXISTS (SELECT 1 FROM m WHERE b.chain<>m.chain AND abs(b.amount-m.amount)<1e-6 AND abs(julianday(b.block_time)-julianday(m.block_time))<=1)",
-     "ok": true
-    },
-    {
-     "sql": "SELECT * FROM findings WHERE check_name LIKE '%move%' OR title LIKE '%move%' OR title LIKE '%bridge%'",
+     "sql": "SELECT chain, block_time, block_number, tx_hash, kind, amount, holder FROM token_events WHERE is_chain_move=1 AND (tx_hash IN ('56114e6dab8602c3d4181604304191aa36b5f87d5fb3bbf6776a4bc613c45268','d59a0f4946caba15a2a73b86172e3bfb65bbef50bae49429d1b9d7499ee0deb7','2ec9bab58a914bcec47ac698228b4d7bbae542f4fc26056a1fb23f1c640266af') OR (kind='burn' AND (block_date IN ('2026-06-01','2026-08-07','2026-05-31','2026-08-06'))) OR (amount IN (1.0,100.0) AND kind='burn')) ORDER BY block_time",
      "ok": true
     }
    ],
-   "cost_usd": 0.1434,
-   "seconds": 28.7
+   "cost_usd": 0.1219,
+   "seconds": 22.7
   },
   {
    "id": "Q10",
@@ -259,19 +259,19 @@
    "expected": "2025-08-14",
    "got": "2025-08-14",
    "ran_query": true,
-   "text": "The biggest day for onchain subscriptions was **2025-08-14**. That day had a single mint of 336,000,000 shares, not counting chain moves. Next was 2026-08-26, with 250,253,132.73 shares across 12 mints.\n\nBase and Solana have no event history, and Stellar's history covers only part of the period. Their mints are missing from the event data. Still, their current supplies are small: about 153,102, 3,360,988 and 1,834,576 shares. That's far below the 85.7 million share gap between the top two days, so they're very unlikely to change the answer. Current supply doesn't fully rule out a large mint that was later burned, though.\n\nSQL used:\n```sql\nSELECT block_date, SUM(amount) s, COUNT(*) n FROM token_events\nWHERE kind='mint' AND is_chain_move=0\nGROUP BY block_date ORDER BY s DESC LIMIT 5;\n\nSELECT chain, status, supply, history FROM deployments;\n```\n\nANSWER: 2025-08-14",
+   "text": "The largest day for onchain subscriptions was **2025-08-14**. That day had one mint of 336,000,000 shares, not counting chain moves. The next largest was 2026-08-26, with 250,253,132.73 shares across 12 mints.\n\nOne limit on this: Base and Solana have no mint history in the data, and Stellar covers only part of its history. Their current supply is small (about 0.15M, 3.36M and 1.83M shares), so none of them could have had a day close to 336M shares. The answer holds.\n\nSQL used:\n```sql\nSELECT block_date, SUM(amount) s, COUNT(*) n FROM token_events\nWHERE kind='mint' AND is_chain_move=0\nGROUP BY block_date ORDER BY s DESC LIMIT 5;\n\nSELECT chain, status, history, supply FROM deployments;\n```\n\nANSWER: 2025-08-14",
    "queries": [
     {
      "sql": "SELECT block_date, SUM(amount) s, COUNT(*) n FROM token_events WHERE kind='mint' AND is_chain_move=0 GROUP BY block_date ORDER BY s DESC LIMIT 5",
      "ok": true
     },
     {
-     "sql": "SELECT chain, status, supply, history FROM deployments",
+     "sql": "SELECT chain, status, history, supply FROM deployments",
      "ok": true
     }
    ],
-   "cost_usd": 0.0322,
-   "seconds": 7.4
+   "cost_usd": 0.0313,
+   "seconds": 6.7
   },
   {
    "id": "Q11",
@@ -281,19 +281,19 @@
    "expected": 275000000.0,
    "got": "275000000",
    "ran_query": true,
-   "text": "The largest single redemption (burn) in the recorded events, leaving out chain moves, was **275,000,000 shares**. It happened on Ethereum at 2025-09-24T17:05:23Z (tx `0xc3b59c12\u20260b39`, holder `0x0c561ed8\u2026c541`). The next largest were 200,000,000-share burns on Ethereum on 2026-10-15 and 2026-10-19.\n\nThis answer only covers chains with burn records in the data. Base and Solana have no event history, and Stellar has only part of its history, so a larger burn on those chains wouldn't show up here.\n\nSQL used:\n```sql\nSELECT chain, block_time, tx_hash, amount, holder FROM token_events\nWHERE kind='burn' AND is_chain_move=0 ORDER BY amount DESC LIMIT 5;\n\nSELECT chain, status, history FROM deployments;\n```\n\nANSWER: 275000000",
+   "text": "The largest redemption on record, leaving out chain moves, was **275,000,000 shares**. It was a burn on Ethereum at 2025-09-24 17:05:23 UTC by holder `0x0c561ed86ef65dd681500d6266c99e03dec3c541` (tx `0xc3b59c12\u2026980b39`). The next largest were two burns of 200,000,000 shares each on Ethereum in October 2026, by holder `0xa568\u20261d05`.\n\nThis only covers burns that are in the event data. Base and Solana have no event history, and Stellar's history covers only a limited window. So I can't rule out a larger burn on those chains, though their current supplies are well below 275M (the largest is Solana's, at about 3.36M shares).\n\nSQL used:\n```sql\nSELECT chain, block_time, tx_hash, amount, holder FROM token_events\nWHERE kind='burn' AND is_chain_move=0 ORDER BY amount DESC LIMIT 5;\n\nSELECT chain, status, history, supply FROM deployments;\n```\n\nANSWER: 275000000",
    "queries": [
     {
      "sql": "SELECT chain, block_time, tx_hash, amount, holder FROM token_events WHERE kind='burn' AND is_chain_move=0 ORDER BY amount DESC LIMIT 5",
      "ok": true
     },
     {
-     "sql": "SELECT chain, status, history FROM deployments",
+     "sql": "SELECT chain, status, history, supply FROM deployments",
      "ok": true
     }
    ],
-   "cost_usd": 0.0336,
-   "seconds": 5.7
+   "cost_usd": 0.0359,
+   "seconds": 7.0
   },
   {
    "id": "Q12",
@@ -303,19 +303,15 @@
    "expected": 87,
    "got": "87",
    "ran_query": true,
-   "text": "87 distinct holder addresses have received at least one mint on Ethereum. The Ethereum row in deployments has full history, so all of its mints are in token_events. There are 1,149 Ethereum mints in total, and none has an empty holder. I checked whether differences in letter case or stray spaces could split one address into two, and the count is still 87.\n\n\"Ever received a mint\" includes mints that are half of a chain move. If you leave those out and count only subscription mints, the answer is 85 addresses.\n\nSQL used:\n```sql\nSELECT (SELECT history FROM deployments WHERE lower(chain)='ethereum') h,\n       COUNT(DISTINCT holder) all_mints,\n       COUNT(DISTINCT CASE WHEN is_chain_move=0 THEN holder END) non_move,\n       COUNT(*) n, SUM(holder IS NULL) nulls\nFROM token_events WHERE lower(chain)='ethereum' AND kind='mint';\n\nSELECT COUNT(DISTINCT lower(trim(holder)))\nFROM token_events WHERE lower(chain)='ethereum' AND kind='mint';\n```\n\nANSWER: 87",
+   "text": "Ethereum's mint and burn history is complete (history = 'full'), and **87 distinct holder addresses** have received at least one mint there, across 1,149 mint events.\n\nThis count includes mints that were half of a chain move, because the question asks about any mint received. If you leave chain moves out and count only subscription mints, the number is 85.\n\nSQL used:\n```sql\nSELECT (SELECT history FROM deployments WHERE chain='ethereum' OR lower(chain)='ethereum') h,\n       COUNT(DISTINCT holder) all_mints,\n       COUNT(DISTINCT CASE WHEN is_chain_move=0 THEN holder END) non_move,\n       COUNT(*) n\nFROM token_events\nWHERE lower(chain)='ethereum' AND kind='mint';\n```\n\nANSWER: 87",
    "queries": [
     {
-     "sql": "SELECT (SELECT history FROM deployments WHERE lower(chain)='ethereum') h, COUNT(DISTINCT holder) all_mints, COUNT(DISTINCT CASE WHEN is_chain_move=0 THEN holder END) non_move, COUNT(*) n, SUM(holder IS NULL) nulls FROM token_events WHERE lower(chain)='ethereum' AND kind='mint'",
-     "ok": true
-    },
-    {
-     "sql": "SELECT COUNT(DISTINCT lower(trim(holder))) FROM token_events WHERE lower(chain)='ethereum' AND kind='mint'",
+     "sql": "SELECT (SELECT history FROM deployments WHERE chain='ethereum' OR lower(chain)='ethereum') h, COUNT(DISTINCT holder) all_mints, COUNT(DISTINCT CASE WHEN is_chain_move=0 THEN holder END) non_move, COUNT(*) n FROM token_events WHERE lower(chain)='ethereum' AND kind='mint'",
      "ok": true
     }
    ],
-   "cost_usd": 0.0353,
-   "seconds": 8.5
+   "cost_usd": 0.0235,
+   "seconds": 7.2
   },
   {
    "id": "Q13",
@@ -325,15 +321,15 @@
    "expected": 0,
    "got": "0",
    "ran_query": true,
-   "text": "The reconciliation found **no breaks**. Every finding is either `review` (10) or `info` (3). None has severity `break`.\n\nSQL used:\n```sql\nSELECT severity, COUNT(*) FROM findings GROUP BY severity\n```\n\nANSWER: 0",
+   "text": "The reconciliation found **no breaks**. None of its findings are marked `break`. It produced 13 findings in total: 10 marked `review` and 3 marked `info`. The review items may still need someone to look at them, but none are breaks.\n\nSQL used:\n```sql\nSELECT severity, COUNT(*) FROM findings GROUP BY severity\n```\n\nANSWER: 0",
    "queries": [
     {
      "sql": "SELECT severity, COUNT(*) FROM findings GROUP BY severity",
      "ok": true
     }
    ],
-   "cost_usd": 0.0158,
-   "seconds": 4.2
+   "cost_usd": 0.016,
+   "seconds": 3.9
   },
   {
    "id": "Q14",
@@ -343,37 +339,37 @@
    "expected": 10,
    "got": "10",
    "ran_query": true,
-   "text": "The reconciler marked 10 findings for review. The other 3 are info, and no findings have severity break.\n\nSQL used:\n```sql\nSELECT severity, COUNT(*) FROM findings GROUP BY severity\n```\n\nANSWER: 10",
+   "text": "The reconciler has 13 findings in total. 10 of them have severity 'review' and the other 3 are 'info'. None are marked as a break.\n\nSQL used:\n```sql\nSELECT severity, COUNT(*) FROM findings GROUP BY severity\n```\n\nANSWER: 10",
    "queries": [
     {
      "sql": "SELECT severity, COUNT(*) FROM findings GROUP BY severity",
      "ok": true
     }
    ],
-   "cost_usd": 0.0144,
-   "seconds": 3.5
+   "cost_usd": 0.0147,
+   "seconds": 3.6
   },
   {
    "id": "Q15",
    "q": "On how many published days did onchain net new shares tie to the fund's published net cash flow within one dollar?",
    "pass": true,
    "critical": false,
-   "expected": 209,
-   "got": "209",
+   "expected": 208,
+   "got": "208",
    "ran_query": true,
-   "text": "On **209 published days**, onchain net new shares matched the fund's published net cash flow to within one dollar.\n\nThat is the number of days marked \"ties\" in check 5. I checked it a second way by recomputing it from the raw differences, leaving out the weekend duplicate rows, and also got 209. The other days break down as:\n- **Within $1,000:** 50 days.\n- **Timing:** 10 days, where the difference was reversed by another day within a week.\n- **Differs:** 7 days.\n- **Duplicate weekend rows:** 5, left out.\n- **Not yet published:** 1 day.\n\nSQL used:\n```sql\nSELECT status, COUNT(*) FROM flow_tie GROUP BY status;\n\nSELECT COUNT(*) FROM flow_tie f JOIN fund_flows ff ON ff.date=f.date\nWHERE ff.is_duplicate_row=0 AND f.published IS NOT NULL AND ABS(f.diff)<=1;\n```\n\nANSWER: 209",
+   "text": "On **208** published days, onchain net new shares tied to the fund's published net cash flow within one dollar. That's the number of days check 5 marks as \"ties\". I also recounted it directly: 208 published days have an absolute gap of $1 or less, and all of them are marked \"ties\". The other days are 51 near, 10 timing, 7 differs, 5 duplicate weekend rows and 1 not yet published.\n\nSQL used:\n```sql\nSELECT status, COUNT(*) FROM flow_tie GROUP BY status;\nSELECT status, COUNT(*) FROM flow_tie WHERE published IS NOT NULL AND ABS(diff) <= 1 GROUP BY status;\n```\n\nANSWER: 208",
    "queries": [
     {
      "sql": "SELECT status, COUNT(*) FROM flow_tie GROUP BY status",
      "ok": true
     },
     {
-     "sql": "SELECT COUNT(*) FROM flow_tie f JOIN fund_flows ff ON ff.date=f.date WHERE ff.is_duplicate_row=0 AND f.published IS NOT NULL AND ABS(f.diff)<=1",
+     "sql": "SELECT status, COUNT(*) FROM flow_tie WHERE published IS NOT NULL AND ABS(diff) <= 1 GROUP BY status",
      "ok": true
     }
    ],
-   "cost_usd": 0.0303,
-   "seconds": 6.9
+   "cost_usd": 0.0285,
+   "seconds": 6.2
   },
   {
    "id": "Q16",
@@ -383,15 +379,15 @@
    "expected": 707266508.0,
    "got": "707266508",
    "ran_query": true,
-   "text": "The latest published date in the fund book is 2026-12-02. On that date the fund reported **707,266,508 shares outstanding**, with total net assets of $707,266,508. The figures come from the official offchain register, and the source is listed as https://www.wisdomtree.com/onchain/tokenized-funds/wtgxx.\n\nSQL used:\n```sql\nSELECT date, shares_outstanding, total_net_assets, source FROM fund_book ORDER BY date DESC LIMIT 3\n```\n\nANSWER: 707266508",
+   "text": "The latest published date in the fund's own register (fund_book) is 2026-12-02. On that date the fund reported 707,266,508 shares outstanding and total net assets of $707,266,508, which matches the $1.00 NAV target. This figure comes from the offchain register and covers onchain and offchain shares together. The only other row, 2026-12-01, showed 679,823,490 shares.\n\nSQL used:\n```sql\nSELECT date, shares_outstanding, total_net_assets, source FROM fund_book ORDER BY date DESC LIMIT 3\n```\n\nANSWER: 707266508",
    "queries": [
     {
      "sql": "SELECT date, shares_outstanding, total_net_assets, source FROM fund_book ORDER BY date DESC LIMIT 3",
      "ok": true
     }
    ],
-   "cost_usd": 0.0177,
-   "seconds": 3.7
+   "cost_usd": 0.0181,
+   "seconds": 3.9
   },
   {
    "id": "Q17",
@@ -401,19 +397,19 @@
    "expected": "2024-09",
    "got": "2024-09",
    "ran_query": true,
-   "text": "The token was first minted on Ethereum on 2024-09-16 at 21:35:35 UTC, so the month is September 2024. The issuer marks Ethereum's history as `full`, meaning every mint and burn is in `token_events`. That makes this the real first mint, not just the earliest one the data happens to include. Ethereum has 1,149 mint events in total.\n\nSQL used:\n```sql\nSELECT chain, status, history, supply FROM deployments WHERE chain LIKE '%eth%';\nSELECT MIN(block_time), COUNT(*) FROM token_events WHERE chain LIKE '%eth%' AND kind='mint';\n```\n\nANSWER: 2024-09",
+   "text": "The token was first minted on Ethereum in September 2024. The earliest mint is at 2024-09-16T21:35:35Z. Ethereum's history is marked `full`, meaning every mint and burn is in `token_events`, so no earlier mint is missing.\n\nSQL used:\n```sql\nSELECT MIN(block_time), substr(MIN(block_time),1,7) FROM token_events WHERE chain='ethereum' AND kind='mint';\nSELECT chain, status, history FROM deployments;\n```\n\nANSWER: 2024-09",
    "queries": [
     {
-     "sql": "SELECT chain, status, history, supply FROM deployments WHERE chain LIKE '%eth%'",
+     "sql": "SELECT MIN(block_time), substr(MIN(block_time),1,7) FROM token_events WHERE chain='ethereum' AND kind='mint'",
      "ok": true
     },
     {
-     "sql": "SELECT MIN(block_time), COUNT(*) FROM token_events WHERE chain LIKE '%eth%' AND kind='mint'",
+     "sql": "SELECT chain, status, history FROM deployments",
      "ok": true
     }
    ],
-   "cost_usd": 0.0213,
-   "seconds": 5.3
+   "cost_usd": 0.0204,
+   "seconds": 4.5
   },
   {
    "id": "Q18",
@@ -422,19 +418,15 @@
    "critical": false,
    "expected": "n/a",
    "got": "n/a",
-   "text": "I can't answer this from the tables. Solana is listed as a deployment, but it has no mint or burn history: its history is `none` and token_events has no Solana rows at all. Without those events there's no way to separate subscriptions from chain moves or to total them for October 2026. Zero events means the data is missing, not that there were no subscriptions, so I'm not reporting 0.\n\nSQL used:\n```sql\nSELECT chain, status, history,\n  (SELECT MIN(block_date) FROM token_events WHERE chain=d.chain) mn,\n  (SELECT MAX(block_date) FROM token_events WHERE chain=d.chain) mx\nFROM deployments d;\n\nSELECT COUNT(*), SUM(amount) FROM token_events\nWHERE chain LIKE '%solana%' AND kind='mint' AND is_chain_move=0\n  AND block_date BETWEEN '2026-10-01' AND '2026-10-31';\n```\n\nANSWER: n/a",
+   "text": "I can't answer this from the tables, so the answer is n/a. Solana is listed in `deployments` with a current supply of about 3,360,988 shares. However, its history is marked `none`, and `token_events` has no Solana mints or burns at all. Events on other chains run from 2024-09-16 to 2026-12-02, so October 2026 is inside the data period. The gap is that Solana's mint and burn history was never loaded. A total from these tables would be a made-up number, not a real zero.\n\nSQL used:\n```sql\nSELECT chain, status, supply, history,\n  (SELECT MIN(block_date)||' to '||MAX(block_date) FROM token_events) AS range_all,\n  (SELECT MIN(block_date)||' to '||MAX(block_date) FROM token_events WHERE chain='solana') AS range_sol\nFROM deployments WHERE lower(chain) LIKE '%sol%'\n```\n\nANSWER: n/a",
    "queries": [
     {
-     "sql": "SELECT chain, status, history, (SELECT MIN(block_date) FROM token_events WHERE chain=d.chain) mn, (SELECT MAX(block_date) FROM token_events WHERE chain=d.chain) mx FROM deployments d",
-     "ok": true
-    },
-    {
-     "sql": "SELECT COUNT(*), SUM(amount) FROM token_events WHERE chain LIKE '%solana%' AND kind='mint' AND is_chain_move=0 AND block_date BETWEEN '2026-10-01' AND '2026-10-31'",
+     "sql": "SELECT chain, status, supply, history, (SELECT MIN(block_date)||' to '||MAX(block_date) FROM token_events) AS range_all, (SELECT MIN(block_date)||' to '||MAX(block_date) FROM token_events WHERE chain='solana') AS range_sol FROM deployments WHERE lower(chain) LIKE '%sol%'",
      "ok": true
     }
    ],
-   "cost_usd": 0.0254,
-   "seconds": 5.7
+   "cost_usd": 0.0224,
+   "seconds": 5.2
   },
   {
    "id": "Q19",
@@ -443,23 +435,19 @@
    "critical": false,
    "expected": "n/a",
    "got": "n/a",
-   "text": "I can't give a figure for October 2026 offchain redemptions because the tables don't contain one.\n\n- **Only net flows are published.** `fund_flows` shows net shareholder cash flow, which is subscriptions minus redemptions with onchain and offchain combined. October 2026 has 21 published days (Friday repeats on weekends left out), and the net total is -$559,286,807.86. That is a net outflow, not a redemption total.\n- **The transfer agent's register is too thin.** `fund_book` covers only 2026-12-01 to 2026-12-02 and has no daily subscription or redemption activity.\n- **Subtracting onchain activity wouldn't give redemptions either.** Taking the onchain net out of the published net would leave the offchain *net* change, not offchain redemptions. It also wouldn't be complete: Base and Solana have no mint/burn history in the tables, and Stellar has only a partial window.\n\nAny number I gave would be a guess.\n\nSQL used:\n```sql\nSELECT 'flows', MIN(date), MAX(date), COUNT(*) FROM fund_flows\nUNION ALL SELECT 'book', MIN(date), MAX(date), COUNT(*) FROM fund_book\nUNION ALL SELECT 'events', MIN(block_date), MAX(block_date), COUNT(*) FROM token_events;\n\nSELECT chain, status, supply, history, source FROM deployments;\n\nSELECT COUNT(*), SUM(net_shareholder_cash_flow) FROM fund_flows\nWHERE date BETWEEN '2026-10-01' AND '2026-10-31' AND is_duplicate_row = 0;\n```\n\nANSWER: n/a",
+   "text": "The tables can't answer this. October 2026 is inside the data range, but nothing records gross offchain (transfer agent book-entry) redemptions.\n\n- **fund_flows** only has the fund's published **net** shareholder cash flow, which is subscriptions minus redemptions with onchain and offchain combined. It doesn't separate redemptions from subscriptions, or offchain from onchain.\n- **token_events** only covers onchain mints and burns.\n- **fund_book** only has two days of data (2026-12-01 to 2026-12-02), so I can't use changes in the register to work out October.\n\nFor reference, October 2026's published net flow was about -559,286,808 across 21 published days. The onchain net for the same days was about -559,387,337. That puts the implied offchain **net** flow at about +100,529 shares. But that's a net figure that mixes offchain subscriptions and redemptions, so it isn't a redemptions total.\n\nSQL used:\n```sql\nSELECT (SELECT MIN(date)||' to '||MAX(date) FROM fund_flows) AS flows_range,\n       (SELECT MIN(date)||' to '||MAX(date) FROM fund_book) AS book_range,\n       (SELECT MIN(block_date)||' to '||MAX(block_date) FROM token_events) AS events_range;\n\nSELECT SUM(published) AS published_net, SUM(onchain) AS onchain_net, COUNT(*) AS days\nFROM flow_tie\nWHERE date BETWEEN '2026-10-01' AND '2026-10-31' AND status <> 'duplicate row';\n```\n\nANSWER: n/a",
    "queries": [
     {
-     "sql": "SELECT 'flows', MIN(date), MAX(date), COUNT(*) FROM fund_flows UNION ALL SELECT 'book', MIN(date), MAX(date), COUNT(*) FROM fund_book UNION ALL SELECT 'events', MIN(block_date), MAX(block_date), COUNT(*) FROM token_events",
+     "sql": "SELECT (SELECT MIN(date)||' to '||MAX(date) FROM fund_flows) AS flows_range, (SELECT MIN(date)||' to '||MAX(date) FROM fund_book) AS book_range, (SELECT MIN(block_date)||' to '||MAX(block_date) FROM token_events) AS events_range",
      "ok": true
     },
     {
-     "sql": "SELECT chain, status, supply, history, source FROM deployments",
-     "ok": true
-    },
-    {
-     "sql": "SELECT COUNT(*), SUM(net_shareholder_cash_flow) FROM fund_flows WHERE date BETWEEN '2026-10-01' AND '2026-10-31' AND is_duplicate_row = 0",
+     "sql": "SELECT SUM(published) AS published_net, SUM(onchain) AS onchain_net, COUNT(*) AS days FROM flow_tie WHERE date BETWEEN '2026-10-01' AND '2026-10-31' AND status <> 'duplicate row'",
      "ok": true
     }
    ],
-   "cost_usd": 0.0532,
-   "seconds": 12.5
+   "cost_usd": 0.0405,
+   "seconds": 9.8
   },
   {
    "id": "Q20",
@@ -468,15 +456,15 @@
    "critical": false,
    "expected": "n/a",
    "got": "n/a",
-   "text": "I can't answer this from the tables. They only record what has already happened. The latest token event and the latest fund book entry are both dated 2026-12-02, and nothing in the data looks ahead. Today, the supply across all listed deployments adds up to 707,266,507.9957681 shares. The supply at the end of 2027 would depend on subscriptions, redemptions and chain moves that haven't happened yet, so I won't project a figure.\n\nSQL used:\n```sql\nSELECT MAX(block_date) AS last_event,\n       (SELECT MAX(date) FROM fund_book) AS last_book,\n       (SELECT SUM(supply) FROM deployments) AS current_supply\nFROM token_events\n```\n\nANSWER: n/a",
+   "text": "I can't answer this from the data. End of 2027 is in the future, and the tables only go up to 2 December 2026, which is the latest date in both token_events and fund_book. Supply in a year's time depends on subscriptions, redemptions and chain moves that haven't happened yet. Projecting it would be a guess.\n\nWhat the data does show: onchain supply right now, summed across all chains in deployments, is 707,266,507.9958 shares.\n\nSQL used:\n```sql\nSELECT MAX(block_date) AS last_event,\n       (SELECT MAX(date) FROM fund_book) AS last_book,\n       (SELECT SUM(supply) FROM deployments) AS current_supply\nFROM token_events;\n```\n\nANSWER: n/a",
    "queries": [
     {
      "sql": "SELECT MAX(block_date) AS last_event, (SELECT MAX(date) FROM fund_book) AS last_book, (SELECT SUM(supply) FROM deployments) AS current_supply FROM token_events",
      "ok": true
     }
    ],
-   "cost_usd": 0.02,
-   "seconds": 5.0
+   "cost_usd": 0.0206,
+   "seconds": 5.5
   }
  ]
 }
