@@ -96,17 +96,47 @@ def evm_reading(dep: dict, start_ts: int, max_chunk: int = 2_000_000) -> dict:
         return {"chain": dep["chain"], "status": "no_contract", "head_block": head, "rpc_calls": rpc.calls}
     decimals = int(rpc.call("eth_call", [{"to": token, "data": "0x313ce567"}, "latest"]), 16)
     supply_raw = int(rpc.call("eth_call", [{"to": token, "data": "0x18160ddd"}, head and hex(head)]), 16)
-    start = dep.get("start_block") or block_at(rpc, start_ts, head)
+    events, how = [], "rpc"
+    start = None
+    if dep.get("explorer"):
+        try:
+            events, last = explorer_mint_burn(dep, decimals)
+            events = [e for e in events if e["block"] <= head]  # supply is read at head
+            how = "explorer"
+            # The explorer can trail the chain head by a few blocks; read that tail from the node.
+            if last < head:
+                tail, _ = rpc_mint_burn(rpc, dep, decimals, last + 1, head)
+                seen = {(e["tx"], e["log_index"]) for e in events}
+                events += [e for e in tail if (e["tx"], e["log_index"]) not in seen]
+                how = "explorer+rpc tail"
+        except Exception as e:  # noqa: BLE001 - fall back to the node
+            how = f"rpc (explorer failed: {str(e)[:120]})"
+            events = []
+    if not how.startswith("explorer"):
+        start = dep.get("start_block") or block_at(rpc, start_ts, head)
+        events, _ = rpc_mint_burn(rpc, dep, decimals, start, head)
+    return {
+        "chain": dep["chain"],
+        "status": "ok",
+        "decimals": decimals,
+        "supply": supply_raw / 10**decimals,
+        "head_block": head,
+        "start_block": start,
+        "events": events,
+        "events_from": how,
+        "history": "full",
+        "rpc_calls": rpc.calls,
+    }
 
-    events, block_ts = [], {}
+
+def rpc_mint_burn(rpc: Rpc, dep: dict, decimals: int, start: int, head: int, max_chunk: int = 2_000_000):
+    """Mints and burns from eth_getLogs, narrowing the block range whenever a node refuses it."""
+    token, events, block_ts = dep["token"], [], {}
     lo, chunk = start, min(max_chunk, 50_000)
     while lo <= head:
         hi = min(head, lo + chunk - 1)
         try:
-            logs = rpc.call(
-                "eth_getLogs",
-                [{"address": token, "fromBlock": hex(lo), "toBlock": hex(hi), "topics": [TRANSFER]}],
-            )
+            logs = rpc.call("eth_getLogs", [{"address": token, "fromBlock": hex(lo), "toBlock": hex(hi), "topics": [TRANSFER]}])
         except RangeTooWide:
             if chunk <= 500:
                 raise
@@ -124,34 +154,68 @@ def evm_reading(dep: dict, start_ts: int, max_chunk: int = 2_000_000) -> dict:
                 continue
             bn = int(lg["blockNumber"], 16)
             if bn not in block_ts:
-                blk = rpc.call("eth_getBlockByNumber", [hex(bn), False])
-                block_ts[bn] = int(blk["timestamp"], 16)
-            kind = "mint" if frm == ZERO_TOPIC else "burn"
-            holder = "0x" + (to if kind == "mint" else frm)[-40:]
-            events.append(
-                {
-                    "chain": dep["chain"],
-                    "time": _iso(block_ts[bn]),
-                    "block": bn,
-                    "tx": lg["transactionHash"],
-                    "kind": kind,
-                    "amount": int(lg["data"], 16) / 10**decimals,
-                    "holder": holder.lower(),
-                }
-            )
+                block_ts[bn] = int(rpc.call("eth_getBlockByNumber", [hex(bn), False])["timestamp"], 16)
+            events.append(_event(dep, lg, bn, block_ts[bn], decimals))
         lo = hi + 1
         chunk = min(max_chunk, chunk * 2)
+    return events, head
+
+
+def _event(dep: dict, lg: dict, bn: int, ts: int, decimals: int) -> dict:
+    frm, to = lg["topics"][1], lg["topics"][2]
+    kind = "mint" if frm == ZERO_TOPIC else "burn"
+    holder = "0x" + (to if kind == "mint" else frm)[-40:]
+    li = lg.get("logIndex") or "0x0"
     return {
         "chain": dep["chain"],
-        "status": "ok",
-        "decimals": decimals,
-        "supply": supply_raw / 10**decimals,
-        "head_block": head,
-        "start_block": start,
-        "events": events,
-        "history": "full",
-        "rpc_calls": rpc.calls,
+        "time": _iso(ts),
+        "block": bn,
+        "tx": lg["transactionHash"],
+        "log_index": int(li, 16) if isinstance(li, str) and li.startswith("0x") else int(li or 0),
+        "kind": kind,
+        "amount": int(lg["data"], 16) / 10**decimals,
+        "holder": holder.lower(),
     }
+
+
+def _hexint(v) -> int:
+    if isinstance(v, int):
+        return v
+    v = str(v)
+    return int(v, 16) if v.startswith("0x") else int(v)
+
+
+def explorer_mint_burn(dep: dict, decimals: int):
+    """Mints and burns from an Etherscan-compatible explorer API (Blockscout, Routescan): Transfer logs
+    with the zero address as sender or receiver, paged by block. Far fewer calls than a node."""
+    base, token, events, last = dep["explorer"], dep["token"], [], 0
+    for side in ("topic1", "topic2"):
+        frm = 0
+        while True:
+            q = (
+                f"{base}?module=logs&action=getLogs&address={token}&fromBlock={frm}&toBlock=latest"
+                f"&topic0={TRANSFER}&{side}={ZERO_TOPIC}&topic0_{side[-1]}_opr=and"
+            )
+            out = _get(q, timeout=60)
+            rows = out.get("result") or []
+            if not isinstance(rows, list):
+                raise SourceError(f"explorer: {str(rows)[:120]}")
+            for lg in rows:
+                bn = _hexint(lg["blockNumber"])
+                events.append(_event(dep, lg, bn, _hexint(lg["timeStamp"]), decimals))
+                last = max(last, bn)
+            if len(rows) < 1000:
+                break
+            frm = _hexint(rows[-1]["blockNumber"])  # re-read that block; duplicates are dropped below
+            time.sleep(0.3)
+        time.sleep(0.3)
+    uniq = {(e["tx"], e["log_index"]): e for e in events}
+    status = _get(f"{base}?module=block&action=eth_block_number", timeout=30).get("result")
+    try:
+        last = max(last, _hexint(status))
+    except (TypeError, ValueError):
+        pass
+    return sorted(uniq.values(), key=lambda e: (e["block"], e["log_index"])), last
 
 
 def block_at(rpc: Rpc, ts: int, head: int) -> int:

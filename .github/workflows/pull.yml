@@ -1,13 +1,9 @@
 name: Pull chain data
 
-# Public RPC and Horizon calls run here because they need open internet.
+# Public node, explorer and Horizon calls run here because they need open internet.
+# One job per chain, so a slow or failing chain cannot hold up the others.
 on:
   workflow_dispatch:
-    inputs:
-      only:
-        description: "Chains to read (space separated, blank = all)"
-        required: false
-        default: ""
   schedule:
     - cron: "17 12 * * 1-5"
 
@@ -15,28 +11,47 @@ permissions:
   contents: write
 
 jobs:
-  pull:
+  chain:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        chain: [ethereum, arbitrum, avalanche, base, optimism, plume, solana, stellar]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -e .
-      - name: Pull every listed chain
-        run: python scripts/pull.py ${{ github.event.inputs.only && format('--only {0}', github.event.inputs.only) || '' }}
-      - name: Reconcile
-        run: python scripts/run_recon.py --no-fail
+      - run: timeout 22m python scripts/pull.py --only ${{ matrix.chain }} --out readings
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: raw
-          path: data/raw/
+          name: reading-${{ matrix.chain }}
+          path: readings/
           if-no-files-found: ignore
+
+  combine:
+    needs: chain
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: reading-*
+          path: readings
+      - run: python scripts/pull.py --combine readings
+      - run: python scripts/run_recon.py --no-fail
       - name: Commit the snapshot and report
         run: |
           git config user.name "Pranav Gudise"
           git config user.email "273664482+pg2342-hub@users.noreply.github.com"
           git add data/snapshot.json data/report.json data/report.md data/fund_book.csv
           git diff --cached --quiet || git commit -m "Refresh chain data and reconciliation"
-          git push
+          git pull --rebase -q && git push

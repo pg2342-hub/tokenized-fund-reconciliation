@@ -12,26 +12,32 @@ deployments:
     kind: evm
     token: "0x1feCF3d9d4Fee7f2c02917A66028a48C6706c179"
     rpc: [https://ethereum-rpc.publicnode.com, https://eth.drpc.org, https://1rpc.io/eth, https://eth.llamarpc.com]
+    explorer: https://eth.blockscout.com/api
   - chain: arbitrum
     kind: evm
     token: "0xfeb26f0943c3885b2cb85a9f933975356c81c33d"
     rpc: [https://arbitrum-one-rpc.publicnode.com, https://arb1.arbitrum.io/rpc]
+    explorer: https://arbitrum.blockscout.com/api
   - chain: avalanche
     kind: evm
     token: "0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d"
     rpc: [https://api.avax.network/ext/bc/C/rpc, https://avalanche.drpc.org, https://avalanche-c-chain-rpc.publicnode.com]
+    explorer: https://api.routescan.io/v2/network/mainnet/evm/43114/etherscan/api
   - chain: base
     kind: evm
     token: "0x5096b85Ed11798fDdCB8b5CB27C399c04689c435"
     rpc: [https://base-rpc.publicnode.com, https://base.drpc.org, https://base.llamarpc.com, https://mainnet.base.org]
+    explorer: https://base.blockscout.com/api
   - chain: optimism
     kind: evm
     token: "0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d"
     rpc: [https://mainnet.optimism.io, https://optimism.drpc.org, https://optimism-rpc.publicnode.com]
+    explorer: https://optimism.blockscout.com/api
   - chain: plume
     kind: evm
     token: "0xCF7a8813bD3bdAF70A9f46d310Ce1EE8D80a4F5a"
     rpc: [https://rpc.plume.org]
+    explorer: https://explorer.plume.org/api
   - chain: solana
     kind: solana
     token: Em46fxxwgY2RRoUbBMSbEjJwY62x3ESMNdhnsGpEKewm
