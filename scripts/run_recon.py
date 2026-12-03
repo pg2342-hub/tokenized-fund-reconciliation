@@ -17,7 +17,8 @@ from recon.report import markdown  # noqa: E402
 
 def main() -> int:
     snap = json.loads((ROOT / "data/snapshot.json").read_text())
-    rep = reconcile(snap, fund_book.load(ROOT / "data/fund_book.csv"))
+    book = fund_book.load(ROOT / "data/fund_book.csv")
+    rep = reconcile(snap, book, fund_book.load_flows(ROOT / "data/fund_flows.csv"))
     (ROOT / "data/report.json").write_text(json.dumps(rep, indent=1))
     (ROOT / "data/report.md").write_text(markdown(rep))
     print(markdown(rep))

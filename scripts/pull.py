@@ -58,7 +58,15 @@ def fund_page(cfg: dict) -> dict:
         if row["date"] not in {r["date"] for r in rows}:
             row.update(source=cfg["fund"]["source"], captured=NOW[:10])
             fund_book.save(book_path, rows + [row])
-    return {"parsed": row, "bytes": len(html)}
+    flows = fund_book.parse_flows(html)
+    if flows:
+        path = ROOT / "data/fund_flows.csv"
+        known = fund_book.load_flows(path)
+        have = {r["date"] for r in known}
+        new = [dict(f, source=cfg["fund"]["source"], captured=NOW[:10]) for f in flows if f["date"] not in have]
+        fund_book.save_flows(path, known + new)
+        print(f"fund flows: {len(flows)} rows on the page, {len(new)} new")
+    return {"parsed": row, "flow_rows": len(flows), "bytes": len(html)}
 
 
 def main() -> int:

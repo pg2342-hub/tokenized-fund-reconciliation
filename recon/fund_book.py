@@ -46,3 +46,33 @@ def parse_page(html: str) -> dict | None:
         return None
     d = datetime.strptime(dates[-1].group(1), "%m/%d/%Y").strftime("%Y-%m-%d")
     return {"date": d, "shares_outstanding": int(_num(sh.group(1))), "total_net_assets": int(_num(na.group(1))) if na else ""}
+
+
+FLOW_FIELDS = ["date", "net_shareholder_cash_flow", "source", "captured"]
+
+
+def load_flows(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    with open(path, newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def parse_flows(html: str) -> list[dict]:
+    """Daily net shareholder cash flow rows from the fund page's liquidity table, which the page ships
+    whole (every day since inception) in its serialized data. Returns [] if the layout has changed."""
+    text = html.replace('\\"', '"')
+    row = re.compile(r'\["(\d{1,2}/\d{1,2}/\d{4})","[\d.]+%","[\d.]+%","\$?\$[\d.]+","\$?\$[\d.]+","(-?)\$?\$?([\d,]+\.\d\d)"\]')
+    out = {}
+    for m in row.finditer(text):
+        d = datetime.strptime(m.group(1), "%m/%d/%Y").strftime("%Y-%m-%d")
+        out.setdefault(d, {"date": d, "net_shareholder_cash_flow": f"{m.group(2)}{m.group(3).replace(',', '')}"})
+    return sorted(out.values(), key=lambda r: r["date"])
+
+
+def save_flows(path: Path, rows: list[dict]) -> None:
+    rows = sorted({r["date"]: r for r in rows}.values(), key=lambda r: r["date"])
+    with open(path, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=FLOW_FIELDS)
+        w.writeheader()
+        w.writerows(rows)

@@ -9,16 +9,21 @@ Four checks, each one a question a fund's transfer agent or auditor would ask:
    moving shares between chains, not a subscription and a redemption. Counting both double counts flows.
 4. Fund tie: onchain supply on each published date cannot exceed the fund's shares outstanding; the
    difference is held offchain in the transfer agent's book.
+5. Daily flow tie: each business day's net new shares onchain (mints less burns, chain moves left out)
+   against the net shareholder cash flow the fund publishes for that day. The fund trades at $1.00, so a
+   dollar of net cash flow is a share. A day that does not tie is a question for the transfer agent.
 """
 
 from __future__ import annotations
 
 from collections import defaultdict
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 
 MOVE_WINDOW = timedelta(hours=24)
 REL_TOL = 1e-9  # token amounts are exact integers onchain; this only absorbs float rounding
 REVIEW_MIN = 1_000_000  # shares; smaller daily mismatches are noise against a $1B fund
+FLOW_TIE = 1.00  # dollars; published flows are to the cent, token amounts to 6 or more decimals
+FLOW_NEAR = 1_000.00  # dollars; under this a gap is rounding or a fee-sized item, over it a missing flow
 
 
 def _t(s: str) -> datetime:
@@ -53,7 +58,100 @@ def pair_chain_moves(events: list[dict]) -> list[tuple[dict, dict]]:
     return pairs
 
 
-def reconcile(snapshot: dict, book: list[dict]) -> dict:
+def duplicate_rows(flows: list[dict]) -> set[str]:
+    """Weekend rows that repeat the previous published row exactly. The fund page shows month-end
+    Saturdays and Sundays with a copy of Friday's flow; summing them would count Friday twice."""
+    out, prev = set(), None
+    for f in sorted(flows, key=lambda x: x["date"]):
+        wd = date.fromisoformat(f["date"]).weekday()
+        if prev and wd >= 5 and f["net_shareholder_cash_flow"] == prev["net_shareholder_cash_flow"]:
+            out.add(f["date"])
+        prev = f
+    return out
+
+
+def flow_tie(days: list[dict], flows: list[dict], start: str, missing: list[str]) -> tuple[list[dict], list[dict]]:
+    """Check 5. Compare onchain net new shares to published net shareholder cash flow, day by day, from
+    `start` (the first day every chain with event history covers) to the last published day."""
+    dup = duplicate_rows(flows)
+    onchain = {d["date"]: d["net_new"] for d in days}
+    rows, findings = [], []
+    for f in sorted(flows, key=lambda x: x["date"]):
+        d = f["date"]
+        if d < start:
+            continue
+        pub = float(f["net_shareholder_cash_flow"])
+        if d in dup:
+            rows.append({"date": d, "published": pub, "onchain": None, "diff": None, "status": "duplicate row"})
+            continue
+        oc = onchain.get(d, 0.0)
+        diff = oc - pub
+        st = "ties" if abs(diff) <= FLOW_TIE else "near" if abs(diff) <= FLOW_NEAR else "differs"
+        rows.append({"date": d, "published": pub, "onchain": oc, "diff": diff, "status": st})
+    # A difference that the next few published days reverse is timing: a trade the register booked on
+    # one day and the chain settled on another. What is left after that is unexplained.
+    open_ = [r for r in rows if r["status"] == "differs"]
+    for i, r in enumerate(open_):
+        if r["status"] != "differs":
+            continue
+        for q in open_[i + 1 : i + 6]:
+            gap = (date.fromisoformat(q["date"]) - date.fromisoformat(r["date"])).days
+            if q["status"] == "differs" and gap <= 7 and abs(q["diff"] + r["diff"]) <= FLOW_NEAR:
+                r["status"] = q["status"] = "timing"
+                r["pair"], q["pair"] = q["date"], r["date"]
+                break
+    last = rows[-1]["date"] if rows else start
+    # Onchain days with activity after the last published day: the page publishes a day late.
+    for d in sorted(k for k, v in onchain.items() if k > last and abs(v) > FLOW_TIE):
+        rows.append({"date": d, "published": None, "onchain": onchain[d], "diff": None, "status": "not yet published"})
+    checked = [r for r in rows if r["status"] in ("ties", "near", "timing", "differs")]
+    n_tie = sum(r["status"] == "ties" for r in checked)
+    n_near = sum(r["status"] == "near" for r in checked)
+    n_timing = sum(r["status"] == "timing" for r in checked)
+    if checked:
+        findings.append(
+            {
+                "check": "flow_tie",
+                "chain": "all",
+                "severity": "info",
+                "title": (
+                    f"{n_tie} of {len(checked)} published days since {start} tie to the dollar; "
+                    f"{n_near} more within ${FLOW_NEAR:,.0f}; {n_timing} are timing that reverses within a week"
+                ),
+                "detail": "Onchain net new shares (chain moves left out) against the fund's daily net shareholder cash flow."
+                + (f" No event history from {', '.join(missing)}, so flows there show as differences." if missing else ""),
+                "amount": float(n_tie),
+            }
+        )
+    for r in checked:
+        if r["status"] == "differs":
+            findings.append(
+                {
+                    "check": "flow_tie",
+                    "chain": "all",
+                    "severity": "review",
+                    "title": (
+                        f"{r['date']}: fund published {r['published']:+,.2f}, onchain net new {r['onchain']:+,.2f} ({r['diff']:+,.2f})"
+                    ),
+                    "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+                    "amount": r["diff"],
+                }
+            )
+    if dup:
+        findings.append(
+            {
+                "check": "flow_tie",
+                "chain": "all",
+                "severity": "info",
+                "title": f"{len(dup)} weekend rows on the fund page repeat the Friday before them",
+                "detail": "Month-end Saturdays and Sundays carry a copy of Friday's flow. Left out here; summed, they double count.",
+                "amount": sum(float(f["net_shareholder_cash_flow"]) for f in flows if f["date"] in dup),
+            }
+        )
+    return rows, findings
+
+
+def reconcile(snapshot: dict, book: list[dict], flows: list[dict] | None = None) -> dict:
     readings = snapshot["readings"]
     findings: list[dict] = []
     ok = [r for r in readings if r.get("status") == "ok"]
@@ -208,6 +306,15 @@ def reconcile(snapshot: dict, book: list[dict]) -> dict:
                 }
             )
 
+    # 5. Daily flow tie
+    flow_rows = []
+    if flows:
+        hist = [r for r in ok if r.get("history") in ("full", "window")]
+        start = max([str(r.get("history_from") or "")[:10] for r in hist] + [min(f["date"] for f in flows)])
+        missing = [r["chain"] for r in readings if r not in hist and (r.get("status") != "ok" or (r.get("supply") or 0) > 0)]
+        flow_rows, ff = flow_tie(days, flows, start, missing)
+        findings.extend(ff)
+
     breaks = [f for f in findings if f["severity"] == "break"]
     return {
         "fetched_at": snapshot.get("fetched_at"),
@@ -219,5 +326,6 @@ def reconcile(snapshot: dict, book: list[dict]) -> dict:
         "chain_moves": [{"burn": b, "mint": m} for b, m in pairs],
         "days": days,
         "ties": ties,
+        "flow_tie": flow_rows,
         "findings": findings,
     }

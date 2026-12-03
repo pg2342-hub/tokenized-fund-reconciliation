@@ -55,6 +55,10 @@ class Rpc:
                     out = _post(url, {"jsonrpc": "2.0", "id": 1, "method": method, "params": params})
                 except (urllib.error.URLError, TimeoutError, OSError, ValueError) as e:
                     last = f"{url}: {e}"
+                    if method == "eth_getLogs" and "400" in str(e):
+                        too_wide += 1
+                        if too_wide == len(self.urls):
+                            raise RangeTooWide(last) from e
                     if "429" in str(e):
                         time.sleep(2)
                     continue
@@ -104,34 +108,42 @@ def evm_reading(dep: dict, start_ts: int, max_chunk: int = 2_000_000) -> dict:
         return {"chain": dep["chain"], "status": "no_contract", "head_block": head, "rpc_calls": rpc.calls}
     decimals = int(rpc.call("eth_call", [{"to": token, "data": "0x313ce567"}, "latest"]), 16)
     supply_raw = int(rpc.call("eth_call", [{"to": token, "data": "0x18160ddd"}, head and hex(head)]), 16)
-    events, how = [], "rpc"
-    start = None
+    events, how, start, supply_block = [], "rpc", None, head
     explorer_errors = []
     for base in dep.get("explorers", []):
         try:
             events, last = explorer_mint_burn(dep, base, decimals)
-            events = [e for e in events if e["block"] <= head]  # supply is read at head
-            how = "explorer"
-            # The explorer can trail the chain head by a few blocks; read that tail from the node.
-            if last < head:
-                tail, _ = rpc_mint_burn(rpc, dep, decimals, last + 1, head)
-                seen = {(e["tx"], e["log_index"]) for e in events}
-                events += [e for e in tail if (e["tx"], e["log_index"]) not in seen]
-                how = "explorer+rpc tail"
-            how += f" ({base.split('/')[2]})"
-            break
         except Exception as e:  # noqa: BLE001 - try the next explorer, then the node
             explorer_errors.append(f"{base.split('/')[2]}: {str(e)[:120]}")
-            events, how = [], "rpc"
+            continue
+        how = f"explorer ({base.split('/')[2]})"
+        # The explorer can trail the chain head by a few blocks. Rather than read that tail with a log
+        # query (the thing public nodes refuse most), read supply at the explorer's own last block.
+        if last < head:
+            try:
+                supply_raw = int(rpc.call("eth_call", [{"to": token, "data": "0x18160ddd"}, hex(last)]), 16)
+                supply_block = last
+            except SourceError:
+                tail, _ = rpc_mint_burn(rpc, dep, decimals, last + 1, head)
+                events += tail
+                how += " + node tail"
+        events = [e for e in events if e["block"] <= supply_block]
+        break
     if not how.startswith("explorer"):
-        start = dep.get("start_block") or block_at(rpc, start_ts, head)
-        events, _ = rpc_mint_burn(rpc, dep, decimals, start, head)
+        try:
+            start = dep.get("start_block") or block_at(rpc, start_ts, head)
+            events, _ = rpc_mint_burn(rpc, dep, decimals, start, head)
+        except SourceError as e:
+            raise SourceError(f"{e}; explorers: {'; '.join(explorer_errors) or 'none listed'}") from e
+    uniq = {(e["tx"], e["log_index"]): e for e in events}
+    events = sorted(uniq.values(), key=lambda e: (e["block"], e["log_index"]))
     return {
         "chain": dep["chain"],
         "status": "ok",
         "decimals": decimals,
         "supply": supply_raw / 10**decimals,
         "head_block": head,
+        "supply_block": supply_block,
         "start_block": start,
         "events": events,
         "events_from": how,

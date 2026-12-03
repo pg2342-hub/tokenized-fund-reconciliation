@@ -147,3 +147,40 @@ def test_history_window_is_a_review_not_a_break():
     assert roll["status"] == "opening balance" and roll["opening_balance"] == 800_000
     assert any("issued before then" in f["title"] for f in checks(rep, "review"))
     assert rep["ties"][0]["approx_chains"] == []
+
+
+def test_flow_tie_days_timing_and_duplicates():
+    from recon.reconcile import duplicate_rows, flow_tie
+
+    days = [
+        {"date": "2026-05-18", "net_new": 1_000_000.0},
+        {"date": "2026-05-19", "net_new": 219_470.80},
+        {"date": "2026-05-20", "net_new": 500.0},
+        {"date": "2026-05-21", "net_new": -7_000.0},
+    ]
+    flows = [
+        {"date": "2026-05-18", "net_shareholder_cash_flow": "1039215.42"},
+        {"date": "2026-05-19", "net_shareholder_cash_flow": "180255.37"},
+        {"date": "2026-05-20", "net_shareholder_cash_flow": "500.00"},
+        {"date": "2026-05-21", "net_shareholder_cash_flow": "-2000.00"},
+        {"date": "2026-05-29", "net_shareholder_cash_flow": "10.00"},
+        {"date": "2026-05-30", "net_shareholder_cash_flow": "10.00"},
+    ]
+    assert duplicate_rows(flows) == {"2026-05-30"}
+    rows, findings = flow_tie(days, flows, "2026-05-01", [])
+    st = {r["date"]: r["status"] for r in rows}
+    assert st["2026-05-18"] == st["2026-05-19"] == "timing"
+    assert st["2026-05-20"] == "ties"
+    assert st["2026-05-21"] == "differs"
+    assert st["2026-05-30"] == "duplicate row"
+    assert any(f["severity"] == "review" and f["title"].startswith("2026-05-21") for f in findings)
+
+
+def test_flow_tie_starts_at_history_window():
+    snap = base()
+    flows = [
+        {"date": "2026-09-01", "net_shareholder_cash_flow": "1000000"},
+        {"date": "2026-09-05", "net_shareholder_cash_flow": "300000"},
+    ]
+    rep = reconcile(snap, BOOK, flows)
+    assert [r["status"] for r in rep["flow_tie"]][:2] == ["ties", "ties"]

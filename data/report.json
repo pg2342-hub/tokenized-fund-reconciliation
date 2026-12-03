@@ -1,6 +1,6 @@
 {
  "fetched_at": "2026-12-03T06:54:11Z",
- "status": "3 breaks",
+ "status": "2 breaks",
  "chains_listed": 8,
  "chains_read": 6,
  "supply_total": 706220322.7482928,
@@ -5196,14 +5196,2008 @@
  ],
  "ties": [
   {
-   "date": "2026-09-23",
-   "shares_outstanding": 1225672163.0,
-   "onchain": 1232596037.2420435,
-   "offchain": -6923874.242043495,
-   "share_onchain": 1.0056490425833744,
+   "date": "2026-12-01",
+   "shares_outstanding": 679823490.0,
+   "onchain": 678777304.5682927,
+   "offchain": 1046185.431707263,
+   "share_onchain": 0.9984610925525577,
    "approx_chains": [
     "solana"
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "shares_outstanding": 707266508.0,
+   "onchain": 706220322.7482928,
+   "offchain": 1046185.2517071962,
+   "share_onchain": 0.9985208047604777,
+   "approx_chains": [
+    "solana"
+   ]
+  }
+ ],
+ "flow_tie": [
+  {
+   "date": "2025-10-22",
+   "published": 425210.08,
+   "onchain": 425210.0788602,
+   "diff": -0.001139800006058067,
+   "status": "ties"
+  },
+  {
+   "date": "2025-10-23",
+   "published": 164092.03,
+   "onchain": 164092.0320334,
+   "diff": 0.0020334000000730157,
+   "status": "ties"
+  },
+  {
+   "date": "2025-10-24",
+   "published": 15619619.84,
+   "onchain": 15619619.839999998,
+   "diff": -1.862645149230957e-09,
+   "status": "ties"
+  },
+  {
+   "date": "2025-10-27",
+   "published": -8454.67,
+   "onchain": -8454.674260000002,
+   "diff": -0.004260000001522712,
+   "status": "ties"
+  },
+  {
+   "date": "2025-10-28",
+   "published": -20000.75,
+   "onchain": -20000.7488033,
+   "diff": 0.0011966999991273042,
+   "status": "ties"
+  },
+  {
+   "date": "2025-10-29",
+   "published": 1301.99,
+   "onchain": 1301.9858296,
+   "diff": -0.004170400000020891,
+   "status": "ties"
+  },
+  {
+   "date": "2025-10-30",
+   "published": 10000016.21,
+   "onchain": 10000016.207592001,
+   "diff": -0.002407999709248543,
+   "status": "ties"
+  },
+  {
+   "date": "2025-10-31",
+   "published": 10341691.81,
+   "onchain": 10341691.809999999,
+   "diff": -1.862645149230957e-09,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-03",
+   "published": -5390897.37,
+   "onchain": -5390897.40058621,
+   "diff": -0.03058621007949114,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-04",
+   "published": 507.8,
+   "onchain": 507.80000000000007,
+   "diff": 5.684341886080802e-14,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-05",
+   "published": -7791.0,
+   "onchain": -7791.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-06",
+   "published": -601.89,
+   "onchain": -601.8862695000007,
+   "diff": 0.003730499999278436,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-07",
+   "published": -9.2,
+   "onchain": -9.203519499999999,
+   "diff": -0.0035194999999994536,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-10",
+   "published": 5423.56,
+   "onchain": 5423.5599999999995,
+   "diff": -9.094947017729282e-13,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-12",
+   "published": 499593.48,
+   "onchain": 499593.4722511,
+   "diff": -0.007748899981379509,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-13",
+   "published": 65000001.83,
+   "onchain": 65000001.83,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-14",
+   "published": -1205941.9,
+   "onchain": -1205941.9,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-17",
+   "published": -2932.18,
+   "onchain": -2932.178985299999,
+   "diff": 0.0010147000007236784,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-18",
+   "published": -5388.61,
+   "onchain": -5388.605145099999,
+   "diff": 0.004854900000282214,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-19",
+   "published": 144.78,
+   "onchain": 144.7814087,
+   "diff": 0.0014086999999847194,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-20",
+   "published": -250263.6,
+   "onchain": -250263.59852700005,
+   "diff": 0.0014729999529663473,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-21",
+   "published": -4002041.3,
+   "onchain": -4002041.300544001,
+   "diff": -0.0005440013483166695,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-24",
+   "published": -15001411.05,
+   "onchain": -15001411.0499953,
+   "diff": 4.7013163566589355e-06,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-25",
+   "published": -14995186.07,
+   "onchain": -14995186.07,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-26",
+   "published": 3785.0,
+   "onchain": 3785.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-28",
+   "published": 2418.76,
+   "onchain": 2418.76,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-11-30",
+   "published": 2418.76,
+   "onchain": null,
+   "diff": null,
+   "status": "duplicate row"
+  },
+  {
+   "date": "2025-12-01",
+   "published": 51224952.27,
+   "onchain": 51224952.24716253,
+   "diff": -0.022837474942207336,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-02",
+   "published": -6029029.39,
+   "onchain": -6029029.390618599,
+   "diff": -0.0006185993552207947,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-03",
+   "published": 1802.78,
+   "onchain": 1802.78,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-04",
+   "published": 24753136.5,
+   "onchain": 24753136.5,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-05",
+   "published": -67894.0,
+   "onchain": -67894.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-08",
+   "published": -217297.61,
+   "onchain": -217297.6099718,
+   "diff": 2.8199981898069382e-05,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-09",
+   "published": -24994000.0,
+   "onchain": -24994000.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-10",
+   "published": -100000.0,
+   "onchain": -100000.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-11",
+   "published": -4000.27,
+   "onchain": -4000.2700000000004,
+   "diff": -4.547473508864641e-13,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-12",
+   "published": -100000.0,
+   "onchain": -100000.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-15",
+   "published": 1187.73,
+   "onchain": 1186.7115933000002,
+   "diff": -1.0184066999997867,
+   "status": "near"
+  },
+  {
+   "date": "2025-12-16",
+   "published": -197498.65,
+   "onchain": -197498.6544626,
+   "diff": -0.00446260001626797,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-17",
+   "published": 1362.45,
+   "onchain": 1362.45,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-18",
+   "published": -1390.0,
+   "onchain": -1390.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-19",
+   "published": 12704006.18,
+   "onchain": 12704006.1772685,
+   "diff": -0.002731500193476677,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-22",
+   "published": 3622119.31,
+   "onchain": 3622119.3132371,
+   "diff": 0.003237099852412939,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-23",
+   "published": 4010745.58,
+   "onchain": 4010745.58,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-24",
+   "published": 8334667.01,
+   "onchain": 8334667.011805099,
+   "diff": 0.0018050996586680412,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-26",
+   "published": 46708.08,
+   "onchain": 46708.0786913,
+   "diff": -0.0013087000043014996,
+   "status": "ties"
+  },
+  {
+   "date": "2025-12-29",
+   "published": -1046014.09,
+   "onchain": -1045988.0,
+   "diff": 26.089999999967404,
+   "status": "near"
+  },
+  {
+   "date": "2025-12-30",
+   "published": 93410.61,
+   "onchain": 93384.51480895602,
+   "diff": -26.09519104397623,
+   "status": "near"
+  },
+  {
+   "date": "2025-12-31",
+   "published": 750368.46,
+   "onchain": 750368.4635233999,
+   "diff": 0.003523399936966598,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-02",
+   "published": 1139145.24,
+   "onchain": 1139145.214972239,
+   "diff": -0.025027761003002524,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-05",
+   "published": 2173556.69,
+   "onchain": 2173556.691826599,
+   "diff": 0.0018265992403030396,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-06",
+   "published": 1230.0,
+   "onchain": 1230.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-07",
+   "published": 5.0,
+   "onchain": 5.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-08",
+   "published": -9203.08,
+   "onchain": -9203.0825964,
+   "diff": -0.002596399999674759,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-09",
+   "published": -955.28,
+   "onchain": -955.28,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-12",
+   "published": -1467.52,
+   "onchain": -1467.5212219,
+   "diff": -0.0012219000000186497,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-13",
+   "published": 220.0,
+   "onchain": 220.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-14",
+   "published": -1722.28,
+   "onchain": -1722.2753554,
+   "diff": 0.004644599999892307,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-15",
+   "published": 68638.79,
+   "onchain": 68638.7891999,
+   "diff": -0.0008000999951036647,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-16",
+   "published": -67.19,
+   "onchain": -67.1851585,
+   "diff": 0.004841499999997723,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-20",
+   "published": 486492.2,
+   "onchain": 486482.1970041,
+   "diff": -10.002995899994858,
+   "status": "near"
+  },
+  {
+   "date": "2026-01-21",
+   "published": -100095.68,
+   "onchain": -100085.6810667,
+   "diff": 9.998933299997589,
+   "status": "near"
+  },
+  {
+   "date": "2026-01-22",
+   "published": -10065508.56,
+   "onchain": -10065508.555009646,
+   "diff": 0.0049903541803359985,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-23",
+   "published": -3522.42,
+   "onchain": -3522.4155237,
+   "diff": 0.004476300000078481,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-26",
+   "published": 0.0,
+   "onchain": 0.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-27",
+   "published": -4196417.98,
+   "onchain": -4196417.98,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-28",
+   "published": 1392.94,
+   "onchain": 1389.44,
+   "diff": -3.5,
+   "status": "near"
+  },
+  {
+   "date": "2026-01-29",
+   "published": -868.59,
+   "onchain": -868.586098,
+   "diff": 0.003902000000039152,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-30",
+   "published": 490372.07,
+   "onchain": 490372.06724899996,
+   "diff": -0.002751000050920993,
+   "status": "ties"
+  },
+  {
+   "date": "2026-01-31",
+   "published": 490372.07,
+   "onchain": null,
+   "diff": null,
+   "status": "duplicate row"
+  },
+  {
+   "date": "2026-02-02",
+   "published": 1123172.81,
+   "onchain": 1123172.8029768164,
+   "diff": -0.00702318362891674,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-03",
+   "published": 555.93,
+   "onchain": 555.9299885,
+   "diff": -1.1499999914121872e-05,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-04",
+   "published": 1728791.69,
+   "onchain": 1728791.6907432,
+   "diff": 0.0007432000711560249,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-05",
+   "published": -653634.2,
+   "onchain": -653634.2013499001,
+   "diff": -0.0013499001506716013,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-06",
+   "published": 3007016.6,
+   "onchain": 3007016.6046446003,
+   "diff": 0.004644600208848715,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-09",
+   "published": 74.36,
+   "onchain": 74.35586320000039,
+   "diff": -0.004136799999614027,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-10",
+   "published": 377.06,
+   "onchain": 377.0567773,
+   "diff": -0.003222699999980705,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-11",
+   "published": -4197.51,
+   "onchain": -4196.51,
+   "diff": 1.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-12",
+   "published": -2019.24,
+   "onchain": -2020.2389754,
+   "diff": -0.998975400000063,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-13",
+   "published": 2174734.2,
+   "onchain": 2174734.1971177002,
+   "diff": -0.0028822999447584152,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-17",
+   "published": -948.54,
+   "onchain": -959.5419009000002,
+   "diff": -11.001900900000237,
+   "status": "near"
+  },
+  {
+   "date": "2026-02-18",
+   "published": 32.12,
+   "onchain": 42.120000000000005,
+   "diff": 10.000000000000007,
+   "status": "near"
+  },
+  {
+   "date": "2026-02-19",
+   "published": -1402.9,
+   "onchain": -1402.8941174999998,
+   "diff": 0.005882500000325308,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-20",
+   "published": 35426.01,
+   "onchain": 35426.01,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-23",
+   "published": -511650.95,
+   "onchain": -511650.9498369,
+   "diff": 0.00016310001956298947,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-24",
+   "published": -600413.4,
+   "onchain": -600413.4041037,
+   "diff": -0.004103699931874871,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-25",
+   "published": -275873.37,
+   "onchain": -275873.37424429995,
+   "diff": -0.004244299954734743,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-26",
+   "published": -4435.48,
+   "onchain": -4435.4800000000005,
+   "diff": -9.094947017729282e-13,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-27",
+   "published": 107683.47,
+   "onchain": 107683.46965900001,
+   "diff": -0.0003409999917494133,
+   "status": "ties"
+  },
+  {
+   "date": "2026-02-28",
+   "published": 107683.47,
+   "onchain": null,
+   "diff": null,
+   "status": "duplicate row"
+  },
+  {
+   "date": "2026-03-02",
+   "published": 1032949.34,
+   "onchain": 1032949.311279118,
+   "diff": -0.028720882022753358,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-03",
+   "published": 47141070.15,
+   "onchain": 47141070.1488245,
+   "diff": -0.0011755004525184631,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-04",
+   "published": 1978.61,
+   "onchain": 1948.6160975000003,
+   "diff": -29.99390249999965,
+   "status": "near"
+  },
+  {
+   "date": "2026-03-05",
+   "published": -995329.44,
+   "onchain": -995329.4444487001,
+   "diff": -0.0044487001141533256,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-06",
+   "published": 439970.34,
+   "onchain": 439960.341655,
+   "diff": -9.998345000029076,
+   "status": "near"
+  },
+  {
+   "date": "2026-03-09",
+   "published": -2420960.56,
+   "onchain": -2420970.56,
+   "diff": -10.0,
+   "status": "near"
+  },
+  {
+   "date": "2026-03-10",
+   "published": -8878.25,
+   "onchain": -8883.249999999998,
+   "diff": -4.999999999998181,
+   "status": "near"
+  },
+  {
+   "date": "2026-03-11",
+   "published": -18724030.73,
+   "onchain": -18724020.729999997,
+   "diff": 10.00000000372529,
+   "status": "near"
+  },
+  {
+   "date": "2026-03-12",
+   "published": -10046712.69,
+   "onchain": -10046712.692268299,
+   "diff": -0.0022682994604110718,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-13",
+   "published": -74420.23,
+   "onchain": -74420.23236175568,
+   "diff": -0.0023617556871613488,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-16",
+   "published": 8191.73,
+   "onchain": 8141.726277400001,
+   "diff": -50.00372259999858,
+   "status": "near"
+  },
+  {
+   "date": "2026-03-17",
+   "published": -2971039.4,
+   "onchain": -2971039.4,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-18",
+   "published": 43.48,
+   "onchain": 43.482589699999984,
+   "diff": 0.0025896999999872605,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-19",
+   "published": 15001477.36,
+   "onchain": 15001477.36,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-20",
+   "published": 679.35,
+   "onchain": 676.3416686,
+   "diff": -3.0083313999999746,
+   "status": "near"
+  },
+  {
+   "date": "2026-03-23",
+   "published": -5942646.95,
+   "onchain": -5942646.95,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-24",
+   "published": 3440.55,
+   "onchain": 3430.5512517999996,
+   "diff": -9.998748200000591,
+   "status": "near"
+  },
+  {
+   "date": "2026-03-25",
+   "published": 114.48,
+   "onchain": 114.47811669999999,
+   "diff": -0.0018833000000171296,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-26",
+   "published": 1601.1,
+   "onchain": 1601.1,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-27",
+   "published": 500377.61,
+   "onchain": 500377.61,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-30",
+   "published": 80005888.0,
+   "onchain": 80005888.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-03-31",
+   "published": -4760546.0,
+   "onchain": -4760546.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-01",
+   "published": 1027694.7,
+   "onchain": 1027694.8255095514,
+   "diff": 0.125509551493451,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-02",
+   "published": 17564576.8,
+   "onchain": 17564555.953543894,
+   "diff": -20.846456106752157,
+   "status": "near"
+  },
+  {
+   "date": "2026-04-06",
+   "published": 4863890.49,
+   "onchain": 4863890.489049899,
+   "diff": -0.0009501008316874504,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-07",
+   "published": -748.32,
+   "onchain": -753.317608,
+   "diff": -4.9976079999999,
+   "status": "near"
+  },
+  {
+   "date": "2026-04-08",
+   "published": 306.16,
+   "onchain": 306.1579075,
+   "diff": -0.0020925000000033833,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-09",
+   "published": -951.0,
+   "onchain": -951.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-10",
+   "published": -326.6,
+   "onchain": -326.5980156,
+   "diff": 0.0019844000000261985,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-13",
+   "published": 9999172.99,
+   "onchain": 9998207.9879297,
+   "diff": -965.002070300281,
+   "status": "near"
+  },
+  {
+   "date": "2026-04-14",
+   "published": -828836.67,
+   "onchain": -828836.6665693999,
+   "diff": 0.003430600161664188,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-15",
+   "published": 229291.9,
+   "onchain": 229291.9,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-16",
+   "published": 59304.4,
+   "onchain": 59304.403862299994,
+   "diff": 0.003862299992761109,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-17",
+   "published": 2805.73,
+   "onchain": 2805.7292912999997,
+   "diff": -0.0007087000003593857,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-20",
+   "published": 3332.93,
+   "onchain": 3332.9304433000016,
+   "diff": 0.0004433000017343147,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-21",
+   "published": -2798483.42,
+   "onchain": -2798498.42,
+   "diff": -15.0,
+   "status": "near"
+  },
+  {
+   "date": "2026-04-22",
+   "published": -10775.42,
+   "onchain": -10775.4197695,
+   "diff": 0.00023049999981594738,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-23",
+   "published": -55222.77,
+   "onchain": -55222.770000000004,
+   "diff": -7.275957614183426e-12,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-24",
+   "published": -782.48,
+   "onchain": -782.48,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-27",
+   "published": 12342.98,
+   "onchain": 12343.571389799996,
+   "diff": 0.5913897999962501,
+   "status": "ties"
+  },
+  {
+   "date": "2026-04-28",
+   "published": -265.63,
+   "onchain": 1729.3654521,
+   "diff": 1994.9954521,
+   "status": "timing",
+   "pair": "2026-04-29"
+  },
+  {
+   "date": "2026-04-29",
+   "published": 9806505.0,
+   "onchain": 9804510.0,
+   "diff": -1995.0,
+   "status": "timing",
+   "pair": "2026-04-28"
+  },
+  {
+   "date": "2026-04-30",
+   "published": 9348408.02,
+   "onchain": 9348428.019674,
+   "diff": 19.99967399984598,
+   "status": "near"
+  },
+  {
+   "date": "2026-05-01",
+   "published": 101267348.05,
+   "onchain": 101267425.8925504,
+   "diff": 77.84255039691925,
+   "status": "near"
+  },
+  {
+   "date": "2026-05-04",
+   "published": 621.92,
+   "onchain": 621.9224147999998,
+   "diff": 0.0024147999998831438,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-05",
+   "published": -161.08,
+   "onchain": -161.08101109999996,
+   "diff": -0.001011099999942644,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-06",
+   "published": -35405.09,
+   "onchain": -35405.0939892,
+   "diff": -0.00398920000588987,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-07",
+   "published": 9749.86,
+   "onchain": 9749.86,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-08",
+   "published": -2328372.86,
+   "onchain": -2328372.8600000003,
+   "diff": -4.656612873077393e-10,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-11",
+   "published": -4251736.46,
+   "onchain": -4251736.458933299,
+   "diff": 0.001066700555384159,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-12",
+   "published": -26167.96,
+   "onchain": -26167.9593465,
+   "diff": 0.0006534999993164092,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-13",
+   "published": -7808683.8,
+   "onchain": -7808683.7968609,
+   "diff": 0.0031391000375151634,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-14",
+   "published": -10309571.72,
+   "onchain": -10309571.72,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-15",
+   "published": -3980350.24,
+   "onchain": -3980350.2391518466,
+   "diff": 0.000848153606057167,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-18",
+   "published": 1039215.42,
+   "onchain": 1000000.0,
+   "diff": -39215.42000000004,
+   "status": "timing",
+   "pair": "2026-05-19"
+  },
+  {
+   "date": "2026-05-19",
+   "published": 180255.37,
+   "onchain": 219470.7962966,
+   "diff": 39215.426296599995,
+   "status": "timing",
+   "pair": "2026-05-18"
+  },
+  {
+   "date": "2026-05-20",
+   "published": 194530.0,
+   "onchain": 194530.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-21",
+   "published": -29.6,
+   "onchain": -29.59700570000001,
+   "diff": 0.0029942999999903464,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-22",
+   "published": 13864.25,
+   "onchain": 13864.245287099999,
+   "diff": -0.004712900001322851,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-26",
+   "published": -7503397.59,
+   "onchain": -7503397.588558099,
+   "diff": 0.0014419006183743477,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-27",
+   "published": -95641.14,
+   "onchain": -95641.14,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-28",
+   "published": -33015149.43,
+   "onchain": -33015149.4269789,
+   "diff": 0.0030210986733436584,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-29",
+   "published": 15857.33,
+   "onchain": 15857.328272800001,
+   "diff": -0.0017271999986405717,
+   "status": "ties"
+  },
+  {
+   "date": "2026-05-31",
+   "published": 15857.33,
+   "onchain": null,
+   "diff": null,
+   "status": "duplicate row"
+  },
+  {
+   "date": "2026-06-01",
+   "published": -15186658.92,
+   "onchain": -15186661.966247715,
+   "diff": -3.0462477151304483,
+   "status": "near"
+  },
+  {
+   "date": "2026-06-02",
+   "published": -13198.26,
+   "onchain": -13198.265612660001,
+   "diff": -0.005612660001133918,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-03",
+   "published": -13579970.63,
+   "onchain": -13580070.630201198,
+   "diff": -100.00020119734108,
+   "status": "near"
+  },
+  {
+   "date": "2026-06-04",
+   "published": -26.78,
+   "onchain": 73.22,
+   "diff": 100.0,
+   "status": "near"
+  },
+  {
+   "date": "2026-06-05",
+   "published": 502400.4,
+   "onchain": 502400.4025732,
+   "diff": 0.002573199977632612,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-08",
+   "published": -274181.25,
+   "onchain": -274181.24753000005,
+   "diff": 0.002469999948516488,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-09",
+   "published": -5035572.58,
+   "onchain": -5035573.5719853,
+   "diff": -0.9919852996245027,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-10",
+   "published": -63698.21,
+   "onchain": -63698.21,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-11",
+   "published": -79997999.0,
+   "onchain": -79997999.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-12",
+   "published": 10267.0,
+   "onchain": 10267.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-15",
+   "published": -5199061.58,
+   "onchain": -5199061.576099,
+   "diff": 0.0039010001346468925,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-16",
+   "published": 14818.36,
+   "onchain": 14819.36,
+   "diff": 1.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-17",
+   "published": -157754.39,
+   "onchain": -157753.39,
+   "diff": 1.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-18",
+   "published": -2759.56,
+   "onchain": -2759.5624401,
+   "diff": -0.0024401000000580098,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-22",
+   "published": -26211693.04,
+   "onchain": -26211943.0421502,
+   "diff": -250.00215020030737,
+   "status": "near"
+  },
+  {
+   "date": "2026-06-23",
+   "published": -601025.7,
+   "onchain": -601025.6964883999,
+   "diff": 0.00351160007994622,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-24",
+   "published": -10747.31,
+   "onchain": -10747.3143105,
+   "diff": -0.004310500000428874,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-25",
+   "published": -74914.29,
+   "onchain": -74914.2890093,
+   "diff": 0.0009906999912345782,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-26",
+   "published": -14569.07,
+   "onchain": -14569.07,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-29",
+   "published": -24993953.09,
+   "onchain": -24993953.085434202,
+   "diff": 0.004565797746181488,
+   "status": "ties"
+  },
+  {
+   "date": "2026-06-30",
+   "published": -21963579.24,
+   "onchain": -21963581.24,
+   "diff": -2.0,
+   "status": "near"
+  },
+  {
+   "date": "2026-07-01",
+   "published": -2834107.96,
+   "onchain": -2834111.156772606,
+   "diff": -3.196772606112063,
+   "status": "near"
+  },
+  {
+   "date": "2026-07-02",
+   "published": 706.15,
+   "onchain": 706.1501178000001,
+   "diff": 0.00011780000011185621,
+   "status": "ties"
+  },
+  {
+   "date": "2026-07-06",
+   "published": -15468.17,
+   "onchain": -15468.1661774,
+   "diff": 0.003822599999693921,
+   "status": "ties"
+  },
+  {
+   "date": "2026-07-07",
+   "published": 3526.79,
+   "onchain": 3526.785096,
+   "diff": -0.004903999999896769,
+   "status": "ties"
+  },
+  {
+   "date": "2026-07-08",
+   "published": -3803.66,
+   "onchain": -3813.657833200351,
+   "diff": -9.997833200351124,
+   "status": "near"
+  },
+  {
+   "date": "2026-07-09",
+   "published": 50008539.0,
+   "onchain": 50008539.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-07-10",
+   "published": 157.6,
+   "onchain": 159.60000000000002,
+   "diff": 2.0000000000000284,
+   "status": "near"
+  },
+  {
+   "date": "2026-07-13",
+   "published": -10628.71,
+   "onchain": -10628.7077523,
+   "diff": 0.0022476999984064605,
+   "status": "ties"
+  },
+  {
+   "date": "2026-07-14",
+   "published": 516191.83,
+   "onchain": 516191.827554,
+   "diff": -0.002445999998599291,
+   "status": "ties"
+  },
+  {
+   "date": "2026-07-15",
+   "published": 19604.05,
+   "onchain": 19604.0524926,
+   "diff": 0.0024926000005507376,
+   "status": "ties"
+  },
+  {
+   "date": "2026-07-16",
+   "published": 8.33,
+   "onchain": 8.33,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-07-17",
+   "published": 432.0,
+   "onchain": 432.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-07-20",
+   "published": -77810.61,
+   "onchain": -78013.56,
+   "diff": -202.9499999999971,
+   "status": "near"
+  },
+  {
+   "date": "2026-07-21",
+   "published": -106.05,
+   "onchain": -111.04999629999998,
+   "diff": -4.999996299999978,
+   "status": "near"
+  },
+  {
+   "date": "2026-07-22",
+   "published": -229.44,
+   "onchain": -229.4430021,
+   "diff": -0.003002100000003338,
+   "status": "ties"
+  },
+  {
+   "date": "2026-07-23",
+   "published": 1024464.11,
+   "onchain": 999459.11,
+   "diff": -25005.0,
+   "status": "differs"
+  },
+  {
+   "date": "2026-07-24",
+   "published": 976704.75,
+   "onchain": 976724.75,
+   "diff": 20.0,
+   "status": "near"
+  },
+  {
+   "date": "2026-07-27",
+   "published": -7.82,
+   "onchain": -7.821184199999976,
+   "diff": -0.0011841999999759878,
+   "status": "ties"
+  },
+  {
+   "date": "2026-07-28",
+   "published": -1850294.0,
+   "onchain": -1850294.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-07-29",
+   "published": 198615.89,
+   "onchain": -1384.1064575999999,
+   "diff": -199999.9964576,
+   "status": "differs"
+  },
+  {
+   "date": "2026-07-30",
+   "published": 1055.32,
+   "onchain": 917.0,
+   "diff": -138.31999999999994,
+   "status": "near"
+  },
+  {
+   "date": "2026-07-31",
+   "published": 39366.33,
+   "onchain": 39366.33,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-03",
+   "published": -431311.73,
+   "onchain": -431438.6123091248,
+   "diff": -126.88230912480503,
+   "status": "near"
+  },
+  {
+   "date": "2026-08-04",
+   "published": -16320.21,
+   "onchain": -16320.208182800001,
+   "diff": 0.0018171999981859699,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-05",
+   "published": 2044.87,
+   "onchain": 2044.8736838,
+   "diff": 0.003683800000089832,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-06",
+   "published": -193686.09,
+   "onchain": -999759.5878824,
+   "diff": -806073.4978824,
+   "status": "timing",
+   "pair": "2026-08-13"
+  },
+  {
+   "date": "2026-08-07",
+   "published": 1001156.65,
+   "onchain": 1001156.6499999999,
+   "diff": -1.1641532182693481e-10,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-10",
+   "published": -4001.2,
+   "onchain": -4001.1959530999993,
+   "diff": 0.0040469000005032285,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-11",
+   "published": -393.92,
+   "onchain": -393.92,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-12",
+   "published": -220.25,
+   "onchain": -220.24970200000007,
+   "diff": 0.00029799999992974335,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-13",
+   "published": -807139.86,
+   "onchain": -1265.6999999999998,
+   "diff": 805874.16,
+   "status": "timing",
+   "pair": "2026-08-06"
+  },
+  {
+   "date": "2026-08-14",
+   "published": -10321.89,
+   "onchain": -10321.89,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-17",
+   "published": -254.0,
+   "onchain": -254.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-18",
+   "published": 3990291.43,
+   "onchain": 3990291.43,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-19",
+   "published": 995139.52,
+   "onchain": -4860.4800481,
+   "diff": -1000000.0000481,
+   "status": "differs"
+  },
+  {
+   "date": "2026-08-20",
+   "published": 1856.27,
+   "onchain": 1766.2744401999998,
+   "diff": -89.99555980000014,
+   "status": "near"
+  },
+  {
+   "date": "2026-08-21",
+   "published": -283509.3,
+   "onchain": -283509.30000000005,
+   "diff": -5.820766091346741e-11,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-24",
+   "published": -45037.87,
+   "onchain": -45037.8692096,
+   "diff": 0.0007904000012786128,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-25",
+   "published": -851803.7,
+   "onchain": -851803.7000000001,
+   "diff": -1.1641532182693481e-10,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-26",
+   "published": 250241039.18,
+   "onchain": 250241039.17999998,
+   "diff": -2.9802322387695312e-08,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-27",
+   "published": 1189786.5,
+   "onchain": 1189786.5,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-08-28",
+   "published": 41059.0,
+   "onchain": 41057.0,
+   "diff": -2.0,
+   "status": "near"
+  },
+  {
+   "date": "2026-08-31",
+   "published": 136973.65,
+   "onchain": 136973.65361110002,
+   "diff": 0.0036111000226810575,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-01",
+   "published": 200400806.16,
+   "onchain": 200398417.718678,
+   "diff": -2388.4413219988346,
+   "status": "differs"
+  },
+  {
+   "date": "2026-09-02",
+   "published": -109996.0,
+   "onchain": -109996.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-03",
+   "published": -6016.2,
+   "onchain": -5904.0289395,
+   "diff": 112.17106049999984,
+   "status": "near"
+  },
+  {
+   "date": "2026-09-04",
+   "published": 541.0,
+   "onchain": 541.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-08",
+   "published": -30397.65,
+   "onchain": -30407.6504895,
+   "diff": -10.000489499998366,
+   "status": "near"
+  },
+  {
+   "date": "2026-09-09",
+   "published": -225916.97,
+   "onchain": -225905.97,
+   "diff": 11.0,
+   "status": "near"
+  },
+  {
+   "date": "2026-09-10",
+   "published": -26604.69,
+   "onchain": -26699.9322019,
+   "diff": -95.24220190000051,
+   "status": "near"
+  },
+  {
+   "date": "2026-09-11",
+   "published": -15337.35,
+   "onchain": -15337.3513647,
+   "diff": -0.0013646999996126397,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-14",
+   "published": 10018809.51,
+   "onchain": 10018809.51,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-15",
+   "published": -864050.91,
+   "onchain": -864050.91,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-16",
+   "published": 998710.18,
+   "onchain": 998710.1799999999,
+   "diff": -1.1641532182693481e-10,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-17",
+   "published": -229606.0,
+   "onchain": -229606.0,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-18",
+   "published": 738.49,
+   "onchain": 649.03,
+   "diff": -89.46000000000004,
+   "status": "near"
+  },
+  {
+   "date": "2026-09-21",
+   "published": 25120.57,
+   "onchain": 120.57066240000006,
+   "diff": -24999.9993376,
+   "status": "differs"
+  },
+  {
+   "date": "2026-09-22",
+   "published": -680784.9,
+   "onchain": -680784.90204998,
+   "diff": -0.0020499799866229296,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-23",
+   "published": 970770.18,
+   "onchain": 970770.18,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-24",
+   "published": -5042610.94,
+   "onchain": -5042610.935851406,
+   "diff": 0.004148594103753567,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-25",
+   "published": 225197.08,
+   "onchain": 225197.0775821,
+   "diff": -0.0024178999883588403,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-28",
+   "published": 9738.49,
+   "onchain": 9738.4931512,
+   "diff": 0.0031512000005022855,
+   "status": "ties"
+  },
+  {
+   "date": "2026-09-29",
+   "published": -79977.04,
+   "onchain": 22.9607398,
+   "diff": 80000.00073979999,
+   "status": "differs"
+  },
+  {
+   "date": "2026-09-30",
+   "published": 1832762.76,
+   "onchain": 1832762.76,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-10-01",
+   "published": -825612.92,
+   "onchain": -830902.7618529454,
+   "diff": -5289.841852945392,
+   "status": "timing",
+   "pair": "2026-10-02"
+  },
+  {
+   "date": "2026-10-02",
+   "published": 47025.59,
+   "onchain": 52027.5865848,
+   "diff": 5001.9965848000065,
+   "status": "timing",
+   "pair": "2026-10-01"
+  },
+  {
+   "date": "2026-10-05",
+   "published": 9905531.94,
+   "onchain": 9905531.940407598,
+   "diff": 0.00040759891271591187,
+   "status": "ties"
+  },
+  {
+   "date": "2026-10-06",
+   "published": -8121645.37,
+   "onchain": -8121645.371054401,
+   "diff": -0.0010544005781412125,
+   "status": "ties"
+  },
+  {
+   "date": "2026-10-07",
+   "published": 979773.92,
+   "onchain": 979773.9232259998,
+   "diff": 0.0032259997678920627,
+   "status": "ties"
+  },
+  {
+   "date": "2026-10-08",
+   "published": -210098.79,
+   "onchain": -210188.2489963998,
+   "diff": -89.45899639980053,
+   "status": "near"
+  },
+  {
+   "date": "2026-10-09",
+   "published": 131263.14,
+   "onchain": 131263.14433789998,
+   "diff": 0.004337899968959391,
+   "status": "ties"
+  },
+  {
+   "date": "2026-10-13",
+   "published": 3779917.59,
+   "onchain": 3820949.7647023005,
+   "diff": 41032.17470230069,
+   "status": "differs"
+  },
+  {
+   "date": "2026-10-14",
+   "published": 30842767.13,
+   "onchain": 30742770.1317396,
+   "diff": -99996.99826039746,
+   "status": "differs"
+  },
+  {
+   "date": "2026-10-15",
+   "published": -201323131.68,
+   "onchain": -201326727.14,
+   "diff": -3595.4599999785423,
+   "status": "differs"
+  },
+  {
+   "date": "2026-10-16",
+   "published": -525433.48,
+   "onchain": -525433.4759369998,
+   "diff": 0.0040630002040416,
+   "status": "ties"
+  },
+  {
+   "date": "2026-10-19",
+   "published": -199241777.9,
+   "onchain": -199241777.89777163,
+   "diff": 0.002228379249572754,
+   "status": "ties"
+  },
+  {
+   "date": "2026-10-20",
+   "published": -541588.01,
+   "onchain": -561588.0132465998,
+   "diff": -20000.00324659981,
+   "status": "differs"
+  },
+  {
+   "date": "2026-10-21",
+   "published": -97156322.31,
+   "onchain": -97137322.31,
+   "diff": 19000.0,
+   "status": "differs"
+  },
+  {
+   "date": "2026-10-22",
+   "published": -2534804.07,
+   "onchain": -2816971.9999999995,
+   "diff": -282167.9299999997,
+   "status": "differs"
+  },
+  {
+   "date": "2026-10-23",
+   "published": -12575.76,
+   "onchain": -1534.2299999999814,
+   "diff": 11041.530000000019,
+   "status": "differs"
+  },
+  {
+   "date": "2026-10-26",
+   "published": 1198507.84,
+   "onchain": 1327531.8422015999,
+   "diff": 129024.00220159977,
+   "status": "differs"
+  },
+  {
+   "date": "2026-10-27",
+   "published": -1841649.53,
+   "onchain": -1701362.8120385,
+   "diff": 140286.71796149993,
+   "status": "differs"
+  },
+  {
+   "date": "2026-10-28",
+   "published": 661396.35,
+   "onchain": 661396.3499999999,
+   "diff": -1.1641532182693481e-10,
+   "status": "ties"
+  },
+  {
+   "date": "2026-10-29",
+   "published": -101845778.84,
+   "onchain": -101784804.42,
+   "diff": 60974.42000000179,
+   "status": "differs"
+  },
+  {
+   "date": "2026-10-30",
+   "published": 7347427.3,
+   "onchain": 7347427.299789199,
+   "diff": -0.0002108011394739151,
+   "status": "ties"
+  },
+  {
+   "date": "2026-10-31",
+   "published": 7347427.3,
+   "onchain": null,
+   "diff": null,
+   "status": "duplicate row"
+  },
+  {
+   "date": "2026-11-02",
+   "published": 265045.15,
+   "onchain": 264675.8011497678,
+   "diff": -369.34885023219977,
+   "status": "near"
+  },
+  {
+   "date": "2026-11-03",
+   "published": -2166097.96,
+   "onchain": -2166097.9599999995,
+   "diff": 4.656612873077393e-10,
+   "status": "ties"
+  },
+  {
+   "date": "2026-11-04",
+   "published": 1863302.13,
+   "onchain": 1863302.1323109004,
+   "diff": 0.0023109004832804203,
+   "status": "ties"
+  },
+  {
+   "date": "2026-11-05",
+   "published": -366661.36,
+   "onchain": -366661.35832830006,
+   "diff": 0.0016716999234631658,
+   "status": "ties"
+  },
+  {
+   "date": "2026-11-06",
+   "published": -953668.66,
+   "onchain": -253830.02000000014,
+   "diff": 699838.6399999999,
+   "status": "differs"
+  },
+  {
+   "date": "2026-11-09",
+   "published": -154726.66,
+   "onchain": -154726.66,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-11-10",
+   "published": 976321.12,
+   "onchain": 976324.12,
+   "diff": 3.0,
+   "status": "near"
+  },
+  {
+   "date": "2026-11-12",
+   "published": 5712113.97,
+   "onchain": 5772114.968928301,
+   "diff": 60000.998928301036,
+   "status": "differs"
+  },
+  {
+   "date": "2026-11-13",
+   "published": 1572651.11,
+   "onchain": 1572561.6400000004,
+   "diff": -89.46999999973923,
+   "status": "near"
+  },
+  {
+   "date": "2026-11-16",
+   "published": 8599299.59,
+   "onchain": 8599301.588476699,
+   "diff": 1.9984766989946365,
+   "status": "near"
+  },
+  {
+   "date": "2026-11-17",
+   "published": -4816922.2,
+   "onchain": -4816926.203410801,
+   "diff": -4.003410800360143,
+   "status": "near"
+  },
+  {
+   "date": "2026-11-18",
+   "published": -550990.34,
+   "onchain": -550992.3399999997,
+   "diff": -1.9999999997671694,
+   "status": "near"
+  },
+  {
+   "date": "2026-11-19",
+   "published": -7953967.03,
+   "onchain": -8520493.8688088,
+   "diff": -566526.8388088001,
+   "status": "differs"
+  },
+  {
+   "date": "2026-11-20",
+   "published": 3601342.11,
+   "onchain": 3601342.11,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-11-23",
+   "published": 3085689.87,
+   "onchain": 3085689.87,
+   "diff": 0.0,
+   "status": "ties"
+  },
+  {
+   "date": "2026-11-24",
+   "published": -998538.82,
+   "onchain": -941001.7799999999,
+   "diff": 57537.04000000004,
+   "status": "differs"
+  },
+  {
+   "date": "2026-11-25",
+   "published": -1121236.54,
+   "onchain": -1121236.5397843001,
+   "diff": 0.00021569989621639252,
+   "status": "ties"
+  },
+  {
+   "date": "2026-11-27",
+   "published": 2681644.89,
+   "onchain": -60067.00361929985,
+   "diff": -2741711.8936193,
+   "status": "differs"
+  },
+  {
+   "date": "2026-11-30",
+   "published": -1728779.49,
+   "onchain": -1727974.4508543005,
+   "diff": 805.0391456994694,
+   "status": "near"
+  },
+  {
+   "date": "2026-12-01",
+   "published": 3429736.75,
+   "onchain": 3392439.6232392704,
+   "diff": -37297.12676072959,
+   "status": "differs"
+  },
+  {
+   "date": "2026-12-02",
+   "published": null,
+   "onchain": 27443018.18,
+   "diff": null,
+   "status": "not yet published"
   }
  ],
  "findings": [
@@ -5246,12 +7240,196 @@
    "amount": 6652300.086377873
   },
   {
-   "check": "fund_tie",
+   "check": "flow_tie",
    "chain": "all",
-   "severity": "break",
-   "title": "2026-09-23: 6,923,874 more shares onchain than the fund reports outstanding",
-   "detail": "Tokens exist that the official register does not count.",
-   "amount": 6923874.242043495
+   "severity": "info",
+   "title": "196 of 276 published days since 2025-10-22 tie to the dollar; 50 more within $1,000; 8 are timing that reverses within a week",
+   "detail": "Onchain net new shares (chain moves left out) against the fund's daily net shareholder cash flow. No event history from avalanche, base, solana, so flows there show as differences.",
+   "amount": 196.0
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-07-23: fund published +1,024,464.11, onchain net new +999,459.11 (-25,005.00)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": -25005.0
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-07-29: fund published +198,615.89, onchain net new -1,384.11 (-200,000.00)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": -199999.9964576
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-08-19: fund published +995,139.52, onchain net new -4,860.48 (-1,000,000.00)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": -1000000.0000481
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-09-01: fund published +200,400,806.16, onchain net new +200,398,417.72 (-2,388.44)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": -2388.4413219988346
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-09-21: fund published +25,120.57, onchain net new +120.57 (-25,000.00)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": -24999.9993376
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-09-29: fund published -79,977.04, onchain net new +22.96 (+80,000.00)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": 80000.00073979999
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-10-13: fund published +3,779,917.59, onchain net new +3,820,949.76 (+41,032.17)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": 41032.17470230069
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-10-14: fund published +30,842,767.13, onchain net new +30,742,770.13 (-99,997.00)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": -99996.99826039746
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-10-15: fund published -201,323,131.68, onchain net new -201,326,727.14 (-3,595.46)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": -3595.4599999785423
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-10-20: fund published -541,588.01, onchain net new -561,588.01 (-20,000.00)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": -20000.00324659981
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-10-21: fund published -97,156,322.31, onchain net new -97,137,322.31 (+19,000.00)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": 19000.0
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-10-22: fund published -2,534,804.07, onchain net new -2,816,972.00 (-282,167.93)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": -282167.9299999997
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-10-23: fund published -12,575.76, onchain net new -1,534.23 (+11,041.53)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": 11041.530000000019
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-10-26: fund published +1,198,507.84, onchain net new +1,327,531.84 (+129,024.00)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": 129024.00220159977
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-10-27: fund published -1,841,649.53, onchain net new -1,701,362.81 (+140,286.72)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": 140286.71796149993
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-10-29: fund published -101,845,778.84, onchain net new -101,784,804.42 (+60,974.42)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": 60974.42000000179
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-11-06: fund published -953,668.66, onchain net new -253,830.02 (+699,838.64)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": 699838.6399999999
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-11-12: fund published +5,712,113.97, onchain net new +5,772,114.97 (+60,001.00)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": 60000.998928301036
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-11-19: fund published -7,953,967.03, onchain net new -8,520,493.87 (-566,526.84)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": -566526.8388088001
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-11-24: fund published -998,538.82, onchain net new -941,001.78 (+57,537.04)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": 57537.04000000004
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-11-27: fund published +2,681,644.89, onchain net new -60,067.00 (-2,741,711.89)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": -2741711.8936193
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "review",
+   "title": "2026-12-01: fund published +3,429,736.75, onchain net new +3,392,439.62 (-37,297.13)",
+   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
+   "amount": -37297.12676072959
+  },
+  {
+   "check": "flow_tie",
+   "chain": "all",
+   "severity": "info",
+   "title": "12 weekend rows on the fund page repeat the Friday before them",
+   "detail": "Month-end Saturdays and Sundays carry a copy of Friday's flow. Left out here; summed, they double count.",
+   "amount": -33638678.16
   }
  ]
 }
