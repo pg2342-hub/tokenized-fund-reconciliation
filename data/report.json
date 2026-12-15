@@ -1,26 +1,26 @@
 {
- "fetched_at": "2026-12-12T06:01:10Z",
+ "fetched_at": "2026-12-15T10:12:59Z",
  "status": "2 breaks",
  "chains_listed": 8,
  "chains_read": 8,
- "supply_total": 708883872.8065012,
+ "supply_total": 710636398.3665011,
  "rolls": [
   {
    "chain": "ethereum",
-   "supply": 686281860.8212793,
-   "minted": 2169281024.9178247,
-   "burned": 1482999164.0965452,
+   "supply": 686181869.8212793,
+   "minted": 2169281033.9178247,
+   "burned": 1483099164.0965452,
    "history": "full",
    "gap": -2.384185791015625e-07,
    "status": "ties"
   },
   {
    "chain": "arbitrum",
-   "supply": 13602738.94709087,
+   "supply": 13468995.297090871,
    "minted": 96254394.81918055,
-   "burned": 82651655.87208968,
+   "burned": 82785399.52208969,
    "history": "full",
-   "gap": 5.587935447692871e-09,
+   "gap": 1.30385160446167e-08,
    "status": "ties"
   },
   {
@@ -60,7 +60,7 @@
   },
   {
    "chain": "solana",
-   "supply": 6264125.726825717,
+   "supply": 8264125.726825717,
    "minted": 0,
    "burned": 0,
    "history": "none",
@@ -68,13 +68,13 @@
   },
   {
    "chain": "stellar",
-   "supply": 1685670.3600319,
-   "minted": 5783654.4982817,
-   "burned": 4999922.6569632,
+   "supply": 1671930.5700319,
+   "minted": 5779560.2233183,
+   "burned": 5007441.4023888,
    "history": "window",
    "status": "opening balance",
-   "opening_balance": 901938.5187134007,
-   "history_from": "2025-11-01T06:35:24Z"
+   "opening_balance": 899811.7491023997,
+   "history_from": "2025-11-04T21:05:01Z"
   }
  ],
  "chain_moves": [
@@ -120,28 +120,6 @@
     "kind": "mint",
     "amount": 5000000.0,
     "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
-   }
-  },
-  {
-   "burn": {
-    "chain": "ethereum",
-    "time": "2025-11-03T20:54:59Z",
-    "block": 23721316,
-    "tx": "0xe91952769d7b4f0fc45b8f3e0e2ce3e071920bde520aea4f216668d7176daf0a",
-    "log_index": 1143,
-    "kind": "burn",
-    "amount": 20.0,
-    "holder": "0x7dd65a0e2cb3c1442f5a6ae2a106c67c27c4abd8"
-   },
-   "mint": {
-    "chain": "stellar",
-    "time": "2025-11-03T20:56:34Z",
-    "block": null,
-    "tx": "e39293d640b5fab6a57043e15a856b8370ca2aca2a79f14db44244334d2c6994",
-    "kind": "mint",
-    "amount": 20.0,
-    "holder": "GAQER56TCYTVTQUX6KHUT74OGLHFIKCHARLZ2WPFEGIZUXJEMF6NZAPG",
-    "op": "payment"
    }
   },
   {
@@ -2550,19 +2528,19 @@
   },
   {
    "date": "2025-11-03",
-   "mint": 1207906.5519224112,
-   "burn": 6598803.944574399,
-   "move": 20.0,
-   "n": 616,
-   "net_new": -5390897.392651988
+   "mint": 1203322.2569590118,
+   "burn": 6592245.28,
+   "move": 0.0,
+   "n": 24,
+   "net_new": -5388923.0230409885
   },
   {
    "date": "2025-11-04",
    "mint": 660.2,
-   "burn": 152.4,
+   "burn": 0.0,
    "move": 0.0,
-   "n": 4,
-   "net_new": 507.80000000000007
+   "n": 2,
+   "net_new": 660.2
   },
   {
    "date": "2025-11-05",
@@ -4811,15 +4789,23 @@
    "move": 1.0,
    "n": 28,
    "net_new": -7991506.0933793
+  },
+  {
+   "date": "2026-12-14",
+   "mint": 519.02,
+   "burn": 247993.46,
+   "move": 0.0,
+   "n": 17,
+   "net_new": -247474.44
   }
  ],
  "ties": [
   {
    "date": "2026-12-01",
    "shares_outstanding": 679823490.0,
-   "onchain": 682726716.757591,
-   "offchain": -2903226.757591009,
-   "share_onchain": 1.0042705596383423,
+   "onchain": 684726716.757591,
+   "offchain": -4903226.757591009,
+   "share_onchain": 1.0072124997587109,
    "approx_chains": [
     "base",
     "solana"
@@ -4828,9 +4814,9 @@
   {
    "date": "2026-12-02",
    "shares_outstanding": 707266508.0,
-   "onchain": 710169734.9357681,
-   "offchain": -2903226.9357681274,
-   "share_onchain": 1.0041048556702874,
+   "onchain": 712169734.9357681,
+   "offchain": -4903226.935768127,
+   "share_onchain": 1.0069326440320685,
    "approx_chains": [
     "base",
     "solana"
@@ -4839,18 +4825,11 @@
  ],
  "flow_tie": [
   {
-   "date": "2025-11-03",
-   "published": -5390897.37,
-   "onchain": -5390897.392651988,
-   "diff": -0.022651988081634045,
-   "status": "ties"
-  },
-  {
    "date": "2025-11-04",
    "published": 507.8,
-   "onchain": 507.80000000000007,
-   "diff": 5.684341886080802e-14,
-   "status": "ties"
+   "onchain": 660.2,
+   "diff": 152.40000000000003,
+   "status": "near"
   },
   {
    "date": "2025-11-05",
@@ -6814,6 +6793,13 @@
    "onchain": -7991506.0933793,
    "diff": null,
    "status": "not yet published"
+  },
+  {
+   "date": "2026-12-14",
+   "published": null,
+   "onchain": -247474.44,
+   "diff": null,
+   "status": "not yet published"
   }
  ],
  "findings": [
@@ -6822,7 +6808,7 @@
    "chain": "base",
    "severity": "review",
    "title": "base: supply read, but no mint and burn history from this source",
-   "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 69323433 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)",
+   "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 70694977 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)",
    "amount": 153191.94141549728
   },
   {
@@ -6831,47 +6817,47 @@
    "severity": "review",
    "title": "solana: supply read, but no mint and burn history from this source",
    "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view. ",
-   "amount": 6264125.726825717
+   "amount": 8264125.726825717
   },
   {
    "check": "supply_roll",
    "chain": "stellar",
    "severity": "review",
-   "title": "stellar: public history starts 2025-11-01; 901,938.52 shares were issued before then",
+   "title": "stellar: public history starts 2025-11-04; 899,811.75 shares were issued before then",
    "detail": "The public node keeps a rolling window, so the roll ties only from that date. Confirm the opening balance against the transfer agent or a full-history source.",
-   "amount": 901938.5187134007
+   "amount": 899811.7491023997
   },
   {
    "check": "chain_moves",
    "chain": "all",
    "severity": "info",
-   "title": "78 chain moves (6,624,740 shares) reclassified out of subscriptions and redemptions",
+   "title": "77 chain moves (6,624,720 shares) reclassified out of subscriptions and redemptions",
    "detail": "Counted as mints and burns, these would overstate both sides of the fund's onchain flows.",
-   "amount": 6624739.701711573
+   "amount": 6624719.701711573
   },
   {
    "check": "fund_tie",
    "chain": "all",
    "severity": "break",
-   "title": "2026-12-01: 2,903,227 more shares onchain than the fund reports outstanding",
+   "title": "2026-12-01: 4,903,227 more shares onchain than the fund reports outstanding",
    "detail": "Tokens exist that the official register does not count.",
-   "amount": 2903226.757591009
+   "amount": 4903226.757591009
   },
   {
    "check": "fund_tie",
    "chain": "all",
    "severity": "break",
-   "title": "2026-12-02: 2,903,227 more shares onchain than the fund reports outstanding",
+   "title": "2026-12-02: 4,903,227 more shares onchain than the fund reports outstanding",
    "detail": "Tokens exist that the official register does not count.",
-   "amount": 2903226.9357681274
+   "amount": 4903226.935768127
   },
   {
    "check": "flow_tie",
    "chain": "all",
    "severity": "info",
-   "title": "200 of 268 published days since 2025-11-01 tie to the dollar; 51 more within $1,000; 10 are timing that reverses within a week",
+   "title": "198 of 267 published days since 2025-11-04 tie to the dollar; 52 more within $1,000; 10 are timing that reverses within a week",
    "detail": "Onchain net new shares (chain moves left out) against the fund's daily net shareholder cash flow. No event history from base, solana, so flows there show as differences.",
-   "amount": 200.0
+   "amount": 198.0
   },
   {
    "check": "flow_tie",
