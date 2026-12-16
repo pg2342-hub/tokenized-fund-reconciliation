@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T10:12:59Z",
+ "fetched_at": "2026-12-16T06:03:13Z",
  "source": "public",
  "fund": {
   "name": "Tokenized US Treasury money market fund",
@@ -12,9 +12,9 @@
    "chain": "ethereum",
    "status": "ok",
    "decimals": 18,
-   "supply": 686181869.8212793,
-   "head_block": 26635010,
-   "supply_block": 26635008,
+   "supply": 686186904.4859827,
+   "head_block": 26640946,
+   "supply_block": 26640944,
    "start_block": null,
    "events": [
     {
@@ -13866,23 +13866,113 @@
      "kind": "mint",
      "amount": 1.0,
      "holder": "0xc8ba5ab175eefa04feebb227ff85419679b52300"
+    },
+    {
+     "chain": "ethereum",
+     "time": "2026-12-15T20:35:11Z",
+     "block": 26638132,
+     "tx": "0x05d5c6ed456e86895ff67dd917f0c0035d34b3ff93d74f6308b12aa78d55fa27",
+     "log_index": 951,
+     "kind": "burn",
+     "amount": 100.0,
+     "holder": "0x974db1cf0421aa5b4dae8cd7acb7b2b31e69c361"
+    },
+    {
+     "chain": "ethereum",
+     "time": "2026-12-15T20:35:23Z",
+     "block": 26638133,
+     "tx": "0x2b35a14758fb16bbb1f1c3e87e5c0231dc6034690851e32263f0843a160e93d7",
+     "log_index": 1088,
+     "kind": "burn",
+     "amount": 226.1752966,
+     "holder": "0x8d68480ea48003dbb7fef6c0d486d86fab921740"
+    },
+    {
+     "chain": "ethereum",
+     "time": "2026-12-15T21:09:47Z",
+     "block": 26638304,
+     "tx": "0x562b44ff739f2e49e05307031911b164e49b8d0469bf18866f4807923296cf3d",
+     "log_index": 1382,
+     "kind": "mint",
+     "amount": 100.0,
+     "holder": "0x9fb10c70d97191fa24b28fffb669d6ef865d3162"
+    },
+    {
+     "chain": "ethereum",
+     "time": "2026-12-15T21:10:11Z",
+     "block": 26638306,
+     "tx": "0x13cbc31d6d1447e2a481946232e6053e6b9c42b81f894bbe6fd7685d513abda0",
+     "log_index": 954,
+     "kind": "mint",
+     "amount": 100.0,
+     "holder": "0x9fb10c70d97191fa24b28fffb669d6ef865d3162"
+    },
+    {
+     "chain": "ethereum",
+     "time": "2026-12-15T21:10:11Z",
+     "block": 26638306,
+     "tx": "0x65f4eeafe48da88a0683dca41e329ac4c735e7b7a98f320feecc872b35523db8",
+     "log_index": 955,
+     "kind": "mint",
+     "amount": 1.0,
+     "holder": "0xebc9db80b4eb26bc6b35436fcad7aff23601eb45"
+    },
+    {
+     "chain": "ethereum",
+     "time": "2026-12-15T21:10:11Z",
+     "block": 26638306,
+     "tx": "0xf191dba6580ce765aaae593b75812972e626f3921f9be5665a5e68191d86d5c5",
+     "log_index": 956,
+     "kind": "mint",
+     "amount": 9.99,
+     "holder": "0x894bb63432e8c5865a50d6bc495fa70a765cbc84"
+    },
+    {
+     "chain": "ethereum",
+     "time": "2026-12-15T21:10:11Z",
+     "block": 26638306,
+     "tx": "0x67ace837ffd5fcf0c8cecf2b0184ab21ba489372e6dca6ecc91c060357d0bc39",
+     "log_index": 958,
+     "kind": "mint",
+     "amount": 99.9,
+     "holder": "0x894bb63432e8c5865a50d6bc495fa70a765cbc84"
+    },
+    {
+     "chain": "ethereum",
+     "time": "2026-12-15T21:10:11Z",
+     "block": 26638306,
+     "tx": "0x0275deceede7ac039287ff3b9c25924daa613ef4dab5807c9ed184ecd993c002",
+     "log_index": 1279,
+     "kind": "mint",
+     "amount": 49.95,
+     "holder": "0x894bb63432e8c5865a50d6bc495fa70a765cbc84"
+    },
+    {
+     "chain": "ethereum",
+     "time": "2026-12-16T01:22:59Z",
+     "block": 26639566,
+     "tx": "0x52c4da863b3ae8a0e1e8b94a7fe809fa609db7199cc01da7f2ba4eef2b171c87",
+     "log_index": 506,
+     "kind": "mint",
+     "amount": 5000.0,
+     "holder": "0x672a5aff88c1e768dab8df8d38f45393eb250928"
     }
    ],
    "events_from": "explorer (eth.blockscout.com)",
    "history": "full",
    "rpc_calls": 5,
    "explorer_errors": [],
-   "seconds": 12.5,
+   "seconds": 7.3,
    "source": "public",
-   "read_at": "2026-12-15T10:09:30Z"
+   "read_at": "2026-12-16T05:59:47Z"
   },
   {
    "chain": "arbitrum",
    "status": "ok",
    "decimals": 18,
    "supply": 13468995.297090871,
-   "head_block": 533506527,
-   "supply_block": 533506527,
+   "head_block": 533757955,
+   "supply_block": 533757955,
    "start_block": null,
    "events": [
     {
@@ -15952,17 +16042,17 @@
    "explorer_errors": [
     "arbitrum.blockscout.com: HTTP Error 403: Forbidden"
    ],
-   "seconds": 87.3,
+   "seconds": 81.0,
    "source": "public",
-   "read_at": "2026-12-15T10:09:40Z"
+   "read_at": "2026-12-16T05:59:49Z"
   },
   {
    "chain": "avalanche",
    "status": "ok",
    "decimals": 18,
    "supply": 896282.926059756,
-   "head_block": 103165906,
-   "supply_block": 103165906,
+   "head_block": 103246004,
+   "supply_block": 103246004,
    "start_block": null,
    "events": [
     {
@@ -16588,33 +16678,33 @@
    ],
    "events_from": "explorer (api.routescan.io) + node tail",
    "history": "full",
-   "rpc_calls": 31,
+   "rpc_calls": 38,
    "explorer_errors": [],
-   "seconds": 9.4,
+   "seconds": 7.0,
    "source": "public",
-   "read_at": "2026-12-15T10:09:35Z"
+   "read_at": "2026-12-16T05:59:48Z"
   },
   {
    "chain": "base",
    "status": "ok",
    "decimals": 18,
    "supply": 153191.94141549728,
-   "head_block": 70694977,
+   "head_block": 71052071,
    "events": [],
    "history": "none",
-   "note": "history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 70694977 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)",
+   "note": "history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 71052071 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)",
    "rpc_calls": 151,
-   "seconds": 190.5,
+   "seconds": 186.0,
    "source": "public",
-   "read_at": "2026-12-15T10:09:30Z"
+   "read_at": "2026-12-16T05:59:49Z"
   },
   {
    "chain": "optimism",
    "status": "ok",
    "decimals": 18,
    "supply": 1.001452238,
-   "head_block": 160865298,
-   "supply_block": 160865293,
+   "head_block": 160901005,
+   "supply_block": 160901005,
    "start_block": null,
    "events": [
     {
@@ -16680,19 +16770,19 @@
    ],
    "events_from": "explorer (optimism.blockscout.com)",
    "history": "full",
-   "rpc_calls": 5,
+   "rpc_calls": 4,
    "explorer_errors": [],
-   "seconds": 3.9,
+   "seconds": 3.8,
    "source": "public",
-   "read_at": "2026-12-15T10:09:33Z"
+   "read_at": "2026-12-16T05:59:46Z"
   },
   {
    "chain": "plume",
    "status": "ok",
    "decimals": 18,
    "supply": 1.0823458853519992,
-   "head_block": 112453743,
-   "supply_block": 112453743,
+   "head_block": 112631157,
+   "supply_block": 112631157,
    "start_block": null,
    "events": [
     {
@@ -17030,9 +17120,9 @@
    "history": "full",
    "rpc_calls": 4,
    "explorer_errors": [],
-   "seconds": 2.8,
+   "seconds": 2.1,
    "source": "public",
-   "read_at": "2026-12-15T10:09:32Z"
+   "read_at": "2026-12-16T05:59:49Z"
   },
   {
    "chain": "solana",
@@ -17042,37 +17132,17 @@
    "events": [],
    "history": "none",
    "rpc_calls": 1,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "source": "public",
-   "read_at": "2026-12-15T10:09:35Z"
+   "read_at": "2026-12-16T05:59:49Z"
   },
   {
    "chain": "stellar",
    "status": "ok",
    "asset_code": "WTGX",
    "decimals": 7,
-   "supply": 1671930.5700319,
+   "supply": 1594685.1663838,
    "events": [
-    {
-     "chain": "stellar",
-     "time": "2025-11-04T21:05:01Z",
-     "block": null,
-     "tx": "b9476650590fc0c2bacd532f1adfc3be9f83fa050ef9ffde5c3f1bffb845c498",
-     "kind": "mint",
-     "amount": 658.71,
-     "holder": "GATFJLL34KV5IW46IBB3IGJ4XXK6WDYY57ZFMUDEGOBCSV55FMYH3I45",
-     "op": "payment"
-    },
-    {
-     "chain": "stellar",
-     "time": "2025-11-04T21:05:01Z",
-     "block": null,
-     "tx": "b9476650590fc0c2bacd532f1adfc3be9f83fa050ef9ffde5c3f1bffb845c498",
-     "kind": "mint",
-     "amount": 1.49,
-     "holder": "GB5FKLIUBSIH4W5E5EJLN62QKFK5ATTRL5UZLQKPES2HOV7OKNO44WQQ",
-     "op": "payment"
-    },
     {
      "chain": "stellar",
      "time": "2025-11-05T20:35:20Z",
@@ -115192,22 +115262,242 @@
      "amount": 25.02,
      "holder": "GC2AEBKRFUOFFSMJAF4JN7SYGKN5X5RES74LKURI6GE7BSDIIROXZ5R4",
      "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T20:35:28Z",
+     "block": null,
+     "tx": "557d3cee88afeaf0691940d24932be71abbb8044e4a4d03cb0f8f8511c6ea805",
+     "kind": "burn",
+     "amount": 2491.02,
+     "holder": "GB3NZCTU3QG5BCUHGCAV3GZ2NZ3GBEDOCB6UQI5DLCIO4XS7VKAW6KTB",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T20:35:33Z",
+     "block": null,
+     "tx": "f1e9453db3fa21ecaed940fcf488bf93c73ce5d558882b087db1b109a0452783",
+     "kind": "burn",
+     "amount": 150000.0,
+     "holder": "GDWZTRFTZPETGNJ5B3WU3R3S55EBNBQ4S4QYHR2IDKETJ3ZWLKTBNN6P",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T20:35:38Z",
+     "block": null,
+     "tx": "a41e61fcc4a3320395ffe15f7df62dcdd220d64dcdaeec703554a51425f9a1ae",
+     "kind": "burn",
+     "amount": 2650.0,
+     "holder": "GDYJ2J6RVVEILD5IWVX7BELS3FXUQ4KBCB7N5FHKUDEC2YTV2QSSFENK",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T20:35:43Z",
+     "block": null,
+     "tx": "7fda3f7ba9013b161f112f62904d16810bc5f0f6f069ae13bfdfad6772dfd244",
+     "kind": "burn",
+     "amount": 3421.87,
+     "holder": "GBKBJYYLNE46KRFZX44DFNRMJNBTYLW6KQILZW6HC4INBSD2AJWQ6MWJ",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T20:35:48Z",
+     "block": null,
+     "tx": "3fb4520cacfc2ef1d9123fd79d3a20529c69d82f32eb6d05a973e0eacbee0334",
+     "kind": "burn",
+     "amount": 301.1736481,
+     "holder": "GASZJNIGQFASTMQK5MHGUQTKCKB5B4TMVUVAANEM7ZLHKZ32O6DVAI5E",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:09:59Z",
+     "block": null,
+     "tx": "460707a64f13265eb141900847f35de52374318cd39febe6f75c7ccca6615140",
+     "kind": "mint",
+     "amount": 60227.36,
+     "holder": "GBMGZFAHF7IS4XTKMH5TMKDGEZL64GXOKCWX7QVMV3J67QDC4L7E5BFD",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:11:04Z",
+     "block": null,
+     "tx": "b1218ff9c8f5c9d8aee8ff504aafb15bad117d222a15934021dc0fbc5a1f3fcc",
+     "kind": "mint",
+     "amount": 2000.0,
+     "holder": "GAQER56TCYTVTQUX6KHUT74OGLHFIKCHARLZ2WPFEGIZUXJEMF6NZAPG",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:11:04Z",
+     "block": null,
+     "tx": "b1218ff9c8f5c9d8aee8ff504aafb15bad117d222a15934021dc0fbc5a1f3fcc",
+     "kind": "mint",
+     "amount": 3752.38,
+     "holder": "GDGFRV6H6A2LCI5U5WI5B3ZYZTOSF6KDLDYDY6WP3U24VS4PNWSSLB67",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:11:04Z",
+     "block": null,
+     "tx": "b1218ff9c8f5c9d8aee8ff504aafb15bad117d222a15934021dc0fbc5a1f3fcc",
+     "kind": "mint",
+     "amount": 5000.0,
+     "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:11:04Z",
+     "block": null,
+     "tx": "b1218ff9c8f5c9d8aee8ff504aafb15bad117d222a15934021dc0fbc5a1f3fcc",
+     "kind": "mint",
+     "amount": 489.05,
+     "holder": "GDAV3Y6J76ZTDGWEHQGC36DRI3TY7A4RKQZDA6RJRJFSQ4IAGHKKF7DU",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:11:04Z",
+     "block": null,
+     "tx": "b1218ff9c8f5c9d8aee8ff504aafb15bad117d222a15934021dc0fbc5a1f3fcc",
+     "kind": "mint",
+     "amount": 150.0,
+     "holder": "GDWUZPTAPMPHHQRODE32YJZN4FQSA4CKHMPAYUB4OSRFNQI4Q6DZ7I7S",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:11:04Z",
+     "block": null,
+     "tx": "b1218ff9c8f5c9d8aee8ff504aafb15bad117d222a15934021dc0fbc5a1f3fcc",
+     "kind": "mint",
+     "amount": 2000.0,
+     "holder": "GBIOZAUJQD2NVPCYIIDW4PEKJXHNPRE4FFJXLKXRUHUROWYI6UMD726T",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:11:04Z",
+     "block": null,
+     "tx": "b1218ff9c8f5c9d8aee8ff504aafb15bad117d222a15934021dc0fbc5a1f3fcc",
+     "kind": "mint",
+     "amount": 812.77,
+     "holder": "GATFJLL34KV5IW46IBB3IGJ4XXK6WDYY57ZFMUDEGOBCSV55FMYH3I45",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:11:04Z",
+     "block": null,
+     "tx": "b1218ff9c8f5c9d8aee8ff504aafb15bad117d222a15934021dc0fbc5a1f3fcc",
+     "kind": "mint",
+     "amount": 100.0,
+     "holder": "GCK2C4FKUD2G7QYUNPUM3UU2AOUHHLSMZTK5GZO3TSAU2OUHDC3JB76R",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:11:04Z",
+     "block": null,
+     "tx": "b1218ff9c8f5c9d8aee8ff504aafb15bad117d222a15934021dc0fbc5a1f3fcc",
+     "kind": "mint",
+     "amount": 250.0,
+     "holder": "GDYJ2J6RVVEILD5IWVX7BELS3FXUQ4KBCB7N5FHKUDEC2YTV2QSSFENK",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:11:04Z",
+     "block": null,
+     "tx": "b1218ff9c8f5c9d8aee8ff504aafb15bad117d222a15934021dc0fbc5a1f3fcc",
+     "kind": "mint",
+     "amount": 309.84,
+     "holder": "GAGHZAWB53ASUO3SSKTV2WUWXCRBKZBVFGN3BWIVGVJSVTS7OVCZZYWY",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:11:04Z",
+     "block": null,
+     "tx": "b1218ff9c8f5c9d8aee8ff504aafb15bad117d222a15934021dc0fbc5a1f3fcc",
+     "kind": "mint",
+     "amount": 368.17,
+     "holder": "GB3NZCTU3QG5BCUHGCAV3GZ2NZ3GBEDOCB6UQI5DLCIO4XS7VKAW6KTB",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:12:04Z",
+     "block": null,
+     "tx": "99120a560a4f91d3aa9ace6ca5e8dfa11f15eaec2077c70b66f1ffe490874079",
+     "kind": "mint",
+     "amount": 500.0,
+     "holder": "GD2JNOSLPVMMNU7TQ5SFQYLUWPDNHIKOKPQE7UYJNWMRZEXDGKXBJFDS",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:12:04Z",
+     "block": null,
+     "tx": "99120a560a4f91d3aa9ace6ca5e8dfa11f15eaec2077c70b66f1ffe490874079",
+     "kind": "mint",
+     "amount": 10604.09,
+     "holder": "GBKBJYYLNE46KRFZX44DFNRMJNBTYLW6KQILZW6HC4INBSD2AJWQ6MWJ",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:12:04Z",
+     "block": null,
+     "tx": "99120a560a4f91d3aa9ace6ca5e8dfa11f15eaec2077c70b66f1ffe490874079",
+     "kind": "mint",
+     "amount": 5.0,
+     "holder": "GDLLJ3MTEQUJP72VSGZ6UMCJBZREIIIBDUIQWODATJFXBAXXF5KMMD76",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-15T21:12:04Z",
+     "block": null,
+     "tx": "99120a560a4f91d3aa9ace6ca5e8dfa11f15eaec2077c70b66f1ffe490874079",
+     "kind": "mint",
+     "amount": 50.0,
+     "holder": "GB65YMQB4X4C3RPIC4WVX7TCLLDN7O5VTA3HQSB7YFMQEBN3HHZEJUIG",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-16T01:22:45Z",
+     "block": null,
+     "tx": "07261cb66d205be8cc19ee584d3ffda9606d452e07c7e951e9368f380856117f",
+     "kind": "burn",
+     "amount": 5000.0,
+     "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+     "op": "payment"
     }
    ],
    "history": "window",
    "operation_types": {
-    "payment": 9864,
-    "set_trust_line_flags": 384,
+    "payment": 9883,
+    "set_trust_line_flags": 385,
     "create_claimable_balance": 1,
     "clawback": 12
    },
    "rpc_calls": 53,
-   "history_from": "2025-11-04T21:05:01Z",
-   "history_elder_ledger": 59700241,
-   "opening_balance": 899811.7491023999,
-   "seconds": 35.8,
+   "history_from": "2025-11-05T20:35:20Z",
+   "history_elder_ledger": 59714641,
+   "opening_balance": 900471.9491024001,
+   "seconds": 25.5,
    "source": "public",
-   "read_at": "2026-12-15T10:09:32Z"
+   "read_at": "2026-12-16T05:59:47Z"
   }
  ],
  "fund_page": {
