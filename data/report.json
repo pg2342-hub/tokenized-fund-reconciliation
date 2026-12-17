@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T21:16:52Z",
+ "fetched_at": "2026-12-17T18:01:11Z",
  "status": "2 breaks",
  "chains_listed": 8,
  "chains_read": 8,
@@ -69,12 +69,12 @@
   {
    "chain": "stellar",
    "supply": 1560365.4690595,
-   "minted": 5864003.4733183,
-   "burned": 5196318.9533612,
+   "minted": 5858990.1033183,
+   "burned": 5190703.6970917,
    "history": "window",
    "status": "opening balance",
-   "opening_balance": 892680.9491023999,
-   "history_from": "2025-11-06T20:35:18Z"
+   "opening_balance": 892079.0628328994,
+   "history_from": "2025-11-07T14:05:51Z"
   }
  ],
  "chain_moves": [
@@ -2601,14 +2601,6 @@
    "net_new": -5388923.0230409885
   },
   {
-   "date": "2025-11-06",
-   "mint": 5013.37,
-   "burn": 5615.256269500001,
-   "move": 0.0,
-   "n": 6,
-   "net_new": -601.8862695000007
-  },
-  {
    "date": "2025-11-07",
    "mint": 0.0,
    "burn": 9.203519499999999,
@@ -4891,13 +4883,6 @@
  ],
  "flow_tie": [
   {
-   "date": "2025-11-06",
-   "published": -601.89,
-   "onchain": -601.8862695000007,
-   "diff": 0.003730499999278436,
-   "status": "ties"
-  },
-  {
    "date": "2025-11-07",
    "published": -9.2,
    "onchain": -9.203519499999999,
@@ -6874,7 +6859,7 @@
    "chain": "base",
    "severity": "review",
    "title": "base: supply read, but no mint and burn history from this source",
-   "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 71326097 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)",
+   "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 71699421 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)",
    "amount": 153191.94141549728
   },
   {
@@ -6889,9 +6874,9 @@
    "check": "supply_roll",
    "chain": "stellar",
    "severity": "review",
-   "title": "stellar: public history starts 2025-11-06; 892,680.95 shares were issued before then",
+   "title": "stellar: public history starts 2025-11-07; 892,079.06 shares were issued before then",
    "detail": "The public node keeps a rolling window, so the roll ties only from that date. Confirm the opening balance against the transfer agent or a full-history source.",
-   "amount": 892680.9491023999
+   "amount": 892079.0628328994
   },
   {
    "check": "chain_moves",
@@ -6921,9 +6906,9 @@
    "check": "flow_tie",
    "chain": "all",
    "severity": "info",
-   "title": "197 of 265 published days since 2025-11-06 tie to the dollar; 51 more within $1,000; 10 are timing that reverses within a week",
+   "title": "196 of 264 published days since 2025-11-07 tie to the dollar; 51 more within $1,000; 10 are timing that reverses within a week",
    "detail": "Onchain net new shares (chain moves left out) against the fund's daily net shareholder cash flow. No event history from base, solana, so flows there show as differences.",
-   "amount": 197.0
+   "amount": 196.0
   },
   {
    "check": "flow_tie",
