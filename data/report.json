@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-21T21:13:05Z",
- "status": "2 breaks",
+ "fetched_at": "2026-12-22T19:49:48Z",
+ "status": "3 breaks",
  "chains_listed": 8,
- "chains_read": 8,
- "supply_total": 708197447.8056108,
+ "chains_read": 7,
+ "supply_total": 708497621.8041584,
  "rolls": [
   {
    "chain": "ethereum",
-   "supply": 682088848.7359827,
+   "supply": 682389023.7359827,
    "minted": 0,
    "burned": 0,
    "history": "none",
@@ -40,15 +40,6 @@
    "status": "no history"
   },
   {
-   "chain": "optimism",
-   "supply": 1.001452238,
-   "minted": 76.001452238,
-   "burned": 75.0,
-   "history": "full",
-   "gap": 1.1102230246251565e-15,
-   "status": "ties"
-  },
-  {
    "chain": "plume",
    "supply": 1.0823458853519992,
    "minted": 10085263.11311684,
@@ -68,12 +59,12 @@
   {
    "chain": "stellar",
    "supply": 1453508.0944381,
-   "minted": 5853707.3633183,
-   "burned": 5298169.6881936,
+   "minted": 5851602.4433183,
+   "burned": 5295662.2504447,
    "history": "window",
    "status": "opening balance",
-   "opening_balance": 897970.4193133998,
-   "history_from": "2025-11-12T17:09:19Z"
+   "opening_balance": 897567.9015645001,
+   "history_from": "2025-11-13T17:29:55Z"
   }
  ],
  "chain_moves": [
@@ -268,28 +259,20 @@
    "net_new": 25.0
   },
   {
-   "date": "2025-03-26",
-   "mint": 75.0,
-   "burn": 0.0,
-   "move": 0.0,
-   "n": 2,
-   "net_new": 75.0
-  },
-  {
    "date": "2025-03-28",
    "mint": 0.0,
-   "burn": 100.0,
+   "burn": 50.0,
    "move": 0.0,
-   "n": 2,
-   "net_new": -100.0
+   "n": 1,
+   "net_new": -50.0
   },
   {
    "date": "2025-04-02",
    "mint": 0.0,
-   "burn": 50.0,
+   "burn": 25.0,
    "move": 0.0,
-   "n": 2,
-   "net_new": -50.0
+   "n": 1,
+   "net_new": -25.0
   },
   {
    "date": "2025-06-02",
@@ -421,11 +404,11 @@
   },
   {
    "date": "2025-11-12",
-   "mint": 2127.92,
-   "burn": 2507.4377489,
+   "mint": 23.0,
+   "burn": 0.0,
    "move": 0.0,
-   "n": 7,
-   "net_new": -379.5177488999998
+   "n": 1,
+   "net_new": 23.0
   },
   {
    "date": "2025-11-13",
@@ -2461,11 +2444,11 @@
   },
   {
    "date": "2026-11-17",
-   "mint": 990633.07,
+   "mint": 990632.07,
    "burn": 1011793.2734107999,
    "move": 0.0,
-   "n": 12,
-   "net_new": -21160.203410799964
+   "n": 11,
+   "net_new": -21161.203410799964
   },
   {
    "date": "2026-11-18",
@@ -2533,11 +2516,11 @@
   },
   {
    "date": "2026-12-01",
-   "mint": 2933157.304997289,
+   "mint": 2933157.3035450513,
    "burn": 264762.3211995628,
    "move": 0.0,
-   "n": 624,
-   "net_new": 2668394.983797726
+   "n": 623,
+   "net_new": 2668394.9823454884
   },
   {
    "date": "2026-12-02",
@@ -2656,9 +2639,9 @@
   {
    "date": "2026-12-01",
    "shares_outstanding": 679823490.0,
-   "onchain": 711548124.3222944,
-   "offchain": -31724634.322294354,
-   "share_onchain": 1.04666598725839,
+   "onchain": 711848298.3208421,
+   "offchain": -32024808.320842147,
+   "share_onchain": 1.0471075342230998,
    "approx_chains": [
     "ethereum",
     "base",
@@ -2668,9 +2651,9 @@
   {
    "date": "2026-12-02",
    "shares_outstanding": 707266508.0,
-   "onchain": 710991141.5004715,
-   "offchain": -3724633.5004714727,
-   "share_onchain": 1.0052662376322667,
+   "onchain": 711291315.4990193,
+   "offchain": -4024807.499019265,
+   "share_onchain": 1.005690651902068,
    "approx_chains": [
     "ethereum",
     "base",
@@ -2679,13 +2662,6 @@
   }
  ],
  "flow_tie": [
-  {
-   "date": "2025-11-12",
-   "published": 499593.48,
-   "onchain": -379.5177488999998,
-   "diff": -499972.9977489,
-   "status": "differs"
-  },
   {
    "date": "2025-11-13",
    "published": 65000001.83,
@@ -4485,8 +4461,8 @@
   {
    "date": "2026-11-17",
    "published": -4816922.2,
-   "onchain": -21160.203410799964,
-   "diff": 4795761.996589201,
+   "onchain": -21161.203410799964,
+   "diff": 4795760.996589201,
    "status": "differs"
   },
   {
@@ -4548,8 +4524,8 @@
   {
    "date": "2026-12-01",
    "published": 3429736.75,
-   "onchain": 2668394.983797726,
-   "diff": -761341.7662022738,
+   "onchain": 2668394.9823454884,
+   "diff": -761341.7676545116,
    "status": "differs"
   },
   {
@@ -4653,19 +4629,26 @@
  ],
  "findings": [
   {
+   "check": "coverage",
+   "chain": "optimism",
+   "severity": "break",
+   "title": "optimism: no reading (error)",
+   "detail": "no reading file (job failed or timed out)"
+  },
+  {
    "check": "supply_roll",
    "chain": "ethereum",
    "severity": "review",
    "title": "ethereum: supply read, but no mint and burn history from this source",
-   "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>; explorers: eth.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 1499733 blocks behind the node); tail failed (eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>)",
-   "amount": 682088848.7359827
+   "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://ethereum-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: eth.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 1506408 blocks behind the node); tail failed (eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>)",
+   "amount": 682389023.7359827
   },
   {
    "check": "supply_roll",
    "chain": "base",
    "severity": "review",
    "title": "base: supply read, but no mint and burn history from this source",
-   "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 73484969 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)",
+   "detail": "Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 73886388 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)",
    "amount": 154334.94141549728
   },
   {
@@ -4680,9 +4663,9 @@
    "check": "supply_roll",
    "chain": "stellar",
    "severity": "review",
-   "title": "stellar: public history starts 2025-11-12; 897,970.42 shares were issued before then",
+   "title": "stellar: public history starts 2025-11-13; 897,567.90 shares were issued before then",
    "detail": "The public node keeps a rolling window, so the roll ties only from that date. Confirm the opening balance against the transfer agent or a full-history source.",
-   "amount": 897970.4193133998
+   "amount": 897567.9015645001
   },
   {
    "check": "chain_moves",
@@ -4696,33 +4679,25 @@
    "check": "fund_tie",
    "chain": "all",
    "severity": "break",
-   "title": "2026-12-01: 31,724,634 more shares onchain than the fund reports outstanding",
+   "title": "2026-12-01: 32,024,808 more shares onchain than the fund reports outstanding",
    "detail": "Tokens exist that the official register does not count.",
-   "amount": 31724634.322294354
+   "amount": 32024808.320842147
   },
   {
    "check": "fund_tie",
    "chain": "all",
    "severity": "break",
-   "title": "2026-12-02: 3,724,634 more shares onchain than the fund reports outstanding",
+   "title": "2026-12-02: 4,024,807 more shares onchain than the fund reports outstanding",
    "detail": "Tokens exist that the official register does not count.",
-   "amount": 3724633.5004714727
+   "amount": 4024807.499019265
   },
   {
    "check": "flow_tie",
    "chain": "all",
    "severity": "info",
-   "title": "63 of 262 published days since 2025-11-12 tie to the dollar; 50 more within $1,000; 4 are timing that reverses within a week",
-   "detail": "Onchain net new shares (chain moves left out) against the fund's daily net shareholder cash flow. No event history from ethereum, base, solana, so flows there show as differences.",
+   "title": "63 of 261 published days since 2025-11-13 tie to the dollar; 50 more within $1,000; 4 are timing that reverses within a week",
+   "detail": "Onchain net new shares (chain moves left out) against the fund's daily net shareholder cash flow. No event history from ethereum, base, optimism, solana, so flows there show as differences.",
    "amount": 63.0
-  },
-  {
-   "check": "flow_tie",
-   "chain": "all",
-   "severity": "review",
-   "title": "2025-11-12: fund published +499,593.48, onchain net new -379.52 (-499,973.00)",
-   "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
-   "amount": -499972.9977489
   },
   {
    "check": "flow_tie",
@@ -5800,9 +5775,9 @@
    "check": "flow_tie",
    "chain": "all",
    "severity": "review",
-   "title": "2026-11-17: fund published -4,816,922.20, onchain net new -21,160.20 (+4,795,762.00)",
+   "title": "2026-11-17: fund published -4,816,922.20, onchain net new -21,161.20 (+4,795,761.00)",
    "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
-   "amount": 4795761.996589201
+   "amount": 4795760.996589201
   },
   {
    "check": "flow_tie",
@@ -5874,7 +5849,7 @@
    "severity": "review",
    "title": "2026-12-01: fund published +3,429,736.75, onchain net new +2,668,394.98 (-761,341.77)",
    "detail": "Ask the transfer agent which holders moved that day, and on which chain.",
-   "amount": -761341.7662022738
+   "amount": -761341.7676545116
   },
   {
    "check": "flow_tie",
