@@ -1,39 +1,37 @@
 # Onchain reconciliation
 
-Data pulled 2026-12-22T19:49:48Z. Status: **3 breaks**. Chains read: 7 of 8.
-Onchain supply, all chains: 708,497,621.80 shares.
+Data pulled 2026-12-23T19:29:41Z. Status: **2 breaks**. Chains read: 7 of 8.
+Onchain supply, all chains: 703,998,841.80 shares.
 
 ## Supply roll by chain
 
 | Chain | Supply | Minted | Burned | Gap | Status |
 |---|---:|---:|---:|---:|---|
-| ethereum | 682,389,023.74 | 0.00 | 0.00 | n/a | no history |
+| ethereum | 676,389,034.74 | 0.00 | 0.00 | n/a | no history |
 | arbitrum | 13,468,995.30 | 96,254,394.82 | 82,785,399.52 | 0.00 | ties |
 | avalanche | 767,632.93 | 2,433,648.53 | 1,666,015.61 | 0.00 | ties |
 | base | 154,334.94 | 0.00 | 0.00 | n/a | no history |
 | plume | 1.08 | 10,085,263.11 | 10,085,262.03 | 0.00 | ties |
-| solana | 10,264,125.73 | 0.00 | 0.00 | n/a | no history |
-| stellar | 1,453,508.09 | 5,851,602.44 | 5,295,662.25 | n/a | opening balance |
+| solana | 11,765,134.73 | 0.00 | 0.00 | n/a | no history |
+| stellar | 1,453,708.09 | 5,851,800.44 | 5,295,662.08 | n/a | opening balance |
 
 ## Fund tie
 
 | Date | Shares outstanding | Onchain | Offchain | Onchain share |
 |---|---:|---:|---:|---:|
-| 2026-12-01 | 679,823,490 | 711,848,298 | -32,024,808 | 104.7% |
-| 2026-12-02 | 707,266,508 | 711,291,315 | -4,024,807 | 100.6% |
+| 2026-12-01 | 679,823,490 | 707,349,318 | -27,525,828 | 104.0% |
+| 2026-12-02 | 707,266,508 | 706,792,335 | 474,173 | 99.9% |
 
 ## Findings
 
 - **break** optimism: no reading (error). no reading file (job failed or timed out)
-- **review** ethereum: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://ethereum-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: eth.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 1506408 blocks behind the node); tail failed (eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>)
-- **review** base: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 73886388 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)
+- **review** ethereum: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://ethereum-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: eth.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 1513446 blocks behind the node); tail failed (eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>)
+- **review** base: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 74312358 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)
 - **review** solana: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view. 
-- **review** stellar: public history starts 2025-11-13; 897,567.90 shares were issued before then. The public node keeps a rolling window, so the roll ties only from that date. Confirm the opening balance against the transfer agent or a full-history source.
+- **review** stellar: public history starts 2025-11-14; 897,569.73 shares were issued before then. The public node keeps a rolling window, so the roll ties only from that date. Confirm the opening balance against the transfer agent or a full-history source.
 - **info** 6 chain moves (1,014 shares) reclassified out of subscriptions and redemptions. Counted as mints and burns, these would overstate both sides of the fund's onchain flows.
-- **break** 2026-12-01: 32,024,808 more shares onchain than the fund reports outstanding. Tokens exist that the official register does not count.
-- **break** 2026-12-02: 4,024,807 more shares onchain than the fund reports outstanding. Tokens exist that the official register does not count.
-- **info** 63 of 261 published days since 2025-11-13 tie to the dollar; 50 more within $1,000; 4 are timing that reverses within a week. Onchain net new shares (chain moves left out) against the fund's daily net shareholder cash flow. No event history from ethereum, base, optimism, solana, so flows there show as differences.
-- **review** 2025-11-13: fund published +65,000,001.83, onchain net new +1.83 (-65,000,000.00). Ask the transfer agent which holders moved that day, and on which chain.
+- **break** 2026-12-01: 27,525,828 more shares onchain than the fund reports outstanding. Tokens exist that the official register does not count.
+- **info** 63 of 260 published days since 2025-11-14 tie to the dollar; 50 more within $1,000; 4 are timing that reverses within a week. Onchain net new shares (chain moves left out) against the fund's daily net shareholder cash flow. No event history from ethereum, base, optimism, solana, so flows there show as differences.
 - **review** 2025-11-14: fund published -1,205,941.90, onchain net new +302.10 (+1,206,244.00). Ask the transfer agent which holders moved that day, and on which chain.
 - **review** 2025-11-20: fund published -250,263.60, onchain net new -414.60 (+249,849.00). Ask the transfer agent which holders moved that day, and on which chain.
 - **review** 2025-11-21: fund published -4,002,041.30, onchain net new -2,041.30 (+4,000,000.00). Ask the transfer agent which holders moved that day, and on which chain.
