@@ -33,6 +33,8 @@ deployments:
     token: "0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d"
     rpc: [https://mainnet.optimism.io, https://optimism.drpc.org, https://optimism-rpc.publicnode.com]
     explorers: [https://optimism.blockscout.com/api, https://api.routescan.io/v2/network/mainnet/evm/10/etherscan/api]
+    log_range: 10000        # most blocks mainnet.optimism.io serves in one log query
+    checkpoint: data/checkpoints/optimism.json   # history through a settled block; only newer blocks are read
   - chain: plume
     kind: evm
     token: "0xCF7a8813bD3bdAF70A9f46d310Ce1EE8D80a4F5a"

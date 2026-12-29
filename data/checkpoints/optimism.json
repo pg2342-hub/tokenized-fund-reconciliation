@@ -1,0 +1,67 @@
+{
+  "chain": "optimism",
+  "token": "0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d",
+  "through_block": 161100000,
+  "events": [
+    {
+      "chain": "optimism",
+      "time": "2025-03-26T21:36:25Z",
+      "block": 133713104,
+      "tx": "0xb3029f8431efc2cb1cc906703a56bf594a3c6e6701d95eff8bc6d4a07b8c2ada",
+      "log_index": 3,
+      "kind": "mint",
+      "amount": 25.0,
+      "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
+    },
+    {
+      "chain": "optimism",
+      "time": "2025-03-26T21:36:35Z",
+      "block": 133713109,
+      "tx": "0x9d7cf4e7fb10f6c6baf6e800c365afe51632865688639998f293bff6a2b0bfdc",
+      "log_index": 0,
+      "kind": "mint",
+      "amount": 50.0,
+      "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
+    },
+    {
+      "chain": "optimism",
+      "time": "2025-03-28T17:05:15Z",
+      "block": 133791369,
+      "tx": "0xbb4d0e97b1a51c938f5b2e754c8de3217f38dae12e3a6ddfa308fa5c81ed14e3",
+      "log_index": 8,
+      "kind": "burn",
+      "amount": 50.0,
+      "holder": "0x8355c60442620ef4a71164d7bc41f0a3f49f7346"
+    },
+    {
+      "chain": "optimism",
+      "time": "2025-04-02T17:05:27Z",
+      "block": 134007375,
+      "tx": "0xb8aa387e52742a4592fc92deef6899da59bac208d9e088ec348a4338c252a248",
+      "log_index": 0,
+      "kind": "burn",
+      "amount": 25.0,
+      "holder": "0x373924ac179e6a246717efa00210b112bf04691c"
+    },
+    {
+      "chain": "optimism",
+      "time": "2026-11-17T22:24:15Z",
+      "block": 159677739,
+      "tx": "0x428c16780bb2bcf1defab369000780e83a38e1007d962c04e7dc755e162aed09",
+      "log_index": 0,
+      "kind": "mint",
+      "amount": 1.0,
+      "holder": "0x34ada44769bd057a5121cbd111e9d3e4e55ca10e"
+    },
+    {
+      "chain": "optimism",
+      "time": "2026-12-01T14:52:23Z",
+      "block": 160268983,
+      "tx": "0x41b41b1b46f7cd44a81e4ff67e7f8b73d4d4c6faba0015a699ea49814a8f2768",
+      "log_index": 8,
+      "kind": "mint",
+      "amount": 0.001452238,
+      "holder": "0x34ada44769bd057a5121cbd111e9d3e4e55ca10e"
+    }
+  ]
+}

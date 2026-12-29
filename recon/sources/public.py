@@ -12,7 +12,9 @@ import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
+from pathlib import Path
 
+ROOT = Path(__file__).resolve().parents[2]
 TRANSFER = "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
 ZERO_TOPIC = "0x" + "0" * 64
 UA = {
@@ -140,8 +142,10 @@ def evm_reading(dep: dict, start_ts: int, max_chunk: int = 2_000_000) -> dict:
         break
     if not how.startswith("explorer"):
         try:
-            start = dep.get("start_block") or block_at(rpc, start_ts, head)
+            saved, start = checkpoint(dep)
+            start = start or dep.get("start_block") or block_at(rpc, start_ts, head)
             events, _ = rpc_mint_burn(rpc, dep, decimals, start, head)
+            events = saved + events
         except SourceError as e:
             # Supply still counts in the fund tie; only this chain's daily flows are lost.
             return {
@@ -173,9 +177,22 @@ def evm_reading(dep: dict, start_ts: int, max_chunk: int = 2_000_000) -> dict:
     }
 
 
+def checkpoint(dep: dict) -> tuple[list[dict], int | None]:
+    """Mints and burns already read up to a settled block, and the next block to read. Past blocks do not
+    change, so a chain whose nodes only serve short log ranges need not be re-read from the start each day.
+    The reconciler still compares supply with the full history, so a wrong or short file shows as a break."""
+    if not dep.get("checkpoint"):
+        return [], None
+    saved = json.loads((ROOT / dep["checkpoint"]).read_text())
+    if saved["token"].lower() != dep["token"].lower():
+        raise ValueError(f"{dep['checkpoint']} is for a different token")
+    return [e for e in saved["events"] if e["block"] <= saved["through_block"]], saved["through_block"] + 1
+
+
 def rpc_mint_burn(rpc: Rpc, dep: dict, decimals: int, start: int, head: int, max_chunk: int = 2_000_000):
     """Mints and burns from eth_getLogs, narrowing the block range whenever a node refuses it."""
     token, events, block_ts = dep["token"], [], {}
+    max_chunk = dep.get("log_range", max_chunk)  # ask for what the node serves; each refusal costs seconds
     lo, chunk = start, min(max_chunk, 50_000)
     while lo <= head:
         hi = min(head, lo + chunk - 1)
@@ -246,9 +263,9 @@ def explorer_mint_burn(dep: dict, base: str, decimals: int):
                 f"&topic0={TRANSFER}&{side}={ZERO_TOPIC}&topic0_{side[-1]}_opr=and"
             )
             out = _get(q, timeout=60)
-            rows = out.get("result") or []
-            if not isinstance(rows, list):
-                raise SourceError(f"explorer: {str(rows)[:120]}")
+            rows = out.get("result")
+            if not isinstance(rows, list):  # null means refused ("chain not supported"), not "no transfers"
+                raise SourceError(f"explorer: {str(rows or out.get('message'))[:120]}")
             for lg in rows:
                 bn = _hexint(lg["blockNumber"])
                 events.append(_event(dep, lg, bn, _hexint(lg["timeStamp"]), decimals))
