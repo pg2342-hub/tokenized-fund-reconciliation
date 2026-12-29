@@ -1,38 +1,38 @@
 # Onchain reconciliation
 
-Data pulled 2026-12-29T20:30:55Z. Status: **3 breaks**. Chains read: 7 of 8.
-Onchain supply, all chains: 708,146,207.92 shares.
+Data pulled 2026-12-29T21:33:56Z. Status: **2 breaks**. Chains read: 8 of 8.
+Onchain supply, all chains: 704,875,150.97 shares.
 
 ## Supply roll by chain
 
 | Chain | Supply | Minted | Burned | Gap | Status |
 |---|---:|---:|---:|---:|---|
-| ethereum | 675,887,235.37 | 0.00 | 0.00 | n/a | no history |
+| ethereum | 672,637,236.37 | 0.00 | 0.00 | n/a | no history |
 | arbitrum | 13,469,095.30 | 96,254,494.82 | 82,785,399.52 | 0.00 | ties |
-| avalanche | 767,632.93 | 2,433,648.53 | 1,666,015.61 | 0.00 | ties |
-| base | 154,334.94 | 0.00 | 0.00 | n/a | no history |
+| avalanche | 747,194.71 | 2,433,648.53 | 1,686,453.83 | -0.00 | ties |
+| base | 155,494.94 | 0.00 | 0.00 | n/a | no history |
+| optimism | 1.00 | 76.00 | 75.00 | 0.00 | ties |
 | plume | 1.08 | 10,085,263.11 | 10,085,262.03 | 0.00 | ties |
 | solana | 16,464,180.23 | 0.00 | 0.00 | n/a | no history |
-| stellar | 1,403,728.08 | 5,837,911.51 | 5,323,464.66 | n/a | opening balance |
+| stellar | 1,401,947.34 | 5,837,911.51 | 5,325,245.40 | n/a | opening balance |
 
 ## Fund tie
 
 | Date | Shares outstanding | Onchain | Offchain | Onchain share |
 |---|---:|---:|---:|---:|
-| 2026-12-01 | 679,823,490 | 711,546,564 | -31,723,074 | 104.7% |
-| 2026-12-02 | 707,266,508 | 710,989,582 | -3,723,074 | 100.5% |
+| 2026-12-01 | 679,823,490 | 708,297,726 | -28,474,236 | 104.2% |
+| 2026-12-02 | 707,266,508 | 707,740,744 | -474,236 | 100.1% |
 
 ## Findings
 
-- **break** optimism: no reading (error). no reading file (job failed or timed out)
-- **review** ethereum: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://ethereum-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: eth.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 1556631 blocks behind the node); tail failed (eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>)
-- **review** base: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 76922781 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)
+- **review** ethereum: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>; explorers: eth.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 1557042 blocks behind the node); tail failed (eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>)
+- **review** base: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view. history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: explorer: chain not supported
 - **review** solana: supply read, but no mint and burn history from this source. Supply counts in the fund tie; this chain's flows are not in the daily view. 
 - **review** stellar: public history starts 2025-11-21; 889,281.23 shares were issued before then. The public node keeps a rolling window, so the roll ties only from that date. Confirm the opening balance against the transfer agent or a full-history source.
 - **info** 8 chain moves (1,114 shares) reclassified out of subscriptions and redemptions. Counted as mints and burns, these would overstate both sides of the fund's onchain flows.
-- **break** 2026-12-01: 31,723,074 more shares onchain than the fund reports outstanding. Tokens exist that the official register does not count.
-- **break** 2026-12-02: 3,723,074 more shares onchain than the fund reports outstanding. Tokens exist that the official register does not count.
-- **info** 60 of 255 published days since 2025-11-21 tie to the dollar; 50 more within $1,000; 4 are timing that reverses within a week. Onchain net new shares (chain moves left out) against the fund's daily net shareholder cash flow. No event history from ethereum, base, optimism, solana, so flows there show as differences.
+- **break** 2026-12-01: 28,474,236 more shares onchain than the fund reports outstanding. Tokens exist that the official register does not count.
+- **break** 2026-12-02: 474,236 more shares onchain than the fund reports outstanding. Tokens exist that the official register does not count.
+- **info** 60 of 255 published days since 2025-11-21 tie to the dollar; 50 more within $1,000; 4 are timing that reverses within a week. Onchain net new shares (chain moves left out) against the fund's daily net shareholder cash flow. No event history from ethereum, base, solana, so flows there show as differences.
 - **review** 2025-11-21: fund published -4,002,041.30, onchain net new -2,041.30 (+4,000,000.00). Ask the transfer agent which holders moved that day, and on which chain.
 - **review** 2025-11-24: fund published -15,001,411.05, onchain net new -1,411.05 (+15,000,000.00). Ask the transfer agent which holders moved that day, and on which chain.
 - **review** 2025-11-25: fund published -14,995,186.07, onchain net new +4,813.93 (+15,000,000.00). Ask the transfer agent which holders moved that day, and on which chain.
@@ -164,7 +164,7 @@ Onchain supply, all chains: 708,146,207.92 shares.
 - **review** 2026-11-12: fund published +5,712,113.97, onchain net new +512,038.27 (-5,200,075.70). Ask the transfer agent which holders moved that day, and on which chain.
 - **review** 2026-11-13: fund published +1,572,651.11, onchain net new -1,427,439.36 (-3,000,090.47). Ask the transfer agent which holders moved that day, and on which chain.
 - **review** 2026-11-16: fund published +8,599,299.59, onchain net new +936,102.62 (-7,663,196.97). Ask the transfer agent which holders moved that day, and on which chain.
-- **review** 2026-11-17: fund published -4,816,922.20, onchain net new -21,161.20 (+4,795,761.00). Ask the transfer agent which holders moved that day, and on which chain.
+- **review** 2026-11-17: fund published -4,816,922.20, onchain net new -21,160.20 (+4,795,762.00). Ask the transfer agent which holders moved that day, and on which chain.
 - **review** 2026-11-18: fund published -550,990.34, onchain net new -430,993.34 (+119,997.00). Ask the transfer agent which holders moved that day, and on which chain.
 - **review** 2026-11-19: fund published -7,953,967.03, onchain net new -218,471.91 (+7,735,495.12). Ask the transfer agent which holders moved that day, and on which chain.
 - **review** 2026-11-20: fund published +3,601,342.11, onchain net new -398,658.89 (-4,000,001.00). Ask the transfer agent which holders moved that day, and on which chain.

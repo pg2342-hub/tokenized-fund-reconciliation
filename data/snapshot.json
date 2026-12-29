@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T20:30:55Z",
+ "fetched_at": "2026-12-29T21:33:56Z",
  "source": "public",
  "fund": {
   "name": "Tokenized US Treasury money market fund",
@@ -12,24 +12,24 @@
    "chain": "ethereum",
    "status": "ok",
    "decimals": 18,
-   "supply": 675887235.3659827,
-   "head_block": 26738253,
+   "supply": 672637236.3659827,
+   "head_block": 26738664,
    "events": [],
    "history": "none",
-   "note": "history not read: eth_getLogs failed: https://ethereum-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: eth.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 1556631 blocks behind the node); tail failed (eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>)",
-   "rpc_calls": 150,
-   "seconds": 144.8,
+   "note": "history not read: eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>; explorers: eth.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 1557042 blocks behind the node); tail failed (eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>)",
+   "rpc_calls": 153,
+   "seconds": 147.0,
    "source": "public",
-   "read_at": "2026-12-29T20:08:34Z"
+   "read_at": "2026-12-29T21:31:08Z"
   },
   {
    "chain": "arbitrum",
    "status": "ok",
    "decimals": 18,
    "supply": 13469095.297090871,
-   "head_block": 537844349,
-   "supply_block": 537844349,
-   "start_block": null,
+   "head_block": 537860946,
+   "supply_block": 537860946,
+   "start_block": 136268405,
    "events": [
     {
      "chain": "arbitrum",
@@ -2112,23 +2112,24 @@
      "holder": "0xb7683a226cd684dd3de51333e3922b3916809c1f"
     }
    ],
-   "events_from": "explorer (api.routescan.io) + node tail",
+   "events_from": "rpc",
    "history": "full",
-   "rpc_calls": 761,
+   "rpc_calls": 674,
    "explorer_errors": [
-    "arbitrum.blockscout.com: HTTP Error 403: Forbidden"
+    "arbitrum.blockscout.com: HTTP Error 403: Forbidden",
+    "api.routescan.io: explorer: chain not supported"
    ],
-   "seconds": 90.5,
+   "seconds": 133.7,
    "source": "public",
-   "read_at": "2026-12-29T20:08:46Z"
+   "read_at": "2026-12-29T21:31:24Z"
   },
   {
    "chain": "avalanche",
    "status": "ok",
    "decimals": 18,
-   "supply": 767632.926059756,
-   "head_block": 104399521,
-   "supply_block": 104399521,
+   "supply": 747194.7060597559,
+   "head_block": 104403532,
+   "supply_block": 104403532,
    "start_block": null,
    "events": [
     {
@@ -2760,42 +2761,128 @@
      "kind": "burn",
      "amount": 128650.0,
      "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-29T20:35:15Z",
+     "block": 104400760,
+     "tx": "0xcb757e556a9e55b363cc2cef970c0a34074192a49e83e8257e14319e18a8a9e3",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 20438.22,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
     }
    ],
    "events_from": "explorer (api.routescan.io) + node tail",
    "history": "full",
-   "rpc_calls": 66,
+   "rpc_calls": 67,
    "explorer_errors": [],
-   "seconds": 8.2,
+   "seconds": 3.2,
    "source": "public",
-   "read_at": "2026-12-29T20:08:34Z"
+   "read_at": "2026-12-29T21:31:05Z"
   },
   {
    "chain": "base",
    "status": "ok",
    "decimals": 18,
-   "supply": 154334.94141549728,
-   "head_block": 76922781,
+   "supply": 155494.94141549728,
+   "head_block": 76947453,
    "events": [],
    "history": "none",
-   "note": "history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 76922781 blocks behind the node); tail failed (eth_getLogs failed: https://mainnet.base.org: HTTP Error 429: Too Many Requests)",
-   "rpc_calls": 151,
-   "seconds": 197.3,
+   "note": "history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: explorer: chain not supported",
+   "rpc_calls": 91,
+   "seconds": 98.8,
    "source": "public",
-   "read_at": "2026-12-29T20:08:51Z"
+   "read_at": "2026-12-29T21:31:06Z"
   },
   {
    "chain": "optimism",
-   "status": "error",
-   "error": "no reading file (job failed or timed out)"
+   "status": "ok",
+   "decimals": 18,
+   "supply": 1.001452238,
+   "head_block": 161490545,
+   "supply_block": 161490545,
+   "start_block": 161100001,
+   "events": [
+    {
+     "chain": "optimism",
+     "time": "2025-03-26T21:36:25Z",
+     "block": 133713104,
+     "tx": "0xb3029f8431efc2cb1cc906703a56bf594a3c6e6701d95eff8bc6d4a07b8c2ada",
+     "log_index": 3,
+     "kind": "mint",
+     "amount": 25.0,
+     "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
+    },
+    {
+     "chain": "optimism",
+     "time": "2025-03-26T21:36:35Z",
+     "block": 133713109,
+     "tx": "0x9d7cf4e7fb10f6c6baf6e800c365afe51632865688639998f293bff6a2b0bfdc",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 50.0,
+     "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
+    },
+    {
+     "chain": "optimism",
+     "time": "2025-03-28T17:05:15Z",
+     "block": 133791369,
+     "tx": "0xbb4d0e97b1a51c938f5b2e754c8de3217f38dae12e3a6ddfa308fa5c81ed14e3",
+     "log_index": 8,
+     "kind": "burn",
+     "amount": 50.0,
+     "holder": "0x8355c60442620ef4a71164d7bc41f0a3f49f7346"
+    },
+    {
+     "chain": "optimism",
+     "time": "2025-04-02T17:05:27Z",
+     "block": 134007375,
+     "tx": "0xb8aa387e52742a4592fc92deef6899da59bac208d9e088ec348a4338c252a248",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 25.0,
+     "holder": "0x373924ac179e6a246717efa00210b112bf04691c"
+    },
+    {
+     "chain": "optimism",
+     "time": "2026-11-17T22:24:15Z",
+     "block": 159677739,
+     "tx": "0x428c16780bb2bcf1defab369000780e83a38e1007d962c04e7dc755e162aed09",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 1.0,
+     "holder": "0x34ada44769bd057a5121cbd111e9d3e4e55ca10e"
+    },
+    {
+     "chain": "optimism",
+     "time": "2026-12-01T14:52:23Z",
+     "block": 160268983,
+     "tx": "0x41b41b1b46f7cd44a81e4ff67e7f8b73d4d4c6faba0015a699ea49814a8f2768",
+     "log_index": 8,
+     "kind": "mint",
+     "amount": 0.001452238,
+     "holder": "0x34ada44769bd057a5121cbd111e9d3e4e55ca10e"
+    }
+   ],
+   "events_from": "rpc",
+   "history": "full",
+   "rpc_calls": 84,
+   "explorer_errors": [
+    "optimism.blockscout.com: HTTP Error 403: Forbidden",
+    "api.routescan.io: explorer: chain not supported"
+   ],
+   "seconds": 41.3,
+   "source": "public",
+   "read_at": "2026-12-29T21:31:08Z"
   },
   {
    "chain": "plume",
    "status": "ok",
    "decimals": 18,
    "supply": 1.0823458853519992,
-   "head_block": 115603474,
-   "supply_block": 115603474,
+   "head_block": 115615990,
+   "supply_block": 115615990,
    "start_block": 1,
    "events": [
     {
@@ -3135,9 +3222,9 @@
    "explorer_errors": [
     "explorer.plume.org: HTTP Error 403: Forbidden"
    ],
-   "seconds": 14.8,
+   "seconds": 18.6,
    "source": "public",
-   "read_at": "2026-12-29T20:08:39Z"
+   "read_at": "2026-12-29T21:31:05Z"
   },
   {
    "chain": "solana",
@@ -3147,16 +3234,16 @@
    "events": [],
    "history": "none",
    "rpc_calls": 1,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "source": "public",
-   "read_at": "2026-12-29T20:08:38Z"
+   "read_at": "2026-12-29T21:31:08Z"
   },
   {
    "chain": "stellar",
    "status": "ok",
    "asset_code": "WTGX",
    "decimals": 7,
-   "supply": 1403728.0847117,
+   "supply": 1401947.3447117,
    "events": [
     {
      "chain": "stellar",
@@ -101337,22 +101424,42 @@
      "amount": 55.0,
      "holder": "GBZHLN5KDCRRD5QJ4TEBAYWI3MQISFDT3CYZUDJOVZYUSAN5PQ4GOL5D",
      "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-29T20:35:14Z",
+     "block": null,
+     "tx": "7e68c1741469d270e18fdecb138187560b00f7c84eb7168b533506b6011c7bf5",
+     "kind": "burn",
+     "amount": 280.74,
+     "holder": "GCQ7NIDQT6AK34XRYH7A3N2CVUYLQC2CIGZREO3ZE2X4YVBR3VDODKS4",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-29T20:35:24Z",
+     "block": null,
+     "tx": "6e808e5f6be162b7312d02b47db87bedc244c4471206825b8d6ac7b239cb5c72",
+     "kind": "burn",
+     "amount": 1500.0,
+     "holder": "GD67BSGUX4BUNFXOQQKC2XYMK24MQVHBZHMHMAGIQ6PKU423LTM7GHMC",
+     "op": "payment"
     }
    ],
    "history": "window",
    "operation_types": {
-    "payment": 9858,
+    "payment": 9860,
     "set_trust_line_flags": 381,
     "create_claimable_balance": 1,
     "clawback": 13
    },
    "rpc_calls": 53,
    "history_from": "2025-11-21T20:35:21Z",
-   "history_elder_ledger": 59949361,
+   "history_elder_ledger": 59950081,
    "opening_balance": 889281.2303158,
-   "seconds": 36.7,
+   "seconds": 16.4,
    "source": "public",
-   "read_at": "2026-12-29T20:08:53Z"
+   "read_at": "2026-12-29T21:31:03Z"
   }
  ],
  "fund_page": {
