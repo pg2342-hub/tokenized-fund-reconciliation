@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T20:01:07Z",
+ "fetched_at": "2027-01-01T20:04:05Z",
  "source": "public",
  "fund": {
   "name": "Tokenized US Treasury money market fund",
@@ -12,23 +12,23 @@
    "chain": "ethereum",
    "status": "ok",
    "decimals": 18,
-   "supply": 670332643.3860241,
-   "head_block": 26752494,
+   "supply": 670646561.6860241,
+   "head_block": 26759652,
    "events": [],
    "history": "none",
-   "note": "history not read: eth_getLogs failed: https://ethereum-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: eth.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 1570872 blocks behind the node); tail failed (eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>)",
+   "note": "history not read: eth_getLogs failed: https://ethereum-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: eth.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: supply at its last block failed (explorer is 1578030 blocks behind the node); tail failed (eth_getLogs failed: https://eth.llamarpc.com: HTTP Error 525: <none>)",
    "rpc_calls": 150,
-   "seconds": 143.1,
+   "seconds": 146.3,
    "source": "public",
-   "read_at": "2026-12-31T19:58:20Z"
+   "read_at": "2027-01-01T20:01:25Z"
   },
   {
    "chain": "arbitrum",
    "status": "ok",
    "decimals": 18,
-   "supply": 13472891.761109728,
-   "head_block": 538451947,
-   "supply_block": 538451947,
+   "supply": 13472791.97110973,
+   "head_block": 538741763,
+   "supply_block": 538741763,
    "start_block": 136268405,
    "events": [
     {
@@ -2200,54 +2200,738 @@
      "kind": "mint",
      "amount": 1652.1996613615922,
      "holder": "0x54fe3425f09854e15081fa5b3276afcb4c46fca2"
+    },
+    {
+     "chain": "arbitrum",
+     "time": "2026-12-31T20:35:14Z",
+     "block": 538459367,
+     "tx": "0x90a201120dc0a5bb82de0b002dab70e961bd376e32e9c716f08c071c939cf00c",
+     "log_index": 4,
+     "kind": "burn",
+     "amount": 99.79,
+     "holder": "0x4814879a54962ae7f91a06e0156b29df46853343"
     }
    ],
    "events_from": "rpc",
    "history": "full",
-   "rpc_calls": 663,
+   "rpc_calls": 664,
    "explorer_errors": [
     "arbitrum.blockscout.com: HTTP Error 403: Forbidden",
     "api.routescan.io: explorer: chain not supported"
    ],
-   "seconds": 29.4,
+   "seconds": 45.3,
    "source": "public",
-   "read_at": "2026-12-31T19:58:32Z"
+   "read_at": "2027-01-01T20:01:24Z"
   },
   {
    "chain": "avalanche",
    "status": "ok",
    "decimals": 18,
    "supply": 747194.7063346105,
-   "head_block": 104556344,
-   "events": [],
-   "history": "none",
-   "note": "history not read: eth_getLogs failed: https://avalanche.drpc.org: HTTP Error 400: Bad Request; explorers: api.routescan.io: supply at its last block failed (explorer is 74796 blocks behind the node); tail failed (eth_getLogs failed: https://avalanche-c-chain-rpc.publicnode.com: HTTP Error 403)",
-   "rpc_calls": 127,
-   "seconds": 127.5,
+   "head_block": 104627842,
+   "supply_block": 104627842,
+   "start_block": null,
+   "events": [
+    {
+     "chain": "avalanche",
+     "time": "2025-03-20T23:02:44Z",
+     "block": 59011366,
+     "tx": "0x79910b4ce31a234e087db8b946f38d93df38b997eab4838e03d6b6332f856843",
+     "log_index": 28,
+     "kind": "mint",
+     "amount": 50.0,
+     "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2025-03-21T01:53:16Z",
+     "block": 59016777,
+     "tx": "0xabf411b1ab991f86ccc03a17a73cce1d9e91b497c7284a6e779dfe23f2bd07cf",
+     "log_index": 2,
+     "kind": "mint",
+     "amount": 25.0,
+     "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2025-03-28T17:05:15Z",
+     "block": 59385589,
+     "tx": "0x691d537b0ce6ba7ebbd4bc40cdd455e59e19adbd9d6907ade61ac0bb1853f501",
+     "log_index": 3,
+     "kind": "burn",
+     "amount": 50.0,
+     "holder": "0x8355c60442620ef4a71164d7bc41f0a3f49f7346"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2025-04-02T17:05:18Z",
+     "block": 59615761,
+     "tx": "0x9627264218b21186ca285e7161a39985f684594756b076f1648bba703eb004b4",
+     "log_index": 6,
+     "kind": "burn",
+     "amount": 25.0,
+     "holder": "0x373924ac179e6a246717efa00210b112bf04691c"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2025-08-07T22:23:09Z",
+     "block": 66725218,
+     "tx": "0xb9c5d67575e32d4326c4dfc21c5c3174d7201e30a2fd3d0fd1de6ad065147b9b",
+     "log_index": 5,
+     "kind": "mint",
+     "amount": 1.0,
+     "holder": "0x4bc698a59281e8af3efe6ca3ace2b05326afa764"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2025-08-08T17:05:21Z",
+     "block": 66764376,
+     "tx": "0x87d4b37fc9dd6cbeb848c51b1c3b17345ab0503cc29aa082d7b20708f2bfe382",
+     "log_index": 11,
+     "kind": "burn",
+     "amount": 1.0,
+     "holder": "0x5120683098d1cbcc7621798a0c1ccd445c99c19b"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-04-13T20:04:03Z",
+     "block": 82862378,
+     "tx": "0x9914c1c286b6c69c8af9f6c8791b7ad0455e98d3799b6f2512621e594f0b2607",
+     "log_index": 13,
+     "kind": "mint",
+     "amount": 1000.0,
+     "holder": "0x0d7df970c43ffeef11cd33ec9872ed96320982e1"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-04-30T19:35:12Z",
+     "block": 84283886,
+     "tx": "0xeb4aa77c81b4e4c6405364adb9d073809537068bf601b7e0b0851a92ecaecb25",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 20.0,
+     "holder": "0x63a8bb98d70d0ac73460d22b6756528a087ecbf8"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-05-01T17:09:00Z",
+     "block": 84356023,
+     "tx": "0x70b72d64dbe247d0efd027a83dcb55f79190eb23ecd29179f783f35df6535379",
+     "log_index": 11,
+     "kind": "mint",
+     "amount": 1.69247836,
+     "holder": "0x0d7df970c43ffeef11cd33ec9872ed96320982e1"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-05-01T19:35:09Z",
+     "block": 84364209,
+     "tx": "0xf5445b02a6a6d0989a7c4ad4080446425faf2772a5e9bcac64a683f181a1fcaf",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 80.0,
+     "holder": "0xa6f9d9cc6c46348841427eb75600ea927dcd7326"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-06-01T13:43:42Z",
+     "block": 86914162,
+     "tx": "0xf06dee0e9c8d0126d7b27a9f84823604ebed453fc73d0c2d88946a3cbad32ba9",
+     "log_index": 40,
+     "kind": "mint",
+     "amount": 2.604554052514992,
+     "holder": "0x0d7df970c43ffeef11cd33ec9872ed96320982e1"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-07-01T14:25:53Z",
+     "block": 89215906,
+     "tx": "0x07709786afbd511ddec93d0dddb7b4916fcda9e1c180b902b9e9eaeda6b215ff",
+     "log_index": 5,
+     "kind": "mint",
+     "amount": 2.543148214174489,
+     "holder": "0x0d7df970c43ffeef11cd33ec9872ed96320982e1"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-07-08T20:09:02Z",
+     "block": 89820596,
+     "tx": "0x7987c48d47646eae6c1d962d885766b9fae31151d400c64267398f2d567c039b",
+     "log_index": 3,
+     "kind": "mint",
+     "amount": 10.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-07-24T19:35:10Z",
+     "block": 91139379,
+     "tx": "0x4a313a10b73696eb25343efb6b59c1be61ab12d20d2ed34d87dae011380260ad",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 10.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-07-29T20:06:52Z",
+     "block": 91543182,
+     "tx": "0xf85007d970e5c8142642ecd79ded8a474a0a77b121f93c5b296bc7f61bbab4d1",
+     "log_index": 27,
+     "kind": "mint",
+     "amount": 100000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-07-29T20:06:56Z",
+     "block": 91543186,
+     "tx": "0xe0fdc015dd7d6dd66910cc2c246b2e6eacb41ea1391c7adc37ac63d325011d66",
+     "log_index": 60,
+     "kind": "mint",
+     "amount": 100000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-08-03T15:08:42Z",
+     "block": 91930936,
+     "tx": "0xc184db3309710d1908787aa941dbdc1a38469dec15b3a7e65206ef32612eb96a",
+     "log_index": 7,
+     "kind": "mint",
+     "amount": 2.8376262554454765,
+     "holder": "0x0d7df970c43ffeef11cd33ec9872ed96320982e1"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-08-03T15:11:00Z",
+     "block": 91931061,
+     "tx": "0x6c1d134612594613dbef84c7cc5f8fdf3eb1711f4f85f59e8c3fbcd58966a44a",
+     "log_index": 9,
+     "kind": "mint",
+     "amount": 96.20708138,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-08-06T20:08:00Z",
+     "block": 92190218,
+     "tx": "0x73ac7ea61b30a79b05a5671513ab2381a35e1fa7b3691850347575804125c2ff",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 400000.0,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-08-06T20:08:03Z",
+     "block": 92190221,
+     "tx": "0x5de79a5a17438d6bf7aa77829178e63e86d0542aee94e7b148b0eefb6debcc2e",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 405964.0,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-08-13T19:35:11Z",
+     "block": 92737677,
+     "tx": "0xd444670a972fc72e21d24b9dc9ed36b58a77ca59b2859399591be4b39684446d",
+     "log_index": 12,
+     "kind": "burn",
+     "amount": 805964.0,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-08-19T20:07:03Z",
+     "block": 93208038,
+     "tx": "0xb32903e0d5d1645411692889cbdd07ec15563cf48078e5de97e09039419a4798",
+     "log_index": 43,
+     "kind": "mint",
+     "amount": 1000000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-09-01T13:35:40Z",
+     "block": 94204835,
+     "tx": "0x267d29dc13931ee8b3898a7d5460519225b8ffe46992ff78a910082cb0f28157",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 2.4955309534312504,
+     "holder": "0x0d7df970c43ffeef11cd33ec9872ed96320982e1"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-09-01T14:36:32Z",
+     "block": 94208324,
+     "tx": "0x744eecfa01119e4faf7733ccba89a309560557aa56b1bd718dcd834d78387e47",
+     "log_index": 28,
+     "kind": "mint",
+     "amount": 1785.5375261370418,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-09-01T14:37:05Z",
+     "block": 94208357,
+     "tx": "0x47349ab3b0c2f2f8ebda965273366264f1e76a926dde0ba07eb0e745892f3335",
+     "log_index": 20,
+     "kind": "mint",
+     "amount": 529.170977516,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-09-03T19:35:09Z",
+     "block": 94389799,
+     "tx": "0x8b7bda39c119cff791a844015c30578f403a2caabe2b31a22c74e19da5f7106e",
+     "log_index": 14,
+     "kind": "burn",
+     "amount": 112.1733378355662,
+     "holder": "0x63a8bb98d70d0ac73460d22b6756528a087ecbf8"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-09-09T19:35:10Z",
+     "block": 94879296,
+     "tx": "0x27454f9fbee8b6fda765b29aadcf4b6fbe09ae929cec6e3a699fbe54c987a4d5",
+     "log_index": 3,
+     "kind": "burn",
+     "amount": 1.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-09-29T19:35:10Z",
+     "block": 96409567,
+     "tx": "0x2bf753a3f8017eb214f0d323de248d0dd902c93772a736954efd8f072e3e5e92",
+     "log_index": 2,
+     "kind": "burn",
+     "amount": 80000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-01T13:39:55Z",
+     "block": 96533112,
+     "tx": "0x98653956cf54273a68ec661bbdb65913f627487ba90365e10894d98533a9b7bc",
+     "log_index": 3,
+     "kind": "mint",
+     "amount": 2.397689107526593,
+     "holder": "0x0d7df970c43ffeef11cd33ec9872ed96320982e1"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-13T19:35:15Z",
+     "block": 97470663,
+     "tx": "0x8534b5c49cf5eba5777b3c52bbed4d9f22620a5770b33d67a8572c7b793e70bd",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 529.170977516,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-13T19:35:23Z",
+     "block": 97470667,
+     "tx": "0x3f60901b25adcbf342790b6e1c609a4fd371ce92b560b2b308ad14814a78e57c",
+     "log_index": 3,
+     "kind": "burn",
+     "amount": 41000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-13T20:09:48Z",
+     "block": 97472687,
+     "tx": "0x2f6c852d6a42f02dd8fe509e1d1e117e50e8737d6968e970485aa6ba50b9eb66",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 494.0,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-15T19:35:13Z",
+     "block": 97644511,
+     "tx": "0x21ccb2107510aa0c8a82cdd48b176eeb243a8d4db6faa0a569c6ce88ea83ad1f",
+     "log_index": 29,
+     "kind": "burn",
+     "amount": 494.0,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-15T20:10:17Z",
+     "block": 97646604,
+     "tx": "0xebd50711009ce9740c456bbd961553b09d99af89d885b40e76662bcea7bab3a7",
+     "log_index": 1,
+     "kind": "mint",
+     "amount": 1000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-15T20:10:21Z",
+     "block": 97646609,
+     "tx": "0x890afeae8959aa9ecfc491ba3edc7bd9df83081cfedb820c99b582110079168f",
+     "log_index": 3,
+     "kind": "mint",
+     "amount": 1000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-15T20:10:25Z",
+     "block": 97646613,
+     "tx": "0xf76abfbc51dec3489f065063a144b1ca3af2e5c0cb3d0a5824f01440a9d40c23",
+     "log_index": 1,
+     "kind": "mint",
+     "amount": 1000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-15T20:10:29Z",
+     "block": 97646617,
+     "tx": "0xd992bcdae3ef0dce1bd4ba559fc27217f6ab604aee3d133392003c61441e10aa",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 1000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-21T20:09:14Z",
+     "block": 98178155,
+     "tx": "0x6a3cba4fb9bb2b31928c706be93759029ef42ba4df41d6011c0a341b52e3fd28",
+     "log_index": 3,
+     "kind": "mint",
+     "amount": 1000.0,
+     "holder": "0x168cbcae1a6f5e0871566f97f7d5004650f46de9"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-22T20:17:43Z",
+     "block": 98270711,
+     "tx": "0x4849f1034209adb4b170da5b87adaa2f13e65be5dc5b26dd78971586523775df",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 282103.47,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-23T19:35:18Z",
+     "block": 98362267,
+     "tx": "0x5cdda031220c89d3700b89fd2a664fd4747473e64ec6d372842966b362b6d83c",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 10516.53,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-23T19:35:23Z",
+     "block": 98362269,
+     "tx": "0xde28003f885618c8104aad32ae618820246260ee8e7a796485886bdc4010c44d",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 500.0,
+     "holder": "0x168cbcae1a6f5e0871566f97f7d5004650f46de9"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-26T19:35:15Z",
+     "block": 98631456,
+     "tx": "0x094846e2f674c21db93f3ead9886bf8c158287095a572d561f8bba71a57a3325",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 129024.0,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-27T19:35:19Z",
+     "block": 98716658,
+     "tx": "0x2777499f5ebfbcb9daf624a43dc95c0efe87ebc80c5094cdd571b4c6d470afc7",
+     "log_index": 3,
+     "kind": "burn",
+     "amount": 140286.72,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-10-29T19:35:21Z",
+     "block": 98890104,
+     "tx": "0xe3ab9fcf829e27aa8580d42762dac02556b490bf74ad492ffaf51166bc3ff43d",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 61000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-11-02T14:37:05Z",
+     "block": 99226751,
+     "tx": "0x5e2064095ba2537c2abbf5f9c8595589f3802acb793511c7b174a2e172e5bc53",
+     "log_index": 12,
+     "kind": "mint",
+     "amount": 2.6441338833368304,
+     "holder": "0x0d7df970c43ffeef11cd33ec9872ed96320982e1"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-11-12T20:35:21Z",
+     "block": 100142595,
+     "tx": "0xcc140cc4fc22707811c0cda1f4df667312aa0b4ff1108d15ec0014d1b73d92e8",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 60000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-11-17T22:24:17Z",
+     "block": 100602968,
+     "tx": "0xea67f485ce6c2859c6e8e8dfa978460736042917cc8c7a6714116e8b96bb3abb",
+     "log_index": 10,
+     "kind": "mint",
+     "amount": 1.0,
+     "holder": "0x34ada44769bd057a5121cbd111e9d3e4e55ca10e"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-11-24T20:35:13Z",
+     "block": 101288613,
+     "tx": "0x1f45bbabf0aa9cc9d6ed48793df859d8b733dc6fdfd71390b9201ecbe87ca992",
+     "log_index": 3,
+     "kind": "burn",
+     "amount": 57537.04,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-11-27T20:03:03Z",
+     "block": 101571575,
+     "tx": "0xf383b76d0586882d123e6e4b3c1fbacc96fbe35d64d00d26721e8f706179005b",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 805.04,
+     "holder": "0x0d7df970c43ffeef11cd33ec9872ed96320982e1"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-11-27T20:35:14Z",
+     "block": 101573604,
+     "tx": "0xecb031655ca658c2b85f3d10d1b6b02f4f1fd797dadf2a64692d5050488ebc1e",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 51000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-11-27T20:57:24Z",
+     "block": 101574942,
+     "tx": "0x84aa2d5084a8dc93f381923b74b3da1f48db96701c63c9d62ac3b8810685a880",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 805.04,
+     "holder": "0x0d7df970c43ffeef11cd33ec9872ed96320982e1"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-11-30T12:10:52Z",
+     "block": 101802862,
+     "tx": "0x216bfd8d6db65f6c3e2b3a4fef01da2dde1ba46d3e2e12654b25b626e9da372c",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 805.04,
+     "holder": "0xa6f9d9cc6c46348841427eb75600ea927dcd7326"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-11-30T12:11:07Z",
+     "block": 101802876,
+     "tx": "0xfc175c2d18c70ef13148e8af8720d1b8b4ca79c0acd444c2584671ced714a084",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 805.04,
+     "holder": "0x0d7df970c43ffeef11cd33ec9872ed96320982e1"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-11-30T20:35:15Z",
+     "block": 101837137,
+     "tx": "0x5898697f05fda1e9ac4f4ce8a4a8cdbc5736948b6a94e4023635e6a5d405fbbe",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 805.04,
+     "holder": "0xa6f9d9cc6c46348841427eb75600ea927dcd7326"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-01T14:52:11Z",
+     "block": 101908348,
+     "tx": "0x495b9c942d6a588f3f2358393509c4cefef82fe0041d72ecb95c123892c34210",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 0.001437788210595602,
+     "holder": "0x34ada44769bd057a5121cbd111e9d3e4e55ca10e"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-01T14:52:46Z",
+     "block": 101908393,
+     "tx": "0x6c5cfb245ffad719d1be9e30b466927f395bc6c38eb2a18f43d9aebed604acdf",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 1.444918918449e-05,
+     "holder": "0xcc7de9099a8f4371f381f8f59561f79a69a72476"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-01T14:53:00Z",
+     "block": 101908412,
+     "tx": "0x7874fe68f209df9432a4bf5736cd57ab68bfe1d71591eed84e1576e03875c92a",
+     "log_index": 3,
+     "kind": "mint",
+     "amount": 6.00219908e-10,
+     "holder": "0x1fe7af658f0d49e969d25aaf85c96a18b1383d0c"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-01T21:09:01Z",
+     "block": 101932720,
+     "tx": "0x0769c695bbb17a5df0742f0f8d8bc4f287a21d52152d572a416d19d67c3c68a1",
+     "log_index": 3,
+     "kind": "mint",
+     "amount": 34961.85,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-02T16:29:41Z",
+     "block": 102005636,
+     "tx": "0xf383fc75e44d7c7523eaf63fd018de334194f4c7538f706d30e4488874c92649",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 0.00182299,
+     "holder": "0xa6f9d9cc6c46348841427eb75600ea927dcd7326"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-07T20:35:11Z",
+     "block": 102509549,
+     "tx": "0x8033dd2ea1c32ab1a10a5ce7f31f121a4a024ca094c994dc0b1c3bf732282336",
+     "log_index": 1,
+     "kind": "burn",
+     "amount": 16799.85,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-07T21:33:45Z",
+     "block": 102512953,
+     "tx": "0x7f19c6ae6a23e67febe09cf3a225f18a59e38c37da97eb65aa6b2669012d340b",
+     "log_index": 3,
+     "kind": "mint",
+     "amount": 100000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-11T20:35:09Z",
+     "block": 102872854,
+     "tx": "0x0f815806a28150aa182177d5e73b492cca05446dcc5dd675033d598606f7106f",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 80000.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-21T20:35:16Z",
+     "block": 103740850,
+     "tx": "0xf37d9e7e3198ae4e0758abcd09da1fe4e7735aa2dfa21443f66199a3de6679a6",
+     "log_index": 3,
+     "kind": "burn",
+     "amount": 128650.0,
+     "holder": "0x2c44e1ebf4756880b63a700360a4d0331ce67eac"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-29T20:35:15Z",
+     "block": 104400760,
+     "tx": "0xcb757e556a9e55b363cc2cef970c0a34074192a49e83e8257e14319e18a8a9e3",
+     "log_index": 0,
+     "kind": "burn",
+     "amount": 20438.22,
+     "holder": "0xb9be9c2c962147d00beb8be34784ece0e7313f19"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-30T21:23:50Z",
+     "block": 104481539,
+     "tx": "0x906bd1d58150c504e3e331b521760f2e4e1a2a1decc575020a200048de9bfa50",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 0.000272106049601128,
+     "holder": "0x34ada44769bd057a5121cbd111e9d3e4e55ca10e"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-30T21:23:55Z",
+     "block": 104481544,
+     "tx": "0x1cca5db275522b69cfd43c900cd1b87d0745400bbf57687a79bf2bec117e39ac",
+     "log_index": 1,
+     "kind": "mint",
+     "amount": 1.64733e-13,
+     "holder": "0x1fe7af658f0d49e969d25aaf85c96a18b1383d0c"
+    },
+    {
+     "chain": "avalanche",
+     "time": "2026-12-30T21:23:59Z",
+     "block": 104481548,
+     "tx": "0x6a74b9538fcfe442282e94e0315e5e6d03f289072092cc466515f0c6f724d594",
+     "log_index": 0,
+     "kind": "mint",
+     "amount": 2.748525666665e-06,
+     "holder": "0xcc7de9099a8f4371f381f8f59561f79a69a72476"
+    }
+   ],
+   "events_from": "explorer (api.routescan.io) + node tail",
+   "history": "full",
+   "rpc_calls": 17,
+   "explorer_errors": [],
+   "seconds": 7.1,
    "source": "public",
-   "read_at": "2026-12-31T19:58:41Z"
+   "read_at": "2027-01-01T20:01:45Z"
   },
   {
    "chain": "base",
    "status": "ok",
    "decimals": 18,
    "supply": 155537.2995661784,
-   "head_block": 77783643,
+   "head_block": 78216534,
    "events": [],
    "history": "none",
    "note": "history not read: eth_getLogs failed: https://base-rpc.publicnode.com: HTTP Error 403: Forbidden; explorers: base.blockscout.com: HTTP Error 403: Forbidden; api.routescan.io: explorer: chain not supported",
    "rpc_calls": 91,
-   "seconds": 98.5,
+   "seconds": 94.7,
    "source": "public",
-   "read_at": "2026-12-31T19:58:24Z"
+   "read_at": "2027-01-01T20:01:22Z"
   },
   {
    "chain": "optimism",
    "status": "ok",
    "decimals": 18,
    "supply": 1.0017270925754325,
-   "head_block": 161574161,
-   "supply_block": 161574161,
+   "head_block": 161617453,
+   "supply_block": 161617453,
    "start_block": 161100001,
    "events": [
     {
@@ -2323,22 +3007,22 @@
    ],
    "events_from": "rpc",
    "history": "full",
-   "rpc_calls": 101,
+   "rpc_calls": 109,
    "explorer_errors": [
     "optimism.blockscout.com: HTTP Error 403: Forbidden",
     "api.routescan.io: explorer: chain not supported"
    ],
-   "seconds": 28.0,
+   "seconds": 39.5,
    "source": "public",
-   "read_at": "2026-12-31T19:58:19Z"
+   "read_at": "2027-01-01T20:01:23Z"
   },
   {
    "chain": "plume",
    "status": "ok",
    "decimals": 18,
    "supply": 1.0826429416743093,
-   "head_block": 116040462,
-   "supply_block": 116040462,
+   "head_block": 116260552,
+   "supply_block": 116260552,
    "start_block": 1,
    "events": [
     {
@@ -2718,9 +3402,9 @@
    "explorer_errors": [
     "explorer.plume.org: HTTP Error 403: Forbidden"
    ],
-   "seconds": 16.6,
+   "seconds": 17.6,
    "source": "public",
-   "read_at": "2026-12-31T19:58:24Z"
+   "read_at": "2027-01-01T20:01:25Z"
   },
   {
    "chain": "solana",
@@ -2730,67 +3414,17 @@
    "events": [],
    "history": "none",
    "rpc_calls": 1,
-   "seconds": 0.2,
+   "seconds": 0.0,
    "source": "public",
-   "read_at": "2026-12-31T19:58:21Z"
+   "read_at": "2027-01-01T20:01:22Z"
   },
   {
    "chain": "stellar",
    "status": "ok",
    "asset_code": "WTGX",
    "decimals": 7,
-   "supply": 1378396.9360147,
+   "supply": 1394524.8360147,
    "events": [
-    {
-     "chain": "stellar",
-     "time": "2025-11-24T20:35:21Z",
-     "block": null,
-     "tx": "a0f111635745db637d55674e110e2879a2caf6886f2c2dbe31e3f64638f53967",
-     "kind": "burn",
-     "amount": 600.0,
-     "holder": "GAS7KX2ROGUAIYPFCVD7UIJCW22MR4ZNN3I3MVOLPGHP5UO2DOP3PDCH",
-     "op": "payment"
-    },
-    {
-     "chain": "stellar",
-     "time": "2025-11-24T20:35:32Z",
-     "block": null,
-     "tx": "f74f2b21aafb11ec2be7742178c8edab11fbafeae24c1d3309ff6156aa918ee0",
-     "kind": "burn",
-     "amount": 1004.461048,
-     "holder": "GBVZRLJMOQXH6724UAWCGXNAUS5RXQ4D5Y4HGNYBM7QSID3EPYO4MLMJ",
-     "op": "payment"
-    },
-    {
-     "chain": "stellar",
-     "time": "2025-11-24T20:35:44Z",
-     "block": null,
-     "tx": "c1f7828d3845f302cf5e50461f203e68bd918a22c15f2068a088952a64cde205",
-     "kind": "burn",
-     "amount": 1006.0289473,
-     "holder": "GB723LPRA4OBTA43XKI47RUSLLIIX5JWUP46ZJNPBFJ2GT5ZW4QLAV3V",
-     "op": "payment"
-    },
-    {
-     "chain": "stellar",
-     "time": "2025-11-24T20:35:55Z",
-     "block": null,
-     "tx": "4e8631ba12ead5855cf270747497daf763dc658a50b4ea70e1e9b7c3628fefb2",
-     "kind": "burn",
-     "amount": 2.9,
-     "holder": "GARAMTX7BK6KRXUAQSZHK5U4UW2OVUAEQAXMDR2RXSDJ4QGMQRFWDPS3",
-     "op": "payment"
-    },
-    {
-     "chain": "stellar",
-     "time": "2025-11-24T20:35:55Z",
-     "block": null,
-     "tx": "4e8631ba12ead5855cf270747497daf763dc658a50b4ea70e1e9b7c3628fefb2",
-     "kind": "burn",
-     "amount": 17.66,
-     "holder": "GARAMTX7BK6KRXUAQSZHK5U4UW2OVUAEQAXMDR2RXSDJ4QGMQRFWDPS3",
-     "op": "payment"
-    },
     {
      "chain": "stellar",
      "time": "2025-11-24T21:06:36Z",
@@ -102810,22 +103444,232 @@
      "amount": 0.0002786,
      "holder": "GDZ7BASOTCHCYHCYJSM7VY6QC22NW4L7I2QIPCSD37LACDDMHMGSGB45",
      "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T20:35:17Z",
+     "block": null,
+     "tx": "008ad0ce9789b02ba77ab443d3a2a67f41d8dd166f9a43ef3547586c0cc648bb",
+     "kind": "burn",
+     "amount": 5000.0,
+     "holder": "GDYJ2J6RVVEILD5IWVX7BELS3FXUQ4KBCB7N5FHKUDEC2YTV2QSSFENK",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T20:35:27Z",
+     "block": null,
+     "tx": "635ab480dac5f834eaa079cfa78625d1ae06ad3db0bbd78a6fb5cc2549e593cc",
+     "kind": "burn",
+     "amount": 10000.0,
+     "holder": "GBKBJYYLNE46KRFZX44DFNRMJNBTYLW6KQILZW6HC4INBSD2AJWQ6MWJ",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 13378.01,
+     "holder": "GBKBJYYLNE46KRFZX44DFNRMJNBTYLW6KQILZW6HC4INBSD2AJWQ6MWJ",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 5000.0,
+     "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 500.0,
+     "holder": "GD2JNOSLPVMMNU7TQ5SFQYLUWPDNHIKOKPQE7UYJNWMRZEXDGKXBJFDS",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 50.0,
+     "holder": "GB65YMQB4X4C3RPIC4WVX7TCLLDN7O5VTA3HQSB7YFMQEBN3HHZEJUIG",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 92.86,
+     "holder": "GD7O2SERGJINWTZH3IOKMCJQOEXIKFO3EG4FJZGMH373HYTD2SQ5F4RM",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 150.0,
+     "holder": "GDWUZPTAPMPHHQRODE32YJZN4FQSA4CKHMPAYUB4OSRFNQI4Q6DZ7I7S",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 100.0,
+     "holder": "GCK2C4FKUD2G7QYUNPUM3UU2AOUHHLSMZTK5GZO3TSAU2OUHDC3JB76R",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 10000.0,
+     "holder": "GBVHUQXYOYGSQCLE4XUG2H4SD7C5QICLTNPKN4F454QNA2L33JODV3MQ",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 2016.42,
+     "holder": "GDGFRV6H6A2LCI5U5WI5B3ZYZTOSF6KDLDYDY6WP3U24VS4PNWSSLB67",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 320.98,
+     "holder": "GAGHZAWB53ASUO3SSKTV2WUWXCRBKZBVFGN3BWIVGVJSVTS7OVCZZYWY",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 2000.0,
+     "holder": "GAQER56TCYTVTQUX6KHUT74OGLHFIKCHARLZ2WPFEGIZUXJEMF6NZAPG",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 195.05,
+     "holder": "GBGLCXQNPCHQDSWPMWDFLVXDNF3KC5XDEK4MBRYX3QNCDYS26HIOZ3O3",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 886.73,
+     "holder": "GDAV3Y6J76ZTDGWEHQGC36DRI3TY7A4RKQZDA6RJRJFSQ4IAGHKKF7DU",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 699.93,
+     "holder": "GATFJLL34KV5IW46IBB3IGJ4XXK6WDYY57ZFMUDEGOBCSV55FMYH3I45",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:07:57Z",
+     "block": null,
+     "tx": "0933ff6fd90c4835f6610df6c8dbc1dba12eaa929e906be47dadbeb1474bc032",
+     "kind": "mint",
+     "amount": 250.0,
+     "holder": "GDYJ2J6RVVEILD5IWVX7BELS3FXUQ4KBCB7N5FHKUDEC2YTV2QSSFENK",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:09:22Z",
+     "block": null,
+     "tx": "74e6d7ce9d9181b86e1247149cb0aab218a66a4ea84483a5abdc38f2b1e3f091",
+     "kind": "mint",
+     "amount": 382.92,
+     "holder": "GB3NZCTU3QG5BCUHGCAV3GZ2NZ3GBEDOCB6UQI5DLCIO4XS7VKAW6KTB",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:09:22Z",
+     "block": null,
+     "tx": "74e6d7ce9d9181b86e1247149cb0aab218a66a4ea84483a5abdc38f2b1e3f091",
+     "kind": "mint",
+     "amount": 5.0,
+     "holder": "GBK7IBJ3EVVPN3BRHIK24HXME47NO53GMOBCFDXBVZIZC7ZWNDGZ2LVX",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:09:22Z",
+     "block": null,
+     "tx": "74e6d7ce9d9181b86e1247149cb0aab218a66a4ea84483a5abdc38f2b1e3f091",
+     "kind": "mint",
+     "amount": 100.0,
+     "holder": "GCUQ32VGRNG2GLQFH5OA2V7R6CMFP75EE5Q7JNJ3FAWZ7SDBKGR7BKRY",
+     "op": "payment"
+    },
+    {
+     "chain": "stellar",
+     "time": "2026-12-31T21:24:02Z",
+     "block": null,
+     "tx": "589c9b443dfea2160f7f420ec13ea9f65c45239ec0b2bc96dd2ffcf36cbe118e",
+     "kind": "burn",
+     "amount": 5000.0,
+     "holder": "GBJ42FUNF6NPSFU73CRKAULSVWJA3LJSOHO37ZYWPYHX26ABCOCWWL5D",
+     "op": "payment"
     }
    ],
    "history": "window",
    "operation_types": {
-    "payment": 10047,
+    "payment": 10063,
     "set_trust_line_flags": 382,
     "create_claimable_balance": 1,
     "clawback": 13
    },
    "rpc_calls": 54,
-   "history_from": "2025-11-24T20:35:21Z",
-   "history_elder_ledger": 59983201,
-   "opening_balance": 887239.9297718001,
-   "seconds": 38.5,
+   "history_from": "2025-11-24T21:06:36Z",
+   "history_elder_ledger": 60001201,
+   "opening_balance": 884608.8797764999,
+   "seconds": 8.6,
    "source": "public",
-   "read_at": "2026-12-31T19:58:36Z"
+   "read_at": "2027-01-01T20:01:22Z"
   }
  ],
  "fund_page": {
